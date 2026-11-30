@@ -1,7 +1,7 @@
 {
   "schema": "arac.ahsm.snapshot.v2",
-  "generatedAt": "2026-11-29T17:52:56.586Z",
-  "lastSyncAttemptAt": "2026-11-29T17:52:56.586Z",
+  "generatedAt": "2026-11-30T00:18:44.627Z",
+  "lastSyncAttemptAt": "2026-11-30T00:18:44.627Z",
   "enrichedAt": "2026-11-29T10:57:13.369Z",
   "status": "RELIEFWEB LIVE SNAPSHOT",
   "stale": false,
@@ -22,7 +22,7 @@
     }
   },
   "summary": {
-    "reports30d": 1893,
+    "reports30d": 1858,
     "countries": 120,
     "uniqueSources": 150,
     "activeDisasters": 86,
@@ -31,10 +31,6 @@
     "momentumFresh": true
   },
   "timeline": [
-    {
-      "date": "2026-10-31T00:00:00+00:00",
-      "count": 35
-    },
     {
       "date": "2026-11-01T00:00:00+00:00",
       "count": 28
@@ -147,39 +143,39 @@
   "globalThemes": [
     {
       "name": "Protection and Human Rights",
-      "count": 986
+      "count": 968
     },
     {
       "name": "Health",
-      "count": 579
+      "count": 569
     },
     {
       "name": "Food and Nutrition",
-      "count": 383
+      "count": 376
     },
     {
       "name": "Shelter and Non-Food Items",
-      "count": 313
+      "count": 298
     },
     {
       "name": "Water Sanitation Hygiene",
-      "count": 282
+      "count": 276
     },
     {
       "name": "Coordination",
-      "count": 223
+      "count": 220
     },
     {
       "name": "Education",
-      "count": 198
+      "count": 194
     },
     {
       "name": "Agriculture",
-      "count": 184
+      "count": 179
     },
     {
       "name": "Logistics and Telecommunications",
-      "count": 120
+      "count": 119
     },
     {
       "name": "Gender",
@@ -191,23 +187,23 @@
     },
     {
       "name": "Climate Change and Environment",
-      "count": 89
+      "count": 88
     },
     {
       "name": "Recovery and Reconstruction",
-      "count": 73
+      "count": 72
     },
     {
       "name": "Contributions",
-      "count": 64
+      "count": 62
     },
     {
       "name": "Safety and Security",
-      "count": 61
+      "count": 58
     },
     {
       "name": "Camp Coordination and Camp Management",
-      "count": 51
+      "count": 50
     },
     {
       "name": "Humanitarian Financing",
@@ -229,23 +225,23 @@
   "globalSources": [
     {
       "name": "UNHCR",
-      "count": 381
+      "count": 361
     },
     {
       "name": "IOM",
-      "count": 255
+      "count": 244
     },
     {
       "name": "WFP",
-      "count": 204
+      "count": 202
     },
     {
       "name": "OCHA",
-      "count": 153
+      "count": 149
     },
     {
       "name": "WHO",
-      "count": 126
+      "count": 124
     },
     {
       "name": "UNICEF",
@@ -253,23 +249,19 @@
     },
     {
       "name": "IFRC",
-      "count": 82
+      "count": 81
     },
     {
       "name": "Logistics Cluster",
       "count": 62
     },
     {
-      "name": "CCCM Cluster",
-      "count": 49
-    },
-    {
       "name": "FAO",
       "count": 47
     },
     {
-      "name": "Shelter Cluster",
-      "count": 40
+      "name": "CCCM Cluster",
+      "count": 39
     },
     {
       "name": "Save the Children",
@@ -277,14 +269,18 @@
     },
     {
       "name": "Protection Cluster",
-      "count": 35
+      "count": 34
     },
     {
       "name": "Health Cluster",
-      "count": 33
+      "count": 31
     },
     {
       "name": "MSF",
+      "count": 30
+    },
+    {
+      "name": "Shelter Cluster",
       "count": 30
     },
     {
@@ -332,16 +328,12 @@
       "count": 14
     },
     {
-      "name": "SLSC Cluster",
-      "count": 14
+      "name": "DFS",
+      "count": 13
     },
     {
       "name": "CARE",
-      "count": 13
-    },
-    {
-      "name": "DFS",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Caritas",
@@ -361,6 +353,10 @@
     },
     {
       "name": "Plan International",
+      "count": 11
+    },
+    {
+      "name": "SLSC Cluster",
       "count": 11
     },
     {
@@ -404,10 +400,6 @@
       "count": 7
     },
     {
-      "name": "Insecurity Insight",
-      "count": 7
-    },
-    {
       "name": "SCPR",
       "count": 7
     },
@@ -432,7 +424,7 @@
       "count": 6
     },
     {
-      "name": "SI",
+      "name": "Insecurity Insight",
       "count": 6
     },
     {
@@ -473,6 +465,10 @@
     },
     {
       "name": "Mercy Corps",
+      "count": 5
+    },
+    {
+      "name": "SI",
       "count": 5
     },
     {
@@ -768,10 +764,6 @@
       "count": 2
     },
     {
-      "name": "Start Network",
-      "count": 2
-    },
-    {
       "name": "Sudan INGO",
       "count": 2
     },
@@ -826,36 +818,40 @@
     {
       "name": "ANU",
       "count": 1
+    },
+    {
+      "name": "AP GiHA WG",
+      "count": 1
     }
   ],
   "globalFormats": [
     {
       "name": "News and Press Release",
-      "count": 584
+      "count": 583
     },
     {
       "name": "Situation Report",
-      "count": 447
+      "count": 436
     },
     {
       "name": "Infographic",
-      "count": 345
+      "count": 328
     },
     {
       "name": "Analysis",
-      "count": 183
-    },
-    {
-      "name": "Map",
-      "count": 92
+      "count": 182
     },
     {
       "name": "Assessment",
       "count": 91
     },
     {
+      "name": "Map",
+      "count": 89
+    },
+    {
       "name": "Other",
-      "count": 77
+      "count": 76
     },
     {
       "name": "Manual and Guideline",
@@ -867,7 +863,7 @@
     },
     {
       "name": "Appeal",
-      "count": 4
+      "count": 3
     }
   ],
   "countries": [
@@ -878,10 +874,10 @@
       "location": null,
       "overview": "",
       "countryUrl": "",
-      "reports30d": 295,
-      "reports7d": 71,
-      "previous7d": 77,
-      "change7d": -7.792207792207792,
+      "reports30d": 292,
+      "reports7d": 59,
+      "previous7d": 72,
+      "change7d": -18.055555555555554,
       "uniqueSources": 60,
       "themeBreadth": 20,
       "formatBreadth": 10,
@@ -1443,25 +1439,6 @@
           "url": "https://reliefweb.int/report/world/waiting-tackle-hiv-pacific-could-double-cost-and-prevent-fewer-infections"
         },
         {
-          "id": "4240240",
-          "title": "New day to end child marriage must result in action",
-          "dateOriginal": "2026-11-27T00:00:00+00:00",
-          "primaryCountry": "World",
-          "primaryCountryIso3": "wld",
-          "primaryCountryLocation": null,
-          "source": "Plan International",
-          "format": "News and Press Release",
-          "themes": [
-            "Gender",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/new-day-end-child-marriage-must-result-action"
-        },
-        {
           "id": "4240234",
           "title": "Factsheet 2026: Education Aid Cuts Are Jeopardizing the Future of Children with Disabilities - A call to action for donors",
           "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -1510,6 +1487,25 @@
           "url": "https://reliefweb.int/report/world/factsheet-2026-health-aid-cuts-are-putting-global-health-equity-risk-call-action-donors"
         },
         {
+          "id": "4240240",
+          "title": "New day to end child marriage must result in action",
+          "dateOriginal": "2026-11-27T00:00:00+00:00",
+          "primaryCountry": "World",
+          "primaryCountryIso3": "wld",
+          "primaryCountryLocation": null,
+          "source": "Plan International",
+          "format": "News and Press Release",
+          "themes": [
+            "Gender",
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/world/new-day-end-child-marriage-must-result-action"
+        },
+        {
           "id": "4240265",
           "title": "Major new funding announced for Gavi’s malaria vaccine programme",
           "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -1546,27 +1542,6 @@
           "url": "https://reliefweb.int/report/world/unhcr-warns-funding-cuts-are-leaving-refugee-women-and-girls-greater-risk-gender-based-violence"
         },
         {
-          "id": "4240297",
-          "title": "El Niño crée de nouveaux foyers de faim tandis que les conflits continuent d’alimenter le risque de famine, alertent la FAO et le PAM",
-          "dateOriginal": "2026-11-27T00:00:00+00:00",
-          "primaryCountry": "World",
-          "primaryCountryIso3": "wld",
-          "primaryCountryLocation": null,
-          "source": "FAO, WFP",
-          "format": "News and Press Release",
-          "themes": [
-            "Climate Change and Environment",
-            "Food and Nutrition"
-          ],
-          "disasterTypes": [
-            "Drought"
-          ],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/el-nino-cree-de-nouveaux-foyers-de-faim-tandis-que-les-conflits-continuent-dalimenter-le-risque-de-famine-alertent-la-fao-et-le-pam"
-        },
-        {
           "id": "4240285",
           "title": "Asylum Applicants with Medical Conditions",
           "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -1589,6 +1564,27 @@
           ],
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/world/asylum-applicants-medical-conditions"
+        },
+        {
+          "id": "4240297",
+          "title": "El Niño crée de nouveaux foyers de faim tandis que les conflits continuent d’alimenter le risque de famine, alertent la FAO et le PAM",
+          "dateOriginal": "2026-11-27T00:00:00+00:00",
+          "primaryCountry": "World",
+          "primaryCountryIso3": "wld",
+          "primaryCountryLocation": null,
+          "source": "FAO, WFP",
+          "format": "News and Press Release",
+          "themes": [
+            "Climate Change and Environment",
+            "Food and Nutrition"
+          ],
+          "disasterTypes": [
+            "Drought"
+          ],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/world/el-nino-cree-de-nouveaux-foyers-de-faim-tandis-que-les-conflits-continuent-dalimenter-le-risque-de-famine-alertent-la-fao-et-le-pam"
         },
         {
           "id": "4240314",
@@ -1636,53 +1632,40 @@
           "url": "https://reliefweb.int/report/world/protection-and-solutions-cannot-wait-unhcr-launches-71-billion-global-appeal-2027"
         },
         {
-          "id": "4240274",
-          "title": "Hunger Hotspots FAO-WFP early warnings on acute food insecurity December 2026 to May 2027 outlook",
+          "id": "4240316",
+          "title": "World AIDS Day 2026 - Statement by Winnie Byanyima, Executive Director of UNAIDS",
           "dateOriginal": "2026-11-27T00:00:00+00:00",
           "primaryCountry": "World",
           "primaryCountryIso3": "wld",
           "primaryCountryLocation": null,
-          "source": "FAO, WFP",
+          "source": "UNAIDS",
           "format": "News and Press Release",
           "themes": [
-            "Agriculture",
-            "Food and Nutrition",
-            "Health",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [
-            "Drought",
-            "Flood",
-            "Land Slide"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-            "https://reliefweb.int/sites/default/files/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027-outlook"
-        },
-        {
-          "id": "4240091",
-          "title": "One Girl Married Every Three Seconds as World Falls Behind on Promise to End Child Marriage",
-          "dateOriginal": "2026-11-27T00:00:00+00:00",
-          "primaryCountry": "World",
-          "primaryCountryIso3": "wld",
-          "primaryCountryLocation": null,
-          "source": "Save the Children",
-          "format": "News and Press Release",
-          "themes": [
-            "Gender",
-            "Protection and Human Rights"
+            "HIV/Aids"
           ],
           "disasterTypes": [],
           "thumbnail": "",
           "thumbnailCandidates": [],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/one-girl-married-every-three-seconds-world-falls-behind-promise-end-child-marriage"
+          "url": "https://reliefweb.int/report/world/world-aids-day-2026-statement-winnie-byanyima-executive-director-unaids"
+        },
+        {
+          "id": "4240321",
+          "title": "World AIDS Day: People still don’t have access to key HIV prevention medicine",
+          "dateOriginal": "2026-11-27T00:00:00+00:00",
+          "primaryCountry": "World",
+          "primaryCountryIso3": "wld",
+          "primaryCountryLocation": null,
+          "source": "MSF",
+          "format": "News and Press Release",
+          "themes": [
+            "HIV/Aids"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/world/world-aids-day-people-still-dont-have-access-key-hiv-prevention-medicine"
         }
       ],
       "enrichmentStatus": "complete"
@@ -1697,10 +1680,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 145,
-      "reports7d": 40,
+      "reports30d": 142,
+      "reports7d": 33,
       "previous7d": 24,
-      "change7d": 66.66666666666666,
+      "change7d": 37.5,
       "uniqueSources": 36,
       "themeBreadth": 16,
       "formatBreadth": 8,
@@ -2220,32 +2203,6 @@
           "url": "https://reliefweb.int/map/democratic-republic-congo/haut-uele-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-15-novembre-2026"
         },
         {
-          "id": "4240306",
-          "title": "RDC: Présence opérationnelle des partenaires de la riposte à Ebola au Sud-Ubangi",
-          "dateOriginal": "2026-11-27T00:00:00+00:00",
-          "primaryCountry": "Democratic Republic of the Congo",
-          "primaryCountryIso3": "cod",
-          "primaryCountryLocation": {
-            "lat": -4.03833,
-            "lon": 21.7587
-          },
-          "source": "Health Cluster, WHO",
-          "format": "Map",
-          "themes": [
-            "Coordination"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-            "https://reliefweb.int/sites/default/files/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/map/democratic-republic-congo/rdc-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-sud-ubangi"
-        },
-        {
           "id": "4240313",
           "title": "Ituri — Présence opérationnelle des partenaires de la riposte à Ebola Au 15 novembre 2026",
           "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -2272,8 +2229,34 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/13/48/1348537c-d70e-425d-8525-8dae66aac010.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/map/democratic-republic-congo/ituri-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-15-novembre-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4240313.png"
+          "url": "https://reliefweb.int/map/democratic-republic-congo/ituri-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-15-novembre-2026"
+        },
+        {
+          "id": "4240306",
+          "title": "RDC: Présence opérationnelle des partenaires de la riposte à Ebola au Sud-Ubangi",
+          "dateOriginal": "2026-11-27T00:00:00+00:00",
+          "primaryCountry": "Democratic Republic of the Congo",
+          "primaryCountryIso3": "cod",
+          "primaryCountryLocation": {
+            "lat": -4.03833,
+            "lon": 21.7587
+          },
+          "source": "Health Cluster, WHO",
+          "format": "Map",
+          "themes": [
+            "Coordination"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
+            "https://reliefweb.int/sites/default/files/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/map/democratic-republic-congo/rdc-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-sud-ubangi",
+          "localThumbnail": "./assets/report-thumbs/rw-4240306.png"
         },
         {
           "id": "4240317",
@@ -2421,10 +2404,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 94,
-      "reports7d": 17,
+      "reports30d": 93,
+      "reports7d": 14,
       "previous7d": 30,
-      "change7d": -43.333333333333336,
+      "change7d": -53.333333333333336,
       "uniqueSources": 36,
       "themeBreadth": 17,
       "formatBreadth": 9,
@@ -3137,9 +3120,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 87,
-      "reports7d": 16,
-      "previous7d": 20,
-      "change7d": -20,
+      "reports7d": 13,
+      "previous7d": 22,
+      "change7d": -40.909090909090914,
       "uniqueSources": 54,
       "themeBreadth": 17,
       "formatBreadth": 7,
@@ -3910,10 +3893,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 84,
-      "reports7d": 8,
+      "reports30d": 83,
+      "reports7d": 4,
       "previous7d": 28,
-      "change7d": -71.42857142857143,
+      "change7d": -85.71428571428571,
       "uniqueSources": 48,
       "themeBreadth": 18,
       "formatBreadth": 8,
@@ -4686,10 +4669,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 84,
-      "reports7d": 15,
-      "previous7d": 21,
-      "change7d": -28.57142857142857,
+      "reports30d": 83,
+      "reports7d": 12,
+      "previous7d": 23,
+      "change7d": -47.82608695652174,
       "uniqueSources": 37,
       "themeBreadth": 16,
       "formatBreadth": 8,
@@ -5406,10 +5389,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 81,
-      "reports7d": 18,
+      "reports30d": 70,
+      "reports7d": 16,
       "previous7d": 24,
-      "change7d": -25,
+      "change7d": -33.33333333333333,
       "uniqueSources": 26,
       "themeBreadth": 16,
       "formatBreadth": 7,
@@ -6075,10 +6058,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 61,
-      "reports7d": 15,
-      "previous7d": 15,
-      "change7d": 0,
+      "reports30d": 60,
+      "reports7d": 4,
+      "previous7d": 24,
+      "change7d": -83.33333333333334,
       "uniqueSources": 20,
       "themeBreadth": 16,
       "formatBreadth": 8,
@@ -6734,9 +6717,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 49,
-      "reports7d": 6,
-      "previous7d": 13,
-      "change7d": -53.84615384615385,
+      "reports7d": 5,
+      "previous7d": 14,
+      "change7d": -64.28571428571429,
       "uniqueSources": 24,
       "themeBreadth": 14,
       "formatBreadth": 6,
@@ -7367,10 +7350,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 49,
-      "reports7d": 15,
-      "previous7d": 10,
-      "change7d": 50,
+      "reports30d": 48,
+      "reports7d": 8,
+      "previous7d": 15,
+      "change7d": -46.666666666666664,
       "uniqueSources": 21,
       "themeBreadth": 15,
       "formatBreadth": 8,
@@ -8019,10 +8002,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 48,
-      "reports7d": 13,
-      "previous7d": 13,
-      "change7d": 0,
+      "reports30d": 47,
+      "reports7d": 12,
+      "previous7d": 8,
+      "change7d": 50,
       "uniqueSources": 25,
       "themeBreadth": 16,
       "formatBreadth": 7,
@@ -8384,8 +8367,7 @@
           "thumbnail": "",
           "thumbnailCandidates": [],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/somalia/flash-floods-cut-families-healthcare-mudug-somalia",
-          "localThumbnail": "./assets/report-thumbs/rw-4240273.jpg"
+          "url": "https://reliefweb.int/report/somalia/flash-floods-cut-families-healthcare-mudug-somalia"
         },
         {
           "id": "4240323",
@@ -8724,9 +8706,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 43,
-      "reports7d": 6,
-      "previous7d": 11,
-      "change7d": -45.45454545454545,
+      "reports7d": 5,
+      "previous7d": 9,
+      "change7d": -44.44444444444444,
       "uniqueSources": 21,
       "themeBreadth": 17,
       "formatBreadth": 7,
@@ -9388,10 +9370,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 41,
-      "reports7d": 4,
-      "previous7d": 7,
-      "change7d": -42.857142857142854,
+      "reports30d": 39,
+      "reports7d": 2,
+      "previous7d": 5,
+      "change7d": -60,
       "uniqueSources": 17,
       "themeBreadth": 13,
       "formatBreadth": 7,
@@ -10650,9 +10632,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 32,
-      "reports7d": 6,
-      "previous7d": 6,
-      "change7d": 0,
+      "reports7d": 4,
+      "previous7d": 8,
+      "change7d": -50,
       "uniqueSources": 26,
       "themeBreadth": 12,
       "formatBreadth": 7,
@@ -11285,9 +11267,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 32,
-      "reports7d": 10,
-      "previous7d": 6,
-      "change7d": 66.66666666666666,
+      "reports7d": 9,
+      "previous7d": 7,
+      "change7d": 28.57142857142857,
       "uniqueSources": 21,
       "themeBreadth": 13,
       "formatBreadth": 7,
@@ -11960,8 +11942,8 @@
       "countryUrl": "",
       "reports30d": 30,
       "reports7d": 5,
-      "previous7d": 12,
-      "change7d": -58.333333333333336,
+      "previous7d": 10,
+      "change7d": -50,
       "uniqueSources": 10,
       "themeBreadth": 13,
       "formatBreadth": 8,
@@ -12560,9 +12542,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 27,
-      "reports7d": 10,
-      "previous7d": 7,
-      "change7d": 42.857142857142854,
+      "reports7d": 5,
+      "previous7d": 11,
+      "change7d": -54.54545454545454,
       "uniqueSources": 29,
       "themeBreadth": 12,
       "formatBreadth": 5,
@@ -13201,8 +13183,8 @@
       "countryUrl": "",
       "reports30d": 26,
       "reports7d": 7,
-      "previous7d": 4,
-      "change7d": 75,
+      "previous7d": 3,
+      "change7d": 133.33333333333331,
       "uniqueSources": 18,
       "themeBreadth": 12,
       "formatBreadth": 9,
@@ -14448,9 +14430,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 23,
-      "reports7d": 3,
-      "previous7d": 0,
-      "change7d": null,
+      "reports7d": 2,
+      "previous7d": 1,
+      "change7d": 100,
       "uniqueSources": 11,
       "themeBreadth": 10,
       "formatBreadth": 4,
@@ -15010,10 +14992,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 22,
+      "reports30d": 21,
       "reports7d": 3,
-      "previous7d": 7,
-      "change7d": -57.14285714285714,
+      "previous7d": 5,
+      "change7d": -40,
       "uniqueSources": 12,
       "themeBreadth": 10,
       "formatBreadth": 6,
@@ -15616,8 +15598,8 @@
       "countryUrl": "",
       "reports30d": 20,
       "reports7d": 2,
-      "previous7d": 3,
-      "change7d": -33.33333333333333,
+      "previous7d": 0,
+      "change7d": null,
       "uniqueSources": 8,
       "themeBreadth": 10,
       "formatBreadth": 3,
@@ -16210,9 +16192,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 20,
-      "reports7d": 13,
-      "previous7d": 2,
-      "change7d": 550,
+      "reports7d": 0,
+      "previous7d": 15,
+      "change7d": -100,
       "uniqueSources": 2,
       "themeBreadth": 9,
       "formatBreadth": 5,
@@ -16715,9 +16697,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 18,
-      "reports7d": 7,
-      "previous7d": 1,
-      "change7d": 600,
+      "reports7d": 4,
+      "previous7d": 4,
+      "change7d": 0,
       "uniqueSources": 24,
       "themeBreadth": 12,
       "formatBreadth": 7,
@@ -17348,9 +17330,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 18,
-      "reports7d": 5,
-      "previous7d": 3,
-      "change7d": 66.66666666666666,
+      "reports7d": 4,
+      "previous7d": 4,
+      "change7d": 0,
       "uniqueSources": 12,
       "themeBreadth": 10,
       "formatBreadth": 5,
@@ -17892,6 +17874,1081 @@
       "enrichmentStatus": "complete"
     },
     {
+      "name": "Burundi",
+      "shortname": "Burundi",
+      "iso3": "bdi",
+      "location": {
+        "lat": -3.53,
+        "lon": 29.89
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 15,
+      "reports7d": 1,
+      "previous7d": 2,
+      "change7d": -50,
+      "uniqueSources": 6,
+      "themeBreadth": 15,
+      "formatBreadth": 5,
+      "topThemes": [
+        {
+          "name": "Protection and Human Rights",
+          "count": 13
+        },
+        {
+          "name": "Health",
+          "count": 6
+        },
+        {
+          "name": "Water Sanitation Hygiene",
+          "count": 6
+        },
+        {
+          "name": "Education",
+          "count": 4
+        },
+        {
+          "name": "Food and Nutrition",
+          "count": 4
+        },
+        {
+          "name": "Camp Coordination and Camp Management",
+          "count": 3
+        },
+        {
+          "name": "Shelter and Non-Food Items",
+          "count": 3
+        },
+        {
+          "name": "Gender",
+          "count": 2
+        },
+        {
+          "name": "Agriculture",
+          "count": 1
+        },
+        {
+          "name": "Climate Change and Environment",
+          "count": 1
+        },
+        {
+          "name": "Contributions",
+          "count": 1
+        },
+        {
+          "name": "Coordination",
+          "count": 1
+        },
+        {
+          "name": "Disaster Management",
+          "count": 1
+        },
+        {
+          "name": "HIV/Aids",
+          "count": 1
+        },
+        {
+          "name": "Humanitarian Financing",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "IOM",
+          "count": 6
+        },
+        {
+          "name": "UNHCR",
+          "count": 5
+        },
+        {
+          "name": "UNICEF",
+          "count": 2
+        },
+        {
+          "name": "FEWS NET",
+          "count": 1
+        },
+        {
+          "name": "IFRC",
+          "count": 1
+        },
+        {
+          "name": "WFP",
+          "count": 1
+        }
+      ],
+      "topFormats": [
+        {
+          "name": "Infographic",
+          "count": 6
+        },
+        {
+          "name": "Situation Report",
+          "count": 6
+        },
+        {
+          "name": "Analysis",
+          "count": 2
+        },
+        {
+          "name": "Appeal",
+          "count": 1
+        },
+        {
+          "name": "News and Press Release",
+          "count": 1
+        }
+      ],
+      "disasterTypes": [
+        {
+          "name": "Epidemic",
+          "count": 5
+        },
+        {
+          "name": "Flood",
+          "count": 3
+        },
+        {
+          "name": "Land Slide",
+          "count": 2
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-31T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-01T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-02T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-03T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-11-04T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-05T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-06T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-11-07T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-08T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-09T00:00:00+00:00",
+          "count": 3
+        },
+        {
+          "date": "2026-11-10T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-11T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-12T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-14T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-17T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-18T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-22T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-23T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-24T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-25T00:00:00+00:00",
+          "count": 1
+        }
+      ],
+      "recentReports": [
+        {
+          "id": "4239987",
+          "title": "Burundi — Suivi des urgences (08–14 novembre 2026)",
+          "dateOriginal": "2026-11-25T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "IOM",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
+            "https://reliefweb.int/sites/default/files/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-urgences-08-14-novembre-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4239987.png"
+        },
+        {
+          "id": "4239334",
+          "title": "Burundi - Suivi des flux de populations - Six points de suivi des flux (Réponse Ebola - août 2026)",
+          "dateOriginal": "2026-11-21T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "IOM",
+          "format": "Infographic",
+          "themes": [
+            "Health",
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
+            "https://reliefweb.int/sites/default/files/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-flux-de-populations-six-points-de-suivi-des-flux-reponse-ebola-aout-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4239334.png"
+        },
+        {
+          "id": "4238701",
+          "title": "Burundi — Suivi des urgences (01–07 novembre 2026)",
+          "dateOriginal": "2026-11-17T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "IOM",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
+            "https://reliefweb.int/sites/default/files/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-urgences-01-07-novembre-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4238701.png"
+        },
+        {
+          "id": "4238377",
+          "title": "UNICEF Burundi Humanitarian Situation Report No. 25, 30 October 2026",
+          "dateOriginal": "2026-11-13T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "UNICEF",
+          "format": "Situation Report",
+          "themes": [
+            "Coordination",
+            "Education",
+            "Gender",
+            "Health",
+            "Protection and Human Rights",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
+            "https://reliefweb.int/sites/default/files/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/unicef-burundi-humanitarian-situation-report-no-25-30-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4238377.png"
+        },
+        {
+          "id": "4237896",
+          "title": "Burundi - Mise à jour opérationnelle - Octobre 2026",
+          "dateOriginal": "2026-11-11T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "UNHCR",
+          "format": "Situation Report",
+          "themes": [
+            "Camp Coordination and Camp Management",
+            "Education",
+            "Health",
+            "Protection and Human Rights",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
+            "https://reliefweb.int/sites/default/files/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-mise-jour-operationnelle-octobre-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4237896.png"
+        },
+        {
+          "id": "4237838",
+          "title": "Burundi Food Security Outlook, October 2026 - May 2027: Low income, high prices drive Crisis in north; aid to refugees at risk amid funding shortage",
+          "dateOriginal": "2026-11-10T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "FEWS NET",
+          "format": "Analysis",
+          "themes": [
+            "Agriculture",
+            "Food and Nutrition"
+          ],
+          "disasterTypes": [
+            "Flood",
+            "Land Slide"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
+            "https://reliefweb.int/sites/default/files/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-food-security-outlook-october-2026-may-2027-low-income-high-prices-drive-crisis-north-aid-refugees-risk-amid-funding-shortage",
+          "localThumbnail": "./assets/report-thumbs/rw-4237838.png"
+        },
+        {
+          "id": "4237460",
+          "title": "Apercu de l'opération du Burundi - 31 octobre 2026",
+          "dateOriginal": "2026-11-09T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "UNHCR",
+          "format": "Situation Report",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
+            "https://reliefweb.int/sites/default/files/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/apercu-de-loperation-du-burundi-31-octobre-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4237460.png"
+        },
+        {
+          "id": "4237449",
+          "title": "Burundi Operational Overview - 31 October 2026",
+          "dateOriginal": "2026-11-09T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "UNHCR",
+          "format": "Analysis",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
+            "https://reliefweb.int/sites/default/files/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-operational-overview-31-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4237449.png"
+        },
+        {
+          "id": "4237609",
+          "title": "Burundi Flood Imminent Crisis 2026 - Imminent DREF Operation (MDRBI028)",
+          "dateOriginal": "2026-11-09T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "IFRC",
+          "format": "Situation Report",
+          "themes": [
+            "Disaster Management",
+            "Health",
+            "Shelter and Non-Food Items",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [
+            "Epidemic",
+            "Flood",
+            "Land Slide"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
+            "https://reliefweb.int/sites/default/files/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-flood-imminent-crisis-2026-imminent-dref-operation-mdrbi028",
+          "localThumbnail": "./assets/report-thumbs/rw-4237609.png"
+        },
+        {
+          "id": "4237389",
+          "title": "Burundi - Suivi des flux de populations - Six points de suivi des flux (Réponse Ebola - juillet 2026)",
+          "dateOriginal": "2026-11-08T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "IOM",
+          "format": "Infographic",
+          "themes": [
+            "Health",
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
+            "https://reliefweb.int/sites/default/files/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-flux-de-populations-six-points-de-suivi-des-flux-reponse-ebola-juillet-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4237389.png"
+        },
+        {
+          "id": "4237204",
+          "title": "Burundi — Internal Displacement Dashboard (June 2026)",
+          "dateOriginal": "2026-11-06T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "IOM",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
+            "https://reliefweb.int/sites/default/files/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-internal-displacement-dashboard-june-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4237204.png"
+        },
+        {
+          "id": "4237203",
+          "title": "Burundi — Tableau de bord des déplacements internes (juin 2026)",
+          "dateOriginal": "2026-11-06T00:00:00+00:00",
+          "primaryCountry": "Burundi",
+          "primaryCountryIso3": "bdi",
+          "primaryCountryLocation": {
+            "lat": -3.53,
+            "lon": 29.89
+          },
+          "source": "IOM",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
+            "https://reliefweb.int/sites/default/files/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/burundi/burundi-tableau-de-bord-des-deplacements-internes-juin-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4237203.png"
+        }
+      ],
+      "enrichmentStatus": "complete"
+    },
+    {
+      "name": "Rwanda",
+      "shortname": "Rwanda",
+      "iso3": "rwa",
+      "location": {
+        "lat": -1.87,
+        "lon": 29.92
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 15,
+      "reports7d": 0,
+      "previous7d": 2,
+      "change7d": -100,
+      "uniqueSources": 9,
+      "themeBreadth": 8,
+      "formatBreadth": 5,
+      "topThemes": [
+        {
+          "name": "Protection and Human Rights",
+          "count": 13
+        },
+        {
+          "name": "Peacekeeping and Peacebuilding",
+          "count": 2
+        },
+        {
+          "name": "Camp Coordination and Camp Management",
+          "count": 1
+        },
+        {
+          "name": "Education",
+          "count": 1
+        },
+        {
+          "name": "Health",
+          "count": 1
+        },
+        {
+          "name": "Recovery and Reconstruction",
+          "count": 1
+        },
+        {
+          "name": "Shelter and Non-Food Items",
+          "count": 1
+        },
+        {
+          "name": "Water Sanitation Hygiene",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "UNHCR",
+          "count": 7
+        },
+        {
+          "name": "IOM",
+          "count": 3
+        },
+        {
+          "name": "SeeD",
+          "count": 2
+        },
+        {
+          "name": "Govt. Rwanda",
+          "count": 1
+        },
+        {
+          "name": "Govt. Sweden",
+          "count": 1
+        },
+        {
+          "name": "IFRC",
+          "count": 1
+        },
+        {
+          "name": "Interpeace",
+          "count": 1
+        },
+        {
+          "name": "Save the Children",
+          "count": 1
+        },
+        {
+          "name": "USCRI",
+          "count": 1
+        }
+      ],
+      "topFormats": [
+        {
+          "name": "News and Press Release",
+          "count": 8
+        },
+        {
+          "name": "Infographic",
+          "count": 4
+        },
+        {
+          "name": "Analysis",
+          "count": 1
+        },
+        {
+          "name": "Evaluation and Lessons Learned",
+          "count": 1
+        },
+        {
+          "name": "Situation Report",
+          "count": 1
+        }
+      ],
+      "disasterTypes": [],
+      "timeline": [
+        {
+          "date": "2026-11-06T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-07T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-08T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-09T00:00:00+00:00",
+          "count": 4
+        },
+        {
+          "date": "2026-11-10T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-11T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16T00:00:00+00:00",
+          "count": 7
+        },
+        {
+          "date": "2026-11-17T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-18T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-20T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-23T00:00:00+00:00",
+          "count": 1
+        }
+      ],
+      "recentReports": [
+        {
+          "id": "4239519",
+          "title": "Rwanda Population Movement 2025 - DREF Final Report MDRRW024",
+          "dateOriginal": "2026-11-23T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "IFRC",
+          "format": "Situation Report",
+          "themes": [
+            "Education",
+            "Health",
+            "Protection and Human Rights",
+            "Recovery and Reconstruction",
+            "Shelter and Non-Food Items",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
+            "https://reliefweb.int/sites/default/files/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/rwanda-population-movement-2025-dref-final-report-mdrrw024",
+          "localThumbnail": "./assets/report-thumbs/rw-4239519.png"
+        },
+        {
+          "id": "4239062",
+          "title": "Statement: USCRI Urges European Countries to Stop Plans to Send People Who Sought Asylum to Rwanda",
+          "dateOriginal": "2026-11-19T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "USCRI",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/statement-uscri-urges-european-countries-stop-plans-send-people-who-sought-asylum-rwanda"
+        },
+        {
+          "id": "4238808",
+          "title": "Déclaration du HCR sur la participation du Haut Commissaire à une réunion à Vienne avec cinq gouvernements européens et le Rwanda",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "UNHCR",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/declaration-du-hcr-sur-la-participation-du-haut-commissaire-une-reunion-vienne-avec-cinq-gouvernements-europeens-et-le-rwanda"
+        },
+        {
+          "id": "4238810",
+          "title": "Declaración de ACNUR sobre la participación del Alto Comisionado en una reunión con cinco gobiernos europeos y Ruanda en Viena",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "UNHCR",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/declaracion-de-acnur-sobre-la-participacion-del-alto-comisionado-en-una-reunion-con-cinco-gobiernos-europeos-y-ruanda-en-viena"
+        },
+        {
+          "id": "4238806",
+          "title": "UNHCR statement on High Commissioner’s participation in meeting with five European governments and Rwanda in Vienna",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "UNHCR",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/unhcr-statement-high-commissioners-participation-meeting-five-european-governments-and-rwanda-vienna"
+        },
+        {
+          "id": "4238525",
+          "title": "Déclaration de l’OIM sur les dispositifs de plateformes de retour UE–Rwanda",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "IOM",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/declaration-de-loim-sur-les-dispositifs-de-plateformes-de-retour-ue-rwanda"
+        },
+        {
+          "id": "4238520",
+          "title": "IOM Statement: EU–Rwanda Return Hub Arrangements",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "IOM",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/iom-statement-eu-rwanda-return-hub-arrangements"
+        },
+        {
+          "id": "4238530",
+          "title": "EU states’ Rwanda deportation plan raises serious alarms for children",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "Save the Children",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/eu-states-rwanda-deportation-plan-raises-serious-alarms-children"
+        },
+        {
+          "id": "4238528",
+          "title": "Declaración de la OIM sobre los acuerdos relativos a los centros de retorno entre la UE y Ruanda",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "IOM",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/declaracion-de-la-oim-sobre-los-acuerdos-relativos-los-centros-de-retorno-entre-la-ue-y-ruanda"
+        },
+        {
+          "id": "4238659",
+          "title": "UNHCR Rwanda - DR Congolese Forcibly Displaced Population Figures - 31 October 2026",
+          "dateOriginal": "2026-11-09T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
+            "https://reliefweb.int/sites/default/files/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-dr-congolese-forcibly-displaced-population-figures-31-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4238659.png"
+        },
+        {
+          "id": "4238664",
+          "title": "UNHCR Rwanda - Population Statistics Dashboard - 31 October 2026",
+          "dateOriginal": "2026-11-09T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Camp Coordination and Camp Management",
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
+            "https://reliefweb.int/sites/default/files/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-population-statistics-dashboard-31-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4238664.png"
+        },
+        {
+          "id": "4238663",
+          "title": "UNHCR Rwanda - Total Forcibly Displaced Population Figures - 31 October 2026",
+          "dateOriginal": "2026-11-09T00:00:00+00:00",
+          "primaryCountry": "Rwanda",
+          "primaryCountryIso3": "rwa",
+          "primaryCountryLocation": {
+            "lat": -1.87,
+            "lon": 29.92
+          },
+          "source": "UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
+            "https://reliefweb.int/sites/default/files/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-total-forcibly-displaced-population-figures-31-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4238663.png"
+        }
+      ],
+      "enrichmentStatus": "complete"
+    },
+    {
       "name": "Cameroon",
       "shortname": "Cameroon",
       "iso3": "cmr",
@@ -17901,7 +18958,7 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 17,
+      "reports30d": 13,
       "reports7d": 2,
       "previous7d": 4,
       "change7d": -50,
@@ -18518,1081 +19575,6 @@
       "enrichmentStatus": "complete"
     },
     {
-      "name": "Burundi",
-      "shortname": "Burundi",
-      "iso3": "bdi",
-      "location": {
-        "lat": -3.53,
-        "lon": 29.89
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 16,
-      "reports7d": 1,
-      "previous7d": 2,
-      "change7d": -50,
-      "uniqueSources": 6,
-      "themeBreadth": 15,
-      "formatBreadth": 5,
-      "topThemes": [
-        {
-          "name": "Protection and Human Rights",
-          "count": 13
-        },
-        {
-          "name": "Health",
-          "count": 6
-        },
-        {
-          "name": "Water Sanitation Hygiene",
-          "count": 6
-        },
-        {
-          "name": "Education",
-          "count": 4
-        },
-        {
-          "name": "Food and Nutrition",
-          "count": 4
-        },
-        {
-          "name": "Camp Coordination and Camp Management",
-          "count": 3
-        },
-        {
-          "name": "Shelter and Non-Food Items",
-          "count": 3
-        },
-        {
-          "name": "Gender",
-          "count": 2
-        },
-        {
-          "name": "Agriculture",
-          "count": 1
-        },
-        {
-          "name": "Climate Change and Environment",
-          "count": 1
-        },
-        {
-          "name": "Contributions",
-          "count": 1
-        },
-        {
-          "name": "Coordination",
-          "count": 1
-        },
-        {
-          "name": "Disaster Management",
-          "count": 1
-        },
-        {
-          "name": "HIV/Aids",
-          "count": 1
-        },
-        {
-          "name": "Humanitarian Financing",
-          "count": 1
-        }
-      ],
-      "topSources": [
-        {
-          "name": "IOM",
-          "count": 6
-        },
-        {
-          "name": "UNHCR",
-          "count": 5
-        },
-        {
-          "name": "UNICEF",
-          "count": 2
-        },
-        {
-          "name": "FEWS NET",
-          "count": 1
-        },
-        {
-          "name": "IFRC",
-          "count": 1
-        },
-        {
-          "name": "WFP",
-          "count": 1
-        }
-      ],
-      "topFormats": [
-        {
-          "name": "Infographic",
-          "count": 6
-        },
-        {
-          "name": "Situation Report",
-          "count": 6
-        },
-        {
-          "name": "Analysis",
-          "count": 2
-        },
-        {
-          "name": "Appeal",
-          "count": 1
-        },
-        {
-          "name": "News and Press Release",
-          "count": 1
-        }
-      ],
-      "disasterTypes": [
-        {
-          "name": "Epidemic",
-          "count": 5
-        },
-        {
-          "name": "Flood",
-          "count": 3
-        },
-        {
-          "name": "Land Slide",
-          "count": 2
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-10-31T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-01T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-02T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-03T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-11-04T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-05T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-06T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-11-07T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-08T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-09T00:00:00+00:00",
-          "count": 3
-        },
-        {
-          "date": "2026-11-10T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-11T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-12T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-14T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-16T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-17T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-18T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-22T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-23T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-24T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25T00:00:00+00:00",
-          "count": 1
-        }
-      ],
-      "recentReports": [
-        {
-          "id": "4239987",
-          "title": "Burundi — Suivi des urgences (08–14 novembre 2026)",
-          "dateOriginal": "2026-11-25T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "IOM",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
-            "https://reliefweb.int/sites/default/files/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/1e/59/1e59172b-8f7c-5e16-9d15-aed8cd5138db.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-urgences-08-14-novembre-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4239987.png"
-        },
-        {
-          "id": "4239334",
-          "title": "Burundi - Suivi des flux de populations - Six points de suivi des flux (Réponse Ebola - août 2026)",
-          "dateOriginal": "2026-11-21T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "IOM",
-          "format": "Infographic",
-          "themes": [
-            "Health",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [
-            "Epidemic"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
-            "https://reliefweb.int/sites/default/files/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ce/29/ce292e68-a8bb-5ac3-8828-2bc0dfd4256b.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-flux-de-populations-six-points-de-suivi-des-flux-reponse-ebola-aout-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4239334.png"
-        },
-        {
-          "id": "4238701",
-          "title": "Burundi — Suivi des urgences (01–07 novembre 2026)",
-          "dateOriginal": "2026-11-17T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "IOM",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
-            "https://reliefweb.int/sites/default/files/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/37/3d/373d5cfe-9865-5abb-9758-973992b900ac.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-urgences-01-07-novembre-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4238701.png"
-        },
-        {
-          "id": "4238377",
-          "title": "UNICEF Burundi Humanitarian Situation Report No. 25, 30 October 2026",
-          "dateOriginal": "2026-11-13T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "UNICEF",
-          "format": "Situation Report",
-          "themes": [
-            "Coordination",
-            "Education",
-            "Gender",
-            "Health",
-            "Protection and Human Rights",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [
-            "Epidemic"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
-            "https://reliefweb.int/sites/default/files/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/30/ce/30cebc01-807c-4ffd-9225-6d2b4a96500a.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/unicef-burundi-humanitarian-situation-report-no-25-30-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4238377.png"
-        },
-        {
-          "id": "4237896",
-          "title": "Burundi - Mise à jour opérationnelle - Octobre 2026",
-          "dateOriginal": "2026-11-11T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "UNHCR",
-          "format": "Situation Report",
-          "themes": [
-            "Camp Coordination and Camp Management",
-            "Education",
-            "Health",
-            "Protection and Human Rights",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
-            "https://reliefweb.int/sites/default/files/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/89/4f/894f937f-3115-5aac-b5eb-23f591b24d26.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-mise-jour-operationnelle-octobre-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4237896.png"
-        },
-        {
-          "id": "4237838",
-          "title": "Burundi Food Security Outlook, October 2026 - May 2027: Low income, high prices drive Crisis in north; aid to refugees at risk amid funding shortage",
-          "dateOriginal": "2026-11-10T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "FEWS NET",
-          "format": "Analysis",
-          "themes": [
-            "Agriculture",
-            "Food and Nutrition"
-          ],
-          "disasterTypes": [
-            "Flood",
-            "Land Slide"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
-            "https://reliefweb.int/sites/default/files/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/cb/50/cb50abac-5fe3-489b-91a9-25ed8211a624.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-food-security-outlook-october-2026-may-2027-low-income-high-prices-drive-crisis-north-aid-refugees-risk-amid-funding-shortage",
-          "localThumbnail": "./assets/report-thumbs/rw-4237838.png"
-        },
-        {
-          "id": "4237460",
-          "title": "Apercu de l'opération du Burundi - 31 octobre 2026",
-          "dateOriginal": "2026-11-09T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "UNHCR",
-          "format": "Situation Report",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
-            "https://reliefweb.int/sites/default/files/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/57/09/57094ff2-ad17-580e-8b2a-7a90eb5a79ec.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/apercu-de-loperation-du-burundi-31-octobre-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4237460.png"
-        },
-        {
-          "id": "4237449",
-          "title": "Burundi Operational Overview - 31 October 2026",
-          "dateOriginal": "2026-11-09T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "UNHCR",
-          "format": "Analysis",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
-            "https://reliefweb.int/sites/default/files/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ea/71/ea71bd90-912b-568d-b47b-60996cac03c3.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-operational-overview-31-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4237449.png"
-        },
-        {
-          "id": "4237609",
-          "title": "Burundi Flood Imminent Crisis 2026 - Imminent DREF Operation (MDRBI028)",
-          "dateOriginal": "2026-11-09T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "IFRC",
-          "format": "Situation Report",
-          "themes": [
-            "Disaster Management",
-            "Health",
-            "Shelter and Non-Food Items",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [
-            "Epidemic",
-            "Flood",
-            "Land Slide"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
-            "https://reliefweb.int/sites/default/files/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/f6/e7/f6e7b96e-4119-43c1-a15c-cc1924818604.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-flood-imminent-crisis-2026-imminent-dref-operation-mdrbi028",
-          "localThumbnail": "./assets/report-thumbs/rw-4237609.png"
-        },
-        {
-          "id": "4237389",
-          "title": "Burundi - Suivi des flux de populations - Six points de suivi des flux (Réponse Ebola - juillet 2026)",
-          "dateOriginal": "2026-11-08T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "IOM",
-          "format": "Infographic",
-          "themes": [
-            "Health",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [
-            "Epidemic"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
-            "https://reliefweb.int/sites/default/files/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/a3/53a31eed-c5ac-55f2-8ca3-086cff09d3bb.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-flux-de-populations-six-points-de-suivi-des-flux-reponse-ebola-juillet-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4237389.png"
-        },
-        {
-          "id": "4237204",
-          "title": "Burundi — Internal Displacement Dashboard (June 2026)",
-          "dateOriginal": "2026-11-06T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "IOM",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
-            "https://reliefweb.int/sites/default/files/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/54/b0/54b069e8-051d-589a-915f-3966acc890c7.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-internal-displacement-dashboard-june-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4237204.png"
-        },
-        {
-          "id": "4237203",
-          "title": "Burundi — Tableau de bord des déplacements internes (juin 2026)",
-          "dateOriginal": "2026-11-06T00:00:00+00:00",
-          "primaryCountry": "Burundi",
-          "primaryCountryIso3": "bdi",
-          "primaryCountryLocation": {
-            "lat": -3.53,
-            "lon": 29.89
-          },
-          "source": "IOM",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
-            "https://reliefweb.int/sites/default/files/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/68/26/68267af5-b117-5511-bbc6-a96b5f7f730c.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/burundi/burundi-tableau-de-bord-des-deplacements-internes-juin-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4237203.png"
-        }
-      ],
-      "enrichmentStatus": "complete"
-    },
-    {
-      "name": "Rwanda",
-      "shortname": "Rwanda",
-      "iso3": "rwa",
-      "location": {
-        "lat": -1.87,
-        "lon": 29.92
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 15,
-      "reports7d": 1,
-      "previous7d": 8,
-      "change7d": -87.5,
-      "uniqueSources": 9,
-      "themeBreadth": 8,
-      "formatBreadth": 5,
-      "topThemes": [
-        {
-          "name": "Protection and Human Rights",
-          "count": 13
-        },
-        {
-          "name": "Peacekeeping and Peacebuilding",
-          "count": 2
-        },
-        {
-          "name": "Camp Coordination and Camp Management",
-          "count": 1
-        },
-        {
-          "name": "Education",
-          "count": 1
-        },
-        {
-          "name": "Health",
-          "count": 1
-        },
-        {
-          "name": "Recovery and Reconstruction",
-          "count": 1
-        },
-        {
-          "name": "Shelter and Non-Food Items",
-          "count": 1
-        },
-        {
-          "name": "Water Sanitation Hygiene",
-          "count": 1
-        }
-      ],
-      "topSources": [
-        {
-          "name": "UNHCR",
-          "count": 7
-        },
-        {
-          "name": "IOM",
-          "count": 3
-        },
-        {
-          "name": "SeeD",
-          "count": 2
-        },
-        {
-          "name": "Govt. Rwanda",
-          "count": 1
-        },
-        {
-          "name": "Govt. Sweden",
-          "count": 1
-        },
-        {
-          "name": "IFRC",
-          "count": 1
-        },
-        {
-          "name": "Interpeace",
-          "count": 1
-        },
-        {
-          "name": "Save the Children",
-          "count": 1
-        },
-        {
-          "name": "USCRI",
-          "count": 1
-        }
-      ],
-      "topFormats": [
-        {
-          "name": "News and Press Release",
-          "count": 8
-        },
-        {
-          "name": "Infographic",
-          "count": 4
-        },
-        {
-          "name": "Analysis",
-          "count": 1
-        },
-        {
-          "name": "Evaluation and Lessons Learned",
-          "count": 1
-        },
-        {
-          "name": "Situation Report",
-          "count": 1
-        }
-      ],
-      "disasterTypes": [],
-      "timeline": [
-        {
-          "date": "2026-11-06T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-07T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-08T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-09T00:00:00+00:00",
-          "count": 4
-        },
-        {
-          "date": "2026-11-10T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-16T00:00:00+00:00",
-          "count": 7
-        },
-        {
-          "date": "2026-11-17T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-20T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-22T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-23T00:00:00+00:00",
-          "count": 1
-        }
-      ],
-      "recentReports": [
-        {
-          "id": "4239519",
-          "title": "Rwanda Population Movement 2025 - DREF Final Report MDRRW024",
-          "dateOriginal": "2026-11-23T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "IFRC",
-          "format": "Situation Report",
-          "themes": [
-            "Education",
-            "Health",
-            "Protection and Human Rights",
-            "Recovery and Reconstruction",
-            "Shelter and Non-Food Items",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
-            "https://reliefweb.int/sites/default/files/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/9b/fe/9bfeeafb-8cc3-443f-8531-747eece84755.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/rwanda-population-movement-2025-dref-final-report-mdrrw024",
-          "localThumbnail": "./assets/report-thumbs/rw-4239519.png"
-        },
-        {
-          "id": "4239062",
-          "title": "Statement: USCRI Urges European Countries to Stop Plans to Send People Who Sought Asylum to Rwanda",
-          "dateOriginal": "2026-11-19T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "USCRI",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/statement-uscri-urges-european-countries-stop-plans-send-people-who-sought-asylum-rwanda"
-        },
-        {
-          "id": "4238808",
-          "title": "Déclaration du HCR sur la participation du Haut Commissaire à une réunion à Vienne avec cinq gouvernements européens et le Rwanda",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "UNHCR",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/declaration-du-hcr-sur-la-participation-du-haut-commissaire-une-reunion-vienne-avec-cinq-gouvernements-europeens-et-le-rwanda"
-        },
-        {
-          "id": "4238810",
-          "title": "Declaración de ACNUR sobre la participación del Alto Comisionado en una reunión con cinco gobiernos europeos y Ruanda en Viena",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "UNHCR",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/declaracion-de-acnur-sobre-la-participacion-del-alto-comisionado-en-una-reunion-con-cinco-gobiernos-europeos-y-ruanda-en-viena"
-        },
-        {
-          "id": "4238806",
-          "title": "UNHCR statement on High Commissioner’s participation in meeting with five European governments and Rwanda in Vienna",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "UNHCR",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/unhcr-statement-high-commissioners-participation-meeting-five-european-governments-and-rwanda-vienna"
-        },
-        {
-          "id": "4238525",
-          "title": "Déclaration de l’OIM sur les dispositifs de plateformes de retour UE–Rwanda",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "IOM",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/declaration-de-loim-sur-les-dispositifs-de-plateformes-de-retour-ue-rwanda"
-        },
-        {
-          "id": "4238520",
-          "title": "IOM Statement: EU–Rwanda Return Hub Arrangements",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "IOM",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/iom-statement-eu-rwanda-return-hub-arrangements"
-        },
-        {
-          "id": "4238530",
-          "title": "EU states’ Rwanda deportation plan raises serious alarms for children",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "Save the Children",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/eu-states-rwanda-deportation-plan-raises-serious-alarms-children"
-        },
-        {
-          "id": "4238528",
-          "title": "Declaración de la OIM sobre los acuerdos relativos a los centros de retorno entre la UE y Ruanda",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "IOM",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/declaracion-de-la-oim-sobre-los-acuerdos-relativos-los-centros-de-retorno-entre-la-ue-y-ruanda"
-        },
-        {
-          "id": "4238659",
-          "title": "UNHCR Rwanda - DR Congolese Forcibly Displaced Population Figures - 31 October 2026",
-          "dateOriginal": "2026-11-09T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
-            "https://reliefweb.int/sites/default/files/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/0c/06/0c062e9d-e0e9-5c0a-b75c-1f4344565b93.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-dr-congolese-forcibly-displaced-population-figures-31-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4238659.png"
-        },
-        {
-          "id": "4238664",
-          "title": "UNHCR Rwanda - Population Statistics Dashboard - 31 October 2026",
-          "dateOriginal": "2026-11-09T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Camp Coordination and Camp Management",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
-            "https://reliefweb.int/sites/default/files/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/a1/d3/a1d34b58-0e03-5050-b096-392aa3e601aa.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-population-statistics-dashboard-31-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4238664.png"
-        },
-        {
-          "id": "4238663",
-          "title": "UNHCR Rwanda - Total Forcibly Displaced Population Figures - 31 October 2026",
-          "dateOriginal": "2026-11-09T00:00:00+00:00",
-          "primaryCountry": "Rwanda",
-          "primaryCountryIso3": "rwa",
-          "primaryCountryLocation": {
-            "lat": -1.87,
-            "lon": 29.92
-          },
-          "source": "UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
-            "https://reliefweb.int/sites/default/files/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/18/a1/18a1abb6-efaf-5ccd-b4a3-d89a8cf63f35.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-total-forcibly-displaced-population-figures-31-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4238663.png"
-        }
-      ],
-      "enrichmentStatus": "complete"
-    },
-    {
       "name": "Mozambique",
       "shortname": "Mozambique",
       "iso3": "moz",
@@ -19602,7 +19584,7 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 14,
+      "reports30d": 13,
       "reports7d": 1,
       "previous7d": 4,
       "change7d": -75,
@@ -20166,7 +20148,7 @@
       "countryUrl": "",
       "reports30d": 13,
       "reports7d": 0,
-      "previous7d": 4,
+      "previous7d": 3,
       "change7d": -100,
       "uniqueSources": 8,
       "themeBreadth": 12,
@@ -21311,8 +21293,8 @@
       "countryUrl": "",
       "reports30d": 12,
       "reports7d": 1,
-      "previous7d": 6,
-      "change7d": -83.33333333333334,
+      "previous7d": 4,
+      "change7d": -75,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -21867,9 +21849,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 10,
-      "reports7d": 4,
-      "previous7d": 3,
-      "change7d": 33.33333333333333,
+      "reports7d": 3,
+      "previous7d": 4,
+      "change7d": -25,
       "uniqueSources": 11,
       "themeBreadth": 12,
       "formatBreadth": 5,
@@ -22428,9 +22410,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 9,
-      "reports7d": 3,
+      "reports7d": 2,
       "previous7d": 4,
-      "change7d": -25,
+      "change7d": -50,
       "uniqueSources": 17,
       "themeBreadth": 11,
       "formatBreadth": 5,
@@ -23075,8 +23057,8 @@
       "countryUrl": "",
       "reports30d": 9,
       "reports7d": 0,
-      "previous7d": 3,
-      "change7d": -100,
+      "previous7d": 0,
+      "change7d": null,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -23589,9 +23571,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 8,
-      "reports7d": 3,
-      "previous7d": 2,
-      "change7d": 50,
+      "reports7d": 1,
+      "previous7d": 4,
+      "change7d": -75,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -23639,9 +23621,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 7,
-      "reports7d": 2,
+      "reports7d": 1,
       "previous7d": 3,
-      "change7d": -33.33333333333333,
+      "change7d": -66.66666666666666,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -23692,9 +23674,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 7,
-      "reports7d": 2,
-      "previous7d": 3,
-      "change7d": -33.33333333333333,
+      "reports7d": 1,
+      "previous7d": 4,
+      "change7d": -75,
       "uniqueSources": 4,
       "themeBreadth": 6,
       "formatBreadth": 4,
@@ -24081,9 +24063,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 7,
-      "reports7d": 3,
-      "previous7d": 1,
-      "change7d": 200,
+      "reports7d": 1,
+      "previous7d": 2,
+      "change7d": -50,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -24134,9 +24116,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 6,
-      "reports7d": 3,
-      "previous7d": 2,
-      "change7d": 50,
+      "reports7d": 2,
+      "previous7d": 3,
+      "change7d": -33.33333333333333,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -24210,8 +24192,8 @@
       "countryUrl": "",
       "reports30d": 5,
       "reports7d": 2,
-      "previous7d": 2,
-      "change7d": 0,
+      "previous7d": 1,
+      "change7d": 100,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -24235,7 +24217,7 @@
       "countryUrl": "",
       "reports30d": 5,
       "reports7d": 0,
-      "previous7d": 2,
+      "previous7d": 1,
       "change7d": -100,
       "uniqueSources": 0,
       "themeBreadth": 0,
@@ -24574,289 +24556,6 @@
       "enrichmentStatus": "pending-daily"
     },
     {
-      "name": "Côte d'Ivoire",
-      "shortname": "Côte d'Ivoire",
-      "iso3": "civ",
-      "location": {
-        "lat": 7.81,
-        "lon": -5.38
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 4,
-      "reports7d": 0,
-      "previous7d": 2,
-      "change7d": -100,
-      "uniqueSources": 3,
-      "themeBreadth": 6,
-      "formatBreadth": 2,
-      "topThemes": [
-        {
-          "name": "Agriculture",
-          "count": 2
-        },
-        {
-          "name": "Food and Nutrition",
-          "count": 2
-        },
-        {
-          "name": "Climate Change and Environment",
-          "count": 1
-        },
-        {
-          "name": "Coordination",
-          "count": 1
-        },
-        {
-          "name": "Education",
-          "count": 1
-        },
-        {
-          "name": "Health",
-          "count": 1
-        }
-      ],
-      "topSources": [
-        {
-          "name": "WFP",
-          "count": 2
-        },
-        {
-          "name": "FAO",
-          "count": 1
-        },
-        {
-          "name": "WHO",
-          "count": 1
-        }
-      ],
-      "topFormats": [
-        {
-          "name": "News and Press Release",
-          "count": 3
-        },
-        {
-          "name": "Situation Report",
-          "count": 1
-        }
-      ],
-      "disasterTypes": [
-        {
-          "name": "Drought",
-          "count": 1
-        },
-        {
-          "name": "Epidemic",
-          "count": 1
-        },
-        {
-          "name": "Flood",
-          "count": 1
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-10-31T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-01T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-02T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-03T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-04T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-05T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-06T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-07T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-08T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-09T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-10T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-16T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-17T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19T00:00:00+00:00",
-          "count": 1
-        }
-      ],
-      "recentReports": [
-        {
-          "id": "4239065",
-          "title": "WFP Côte d’Ivoire Women Adapt Project, November 2026 [EN/FR]",
-          "dateOriginal": "2026-11-19T00:00:00+00:00",
-          "primaryCountry": "Côte d'Ivoire",
-          "primaryCountryIso3": "civ",
-          "primaryCountryLocation": {
-            "lat": 7.81,
-            "lon": -5.38
-          },
-          "source": "WFP",
-          "format": "News and Press Release",
-          "themes": [
-            "Climate Change and Environment",
-            "Coordination"
-          ],
-          "disasterTypes": [
-            "Drought"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
-            "https://reliefweb.int/sites/default/files/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png",
-            "https://reliefweb.int/sites/default/files/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/cote-divoire/wfp-cote-divoire-women-adapt-project-november-2026-enfr",
-          "localThumbnail": "./assets/report-thumbs/rw-4239065.png"
-        },
-        {
-          "id": "4238781",
-          "title": "GIEWS Country Brief: Côte d'Ivoire, 16-November-2026",
-          "dateOriginal": "2026-11-16T00:00:00+00:00",
-          "primaryCountry": "Côte d'Ivoire",
-          "primaryCountryIso3": "civ",
-          "primaryCountryLocation": {
-            "lat": 7.81,
-            "lon": -5.38
-          },
-          "source": "FAO",
-          "format": "News and Press Release",
-          "themes": [
-            "Agriculture",
-            "Food and Nutrition"
-          ],
-          "disasterTypes": [
-            "Flood"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
-            "https://reliefweb.int/sites/default/files/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/cote-divoire/giews-country-brief-cote-divoire-16-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4238781.png"
-        },
-        {
-          "id": "4237367",
-          "title": "Disease Outbreak News: Yellow fever - WHO African Region (6 November 2026)",
-          "dateOriginal": "2026-11-06T00:00:00+00:00",
-          "primaryCountry": "Côte d'Ivoire",
-          "primaryCountryIso3": "civ",
-          "primaryCountryLocation": {
-            "lat": 7.81,
-            "lon": -5.38
-          },
-          "source": "WHO",
-          "format": "News and Press Release",
-          "themes": [
-            "Health"
-          ],
-          "disasterTypes": [
-            "Epidemic"
-          ],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/cote-divoire/disease-outbreak-news-yellow-fever-who-african-region-6-november-2026"
-        },
-        {
-          "id": "4239265",
-          "title": "WFP Côte d’Ivoire Country Brief, October 2026",
-          "dateOriginal": "2026-10-31T00:00:00+00:00",
-          "primaryCountry": "Côte d'Ivoire",
-          "primaryCountryIso3": "civ",
-          "primaryCountryLocation": {
-            "lat": 7.81,
-            "lon": -5.38
-          },
-          "source": "WFP",
-          "format": "Situation Report",
-          "themes": [
-            "Agriculture",
-            "Education",
-            "Food and Nutrition"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
-            "https://reliefweb.int/sites/default/files/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/cote-divoire/wfp-cote-divoire-country-brief-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4239265.png"
-        }
-      ],
-      "enrichmentStatus": "complete"
-    },
-    {
       "name": "Cuba",
       "shortname": "Cuba",
       "iso3": "cub",
@@ -24917,9 +24616,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 4,
-      "reports7d": 2,
+      "reports7d": 1,
       "previous7d": 1,
-      "change7d": 100,
+      "change7d": 0,
       "uniqueSources": 3,
       "themeBreadth": 6,
       "formatBreadth": 3,
@@ -25309,8 +25008,8 @@
       "countryUrl": "",
       "reports30d": 4,
       "reports7d": 0,
-      "previous7d": 1,
-      "change7d": -100,
+      "previous7d": 0,
+      "change7d": null,
       "uniqueSources": 2,
       "themeBreadth": 6,
       "formatBreadth": 2,
@@ -25702,6 +25401,289 @@
       "timeline": [],
       "recentReports": [],
       "enrichmentStatus": "pending-daily"
+    },
+    {
+      "name": "Côte d'Ivoire",
+      "shortname": "Côte d'Ivoire",
+      "iso3": "civ",
+      "location": {
+        "lat": 7.81,
+        "lon": -5.38
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 3,
+      "reports7d": 0,
+      "previous7d": 1,
+      "change7d": -100,
+      "uniqueSources": 3,
+      "themeBreadth": 6,
+      "formatBreadth": 2,
+      "topThemes": [
+        {
+          "name": "Agriculture",
+          "count": 2
+        },
+        {
+          "name": "Food and Nutrition",
+          "count": 2
+        },
+        {
+          "name": "Climate Change and Environment",
+          "count": 1
+        },
+        {
+          "name": "Coordination",
+          "count": 1
+        },
+        {
+          "name": "Education",
+          "count": 1
+        },
+        {
+          "name": "Health",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "WFP",
+          "count": 2
+        },
+        {
+          "name": "FAO",
+          "count": 1
+        },
+        {
+          "name": "WHO",
+          "count": 1
+        }
+      ],
+      "topFormats": [
+        {
+          "name": "News and Press Release",
+          "count": 3
+        },
+        {
+          "name": "Situation Report",
+          "count": 1
+        }
+      ],
+      "disasterTypes": [
+        {
+          "name": "Drought",
+          "count": 1
+        },
+        {
+          "name": "Epidemic",
+          "count": 1
+        },
+        {
+          "name": "Flood",
+          "count": 1
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-31T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-01T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-02T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-03T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-04T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-05T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-06T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-07T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-08T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-09T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-10T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-11T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-17T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-18T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19T00:00:00+00:00",
+          "count": 1
+        }
+      ],
+      "recentReports": [
+        {
+          "id": "4239065",
+          "title": "WFP Côte d’Ivoire Women Adapt Project, November 2026 [EN/FR]",
+          "dateOriginal": "2026-11-19T00:00:00+00:00",
+          "primaryCountry": "Côte d'Ivoire",
+          "primaryCountryIso3": "civ",
+          "primaryCountryLocation": {
+            "lat": 7.81,
+            "lon": -5.38
+          },
+          "source": "WFP",
+          "format": "News and Press Release",
+          "themes": [
+            "Climate Change and Environment",
+            "Coordination"
+          ],
+          "disasterTypes": [
+            "Drought"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
+            "https://reliefweb.int/sites/default/files/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/3c/02/3c021b42-e186-4a73-ba07-6b83e03ffcb2.png",
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png",
+            "https://reliefweb.int/sites/default/files/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/d4/6f/d46f7da5-1645-4af4-baa5-275f53afdaa4.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/cote-divoire/wfp-cote-divoire-women-adapt-project-november-2026-enfr",
+          "localThumbnail": "./assets/report-thumbs/rw-4239065.png"
+        },
+        {
+          "id": "4238781",
+          "title": "GIEWS Country Brief: Côte d'Ivoire, 16-November-2026",
+          "dateOriginal": "2026-11-16T00:00:00+00:00",
+          "primaryCountry": "Côte d'Ivoire",
+          "primaryCountryIso3": "civ",
+          "primaryCountryLocation": {
+            "lat": 7.81,
+            "lon": -5.38
+          },
+          "source": "FAO",
+          "format": "News and Press Release",
+          "themes": [
+            "Agriculture",
+            "Food and Nutrition"
+          ],
+          "disasterTypes": [
+            "Flood"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
+            "https://reliefweb.int/sites/default/files/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/0c/e4/0ce48990-b16a-430b-844e-19d20c2434fc.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/cote-divoire/giews-country-brief-cote-divoire-16-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4238781.png"
+        },
+        {
+          "id": "4237367",
+          "title": "Disease Outbreak News: Yellow fever - WHO African Region (6 November 2026)",
+          "dateOriginal": "2026-11-06T00:00:00+00:00",
+          "primaryCountry": "Côte d'Ivoire",
+          "primaryCountryIso3": "civ",
+          "primaryCountryLocation": {
+            "lat": 7.81,
+            "lon": -5.38
+          },
+          "source": "WHO",
+          "format": "News and Press Release",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/cote-divoire/disease-outbreak-news-yellow-fever-who-african-region-6-november-2026"
+        },
+        {
+          "id": "4239265",
+          "title": "WFP Côte d’Ivoire Country Brief, October 2026",
+          "dateOriginal": "2026-10-31T00:00:00+00:00",
+          "primaryCountry": "Côte d'Ivoire",
+          "primaryCountryIso3": "civ",
+          "primaryCountryLocation": {
+            "lat": 7.81,
+            "lon": -5.38
+          },
+          "source": "WFP",
+          "format": "Situation Report",
+          "themes": [
+            "Agriculture",
+            "Education",
+            "Food and Nutrition"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
+            "https://reliefweb.int/sites/default/files/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/cd/dc/cddcb98f-5fc5-42bd-b450-aa691083a128.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/cote-divoire/wfp-cote-divoire-country-brief-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4239265.png"
+        }
+      ],
+      "enrichmentStatus": "complete"
     },
     {
       "name": "Congo",
@@ -26353,9 +26335,9 @@
       "overview": "",
       "countryUrl": "",
       "reports30d": 3,
-      "reports7d": 1,
-      "previous7d": 0,
-      "change7d": null,
+      "reports7d": 0,
+      "previous7d": 1,
+      "change7d": -100,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -26899,7 +26881,7 @@
       "countryUrl": "",
       "reports30d": 3,
       "reports7d": 0,
-      "previous7d": 2,
+      "previous7d": 1,
       "change7d": -100,
       "uniqueSources": 2,
       "themeBreadth": 3,
@@ -27085,31 +27067,6 @@
       "countryUrl": "",
       "reports30d": 3,
       "reports7d": 0,
-      "previous7d": 2,
-      "change7d": -100,
-      "uniqueSources": 0,
-      "themeBreadth": 0,
-      "formatBreadth": 0,
-      "topThemes": [],
-      "topSources": [],
-      "topFormats": [],
-      "disasterTypes": [],
-      "timeline": [],
-      "recentReports": [],
-      "enrichmentStatus": "pending-daily"
-    },
-    {
-      "name": "Tunisia",
-      "shortname": "Tunisia",
-      "iso3": "tun",
-      "location": {
-        "lat": 34.11,
-        "lon": 9.56
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 3,
-      "reports7d": 0,
       "previous7d": 0,
       "change7d": null,
       "uniqueSources": 0,
@@ -27135,8 +27092,8 @@
       "countryUrl": "",
       "reports30d": 3,
       "reports7d": 0,
-      "previous7d": 1,
-      "change7d": -100,
+      "previous7d": 0,
+      "change7d": null,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -27160,7 +27117,7 @@
       "countryUrl": "",
       "reports30d": 3,
       "reports7d": 0,
-      "previous7d": 3,
+      "previous7d": 2,
       "change7d": -100,
       "uniqueSources": 0,
       "themeBreadth": 0,
@@ -27235,8 +27192,8 @@
       "countryUrl": "",
       "reports30d": 2,
       "reports7d": 0,
-      "previous7d": 1,
-      "change7d": -100,
+      "previous7d": 0,
+      "change7d": null,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -27738,8 +27695,8 @@
       "countryUrl": "",
       "reports30d": 1,
       "reports7d": 0,
-      "previous7d": 1,
-      "change7d": -100,
+      "previous7d": 0,
+      "change7d": null,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -28765,6 +28722,31 @@
       "enrichmentStatus": "pending-daily"
     },
     {
+      "name": "Tunisia",
+      "shortname": "Tunisia",
+      "iso3": "tun",
+      "location": {
+        "lat": 34.11,
+        "lon": 9.56
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 1,
+      "reports7d": 0,
+      "previous7d": 0,
+      "change7d": null,
+      "uniqueSources": 0,
+      "themeBreadth": 0,
+      "formatBreadth": 0,
+      "topThemes": [],
+      "topSources": [],
+      "topFormats": [],
+      "disasterTypes": [],
+      "timeline": [],
+      "recentReports": [],
+      "enrichmentStatus": "pending-daily"
+    },
+    {
       "name": "URY",
       "shortname": "URY",
       "iso3": "ury",
@@ -28914,25 +28896,6 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240228.png"
     },
     {
-      "id": "4240240",
-      "title": "New day to end child marriage must result in action",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "Plan International",
-      "format": "News and Press Release",
-      "themes": [
-        "Gender",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/new-day-end-child-marriage-must-result-action"
-    },
-    {
       "id": "4240234",
       "title": "Factsheet 2026: Education Aid Cuts Are Jeopardizing the Future of Children with Disabilities - A call to action for donors",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -28985,6 +28948,191 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240238.png"
     },
     {
+      "id": "4240233",
+      "title": "Factsheet 2026: Health Aid Cuts Are Putting Global Health Equity at Risk - A call to action for donors",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "HI",
+      "format": "Analysis",
+      "themes": [
+        "Health",
+        "Humanitarian Financing"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
+        "https://reliefweb.int/sites/default/files/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/factsheet-2026-health-aid-cuts-are-putting-global-health-equity-risk-call-action-donors",
+      "localThumbnail": "./assets/report-thumbs/rw-4240233.png"
+    },
+    {
+      "id": "4240240",
+      "title": "New day to end child marriage must result in action",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "Plan International",
+      "format": "News and Press Release",
+      "themes": [
+        "Gender",
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/new-day-end-child-marriage-must-result-action"
+    },
+    {
+      "id": "4240259",
+      "title": "UNHCR Ukraine Factsheet, September 2026",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Ukraine",
+      "primaryCountryIso3": "ukr",
+      "primaryCountryLocation": {
+        "lat": 49.32,
+        "lon": 31.32
+      },
+      "source": "UNHCR",
+      "format": "News and Press Release",
+      "themes": [
+        "Coordination",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
+        "https://reliefweb.int/sites/default/files/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-factsheet-september-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240259.png"
+    },
+    {
+      "id": "4240255",
+      "title": "UNHCR Austria Factsheet, September 2026",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Austria",
+      "primaryCountryIso3": "aut",
+      "primaryCountryLocation": {
+        "lat": 47.61,
+        "lon": 14.3
+      },
+      "source": "UNHCR",
+      "format": "News and Press Release",
+      "themes": [
+        "Coordination",
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
+        "https://reliefweb.int/sites/default/files/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/austria/unhcr-austria-factsheet-september-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240255.png"
+    },
+    {
+      "id": "4240257",
+      "title": "UNHCR Sweden Fact Sheet, September 2026",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Sweden",
+      "primaryCountryIso3": "swe",
+      "primaryCountryLocation": {
+        "lat": 64.96,
+        "lon": 17.68
+      },
+      "source": "UNHCR",
+      "format": "News and Press Release",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
+        "https://reliefweb.int/sites/default/files/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/sweden/unhcr-sweden-fact-sheet-september-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240257.png"
+    },
+    {
+      "id": "4240258",
+      "title": "UNHCR Latvia Factsheet, September 2026",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Latvia",
+      "primaryCountryIso3": "lva",
+      "primaryCountryLocation": {
+        "lat": 56.96,
+        "lon": 24.86
+      },
+      "source": "UNHCR",
+      "format": "News and Press Release",
+      "themes": [
+        "Coordination",
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
+        "https://reliefweb.int/sites/default/files/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/latvia/unhcr-latvia-factsheet-september-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240258.png"
+    },
+    {
+      "id": "4240266",
+      "title": "The Systems Beneath Recovery: What WASH in Health Reveals About Recovery Readiness in Ukraine",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Ukraine",
+      "primaryCountryIso3": "ukr",
+      "primaryCountryLocation": {
+        "lat": 49.32,
+        "lon": 31.32
+      },
+      "source": "WeWorld",
+      "format": "Analysis",
+      "themes": [
+        "Health",
+        "Recovery and Reconstruction",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
+        "https://reliefweb.int/sites/default/files/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/ukraine/systems-beneath-recovery-what-wash-health-reveals-about-recovery-readiness-ukraine",
+      "localThumbnail": "./assets/report-thumbs/rw-4240266.png"
+    },
+    {
       "id": "4240246",
       "title": "UNHCR Italy Factsheet, September 2026",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -29011,87 +29159,6 @@
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/italy/unhcr-italy-factsheet-september-2026",
       "localThumbnail": "./assets/report-thumbs/rw-4240246.png"
-    },
-    {
-      "id": "4240245",
-      "title": "UNHCR Greece Factsheet - September 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Greece",
-      "primaryCountryIso3": "grc",
-      "primaryCountryLocation": {
-        "lat": 38.59,
-        "lon": 23.83
-      },
-      "source": "UNHCR",
-      "format": "News and Press Release",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
-        "https://reliefweb.int/sites/default/files/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/greece/unhcr-greece-factsheet-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240245.png"
-    },
-    {
-      "id": "4240233",
-      "title": "Factsheet 2026: Health Aid Cuts Are Putting Global Health Equity at Risk - A call to action for donors",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "HI",
-      "format": "Analysis",
-      "themes": [
-        "Health",
-        "Humanitarian Financing"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
-        "https://reliefweb.int/sites/default/files/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/b0/78/b07826bc-d9f1-51b9-bb12-875755f65cad.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/factsheet-2026-health-aid-cuts-are-putting-global-health-equity-risk-call-action-donors",
-      "localThumbnail": "./assets/report-thumbs/rw-4240233.png"
-    },
-    {
-      "id": "4240244",
-      "title": "UNHCR Iceland Fact Sheet, September 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Iceland",
-      "primaryCountryIso3": "isl",
-      "primaryCountryLocation": {
-        "lat": 65,
-        "lon": -18.61
-      },
-      "source": "UNHCR",
-      "format": "News and Press Release",
-      "themes": [
-        "Contributions",
-        "Education",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
-        "https://reliefweb.int/sites/default/files/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/iceland/unhcr-iceland-fact-sheet-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240244.png"
     },
     {
       "id": "4240248",
@@ -29147,6 +29214,33 @@
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/cyprus/unhcr-cyprus-factsheet-september-2026",
       "localThumbnail": "./assets/report-thumbs/rw-4240247.png"
+    },
+    {
+      "id": "4240245",
+      "title": "UNHCR Greece Factsheet - September 2026",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Greece",
+      "primaryCountryIso3": "grc",
+      "primaryCountryLocation": {
+        "lat": 38.59,
+        "lon": 23.83
+      },
+      "source": "UNHCR",
+      "format": "News and Press Release",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
+        "https://reliefweb.int/sites/default/files/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/c0/85/c0853778-c781-41ca-b3e1-4f8d23093c05.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/greece/unhcr-greece-factsheet-september-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240245.png"
     },
     {
       "id": "4240251",
@@ -29233,59 +29327,33 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240252.png"
     },
     {
-      "id": "4240255",
-      "title": "UNHCR Austria Factsheet, September 2026",
+      "id": "4240244",
+      "title": "UNHCR Iceland Fact Sheet, September 2026",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Austria",
-      "primaryCountryIso3": "aut",
+      "primaryCountry": "Iceland",
+      "primaryCountryIso3": "isl",
       "primaryCountryLocation": {
-        "lat": 47.61,
-        "lon": 14.3
+        "lat": 65,
+        "lon": -18.61
       },
       "source": "UNHCR",
       "format": "News and Press Release",
       "themes": [
-        "Coordination",
+        "Contributions",
+        "Education",
         "Protection and Human Rights"
       ],
       "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
       "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
-        "https://reliefweb.int/sites/default/files/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/82/cf/82cf17f2-a8c1-4655-bc8a-34284f196102.png"
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
+        "https://reliefweb.int/sites/default/files/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/a3/4e/a34e8ec8-7fd3-4aa1-888c-abb1738fff53.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/austria/unhcr-austria-factsheet-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240255.png"
-    },
-    {
-      "id": "4240257",
-      "title": "UNHCR Sweden Fact Sheet, September 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Sweden",
-      "primaryCountryIso3": "swe",
-      "primaryCountryLocation": {
-        "lat": 64.96,
-        "lon": 17.68
-      },
-      "source": "UNHCR",
-      "format": "News and Press Release",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
-        "https://reliefweb.int/sites/default/files/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/1d/06/1d06ad45-8693-45d1-8e0d-6ec7d148bdb6.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/sweden/unhcr-sweden-fact-sheet-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240257.png"
+      "url": "https://reliefweb.int/report/iceland/unhcr-iceland-fact-sheet-september-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240244.png"
     },
     {
       "id": "4240254",
@@ -29315,90 +29383,33 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240254.png"
     },
     {
-      "id": "4240259",
-      "title": "UNHCR Ukraine Factsheet, September 2026",
+      "id": "4240250",
+      "title": "WFP Indonesia Country Brief, September 2026",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Ukraine",
-      "primaryCountryIso3": "ukr",
+      "primaryCountry": "Indonesia",
+      "primaryCountryIso3": "idn",
       "primaryCountryLocation": {
-        "lat": 49.32,
-        "lon": 31.32
+        "lat": -2.28,
+        "lon": 117.37
       },
-      "source": "UNHCR",
-      "format": "News and Press Release",
+      "source": "WFP",
+      "format": "Situation Report",
       "themes": [
-        "Coordination",
-        "Protection and Human Rights",
-        "Shelter and Non-Food Items"
+        "Disaster Management",
+        "Education",
+        "Food and Nutrition"
       ],
       "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
       "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
-        "https://reliefweb.int/sites/default/files/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/98/48/98484cd8-c03c-4167-8049-b801f5ac7bb9.png"
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
+        "https://reliefweb.int/sites/default/files/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-factsheet-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240259.png"
-    },
-    {
-      "id": "4240258",
-      "title": "UNHCR Latvia Factsheet, September 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Latvia",
-      "primaryCountryIso3": "lva",
-      "primaryCountryLocation": {
-        "lat": 56.96,
-        "lon": 24.86
-      },
-      "source": "UNHCR",
-      "format": "News and Press Release",
-      "themes": [
-        "Coordination",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
-        "https://reliefweb.int/sites/default/files/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/09/ca/09ca7a38-0aa6-435b-bba4-4e5e2d8b41ac.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/latvia/unhcr-latvia-factsheet-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240258.png"
-    },
-    {
-      "id": "4240266",
-      "title": "The Systems Beneath Recovery: What WASH in Health Reveals About Recovery Readiness in Ukraine",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Ukraine",
-      "primaryCountryIso3": "ukr",
-      "primaryCountryLocation": {
-        "lat": 49.32,
-        "lon": 31.32
-      },
-      "source": "WeWorld",
-      "format": "Analysis",
-      "themes": [
-        "Health",
-        "Recovery and Reconstruction",
-        "Water Sanitation Hygiene"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
-        "https://reliefweb.int/sites/default/files/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/19/c819bcbb-fd2c-4495-af9a-e8883b257ce7.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/ukraine/systems-beneath-recovery-what-wash-health-reveals-about-recovery-readiness-ukraine",
-      "localThumbnail": "./assets/report-thumbs/rw-4240266.png"
+      "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-september-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240250.png"
     },
     {
       "id": "4240268",
@@ -29455,65 +29466,6 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240269.png"
     },
     {
-      "id": "4240267",
-      "title": "Safe, Dignified and Gender-Responsive Sanitation for Humanitarian Demining Operations in Ukraine",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Ukraine",
-      "primaryCountryIso3": "ukr",
-      "primaryCountryLocation": {
-        "lat": 49.32,
-        "lon": 31.32
-      },
-      "source": "WeWorld",
-      "format": "Analysis",
-      "themes": [
-        "Gender",
-        "Health",
-        "Mine Action",
-        "Water Sanitation Hygiene"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
-        "https://reliefweb.int/sites/default/files/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/ukraine/safe-dignified-and-gender-responsive-sanitation-humanitarian-demining-operations-ukraine",
-      "localThumbnail": "./assets/report-thumbs/rw-4240267.png"
-    },
-    {
-      "id": "4240250",
-      "title": "WFP Indonesia Country Brief, September 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Indonesia",
-      "primaryCountryIso3": "idn",
-      "primaryCountryLocation": {
-        "lat": -2.28,
-        "lon": 117.37
-      },
-      "source": "WFP",
-      "format": "Situation Report",
-      "themes": [
-        "Disaster Management",
-        "Education",
-        "Food and Nutrition"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
-        "https://reliefweb.int/sites/default/files/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/1c/b2/1cb24126-d256-41e6-bc06-1227b0ed3b9f.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/indonesia/wfp-indonesia-country-brief-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240250.png"
-    },
-    {
       "id": "4240271",
       "title": "Data for Afghanistan: Afghanistan Food Prices & Food Insecurity Report — November 2026",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -29541,35 +29493,6 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240271.png"
     },
     {
-      "id": "4240270",
-      "title": "Data for Afghanistan: Needs & Monitoring — Provincial Urgency Index, October 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Afghanistan",
-      "primaryCountryIso3": "afg",
-      "primaryCountryLocation": {
-        "lat": 33.84,
-        "lon": 66.03
-      },
-      "source": "Data for Afghanistan",
-      "format": "Other",
-      "themes": [
-        "Food and Nutrition",
-        "Health",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
-        "https://reliefweb.int/sites/default/files/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-needs-monitoring-provincial-urgency-index-october-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240270.png"
-    },
-    {
       "id": "4240288",
       "title": "RD Congo : une cinquantaine d’enfants et adultes vulnérables retrouvent leurs proches au bout de deux semaines de réunifications familiales complexes.",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -29589,24 +29512,6 @@
       "thumbnailCandidates": [],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-une-cinquantaine-denfants-et-adultes-vulnerables-retrouvent-leurs-proches-au-bout-de-deux-semaines-de-reunifications-familiales-complexes"
-    },
-    {
-      "id": "4240265",
-      "title": "Major new funding announced for Gavi’s malaria vaccine programme",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "GAVI",
-      "format": "News and Press Release",
-      "themes": [
-        "Health"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/major-new-funding-announced-gavis-malaria-vaccine-programme"
     },
     {
       "id": "4240289",
@@ -29664,6 +29569,65 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240286.png"
     },
     {
+      "id": "4240267",
+      "title": "Safe, Dignified and Gender-Responsive Sanitation for Humanitarian Demining Operations in Ukraine",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Ukraine",
+      "primaryCountryIso3": "ukr",
+      "primaryCountryLocation": {
+        "lat": 49.32,
+        "lon": 31.32
+      },
+      "source": "WeWorld",
+      "format": "Analysis",
+      "themes": [
+        "Gender",
+        "Health",
+        "Mine Action",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
+        "https://reliefweb.int/sites/default/files/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/e2/0a/e20acbce-2251-4027-bffd-024951bd39ee.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/ukraine/safe-dignified-and-gender-responsive-sanitation-humanitarian-demining-operations-ukraine",
+      "localThumbnail": "./assets/report-thumbs/rw-4240267.png"
+    },
+    {
+      "id": "4240270",
+      "title": "Data for Afghanistan: Needs & Monitoring — Provincial Urgency Index, October 2026",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Afghanistan",
+      "primaryCountryIso3": "afg",
+      "primaryCountryLocation": {
+        "lat": 33.84,
+        "lon": 66.03
+      },
+      "source": "Data for Afghanistan",
+      "format": "Other",
+      "themes": [
+        "Food and Nutrition",
+        "Health",
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
+        "https://reliefweb.int/sites/default/files/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/ae/d1/aed14b5a-c4e9-4c89-9d66-1c0c6e77f0f3.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-needs-monitoring-provincial-urgency-index-october-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240270.png"
+    },
+    {
       "id": "4240275",
       "title": "Sudan Situation: UNHCR Monthly External Update #124 - October 2026",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -29691,6 +29655,24 @@
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/sudan/sudan-situation-unhcr-monthly-external-update-124-october-2026",
       "localThumbnail": "./assets/report-thumbs/rw-4240275.png"
+    },
+    {
+      "id": "4240265",
+      "title": "Major new funding announced for Gavi’s malaria vaccine programme",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "GAVI",
+      "format": "News and Press Release",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/major-new-funding-announced-gavis-malaria-vaccine-programme"
     },
     {
       "id": "4240284",
@@ -29736,55 +29718,6 @@
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-121-arrest-and-detentionflow-monitoring-15-sep-2023-21-nov-2026",
       "localThumbnail": "./assets/report-thumbs/rw-4240294.png"
-    },
-    {
-      "id": "4240293",
-      "title": "UNHCR Brazil Fact Sheet, November 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Brazil",
-      "primaryCountryIso3": "bra",
-      "primaryCountryLocation": {
-        "lat": -9.59,
-        "lon": -51.62
-      },
-      "source": "UNHCR",
-      "format": "News and Press Release",
-      "themes": [
-        "Protection and Human Rights",
-        "Shelter and Non-Food Items"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
-        "https://reliefweb.int/sites/default/files/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/brazil/unhcr-brazil-fact-sheet-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240293.png"
-    },
-    {
-      "id": "4240297",
-      "title": "El Niño crée de nouveaux foyers de faim tandis que les conflits continuent d’alimenter le risque de famine, alertent la FAO et le PAM",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "FAO, WFP",
-      "format": "News and Press Release",
-      "themes": [
-        "Climate Change and Environment",
-        "Food and Nutrition"
-      ],
-      "disasterTypes": [
-        "Drought"
-      ],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/el-nino-cree-de-nouveaux-foyers-de-faim-tandis-que-les-conflits-continuent-dalimenter-le-risque-de-famine-alertent-la-fao-et-le-pam"
     },
     {
       "id": "4240299",
@@ -29900,27 +29833,53 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240285.png"
     },
     {
-      "id": "4240292",
-      "title": "HCR : les coupes budgétaires exposent les femmes et les filles réfugiées à un risque accru de violences basées sur le genre",
+      "id": "4240293",
+      "title": "UNHCR Brazil Fact Sheet, November 2026",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Nigeria",
-      "primaryCountryIso3": "nga",
+      "primaryCountry": "Brazil",
+      "primaryCountryIso3": "bra",
       "primaryCountryLocation": {
-        "lat": 9.59,
-        "lon": 8.11
+        "lat": -9.59,
+        "lon": -51.62
       },
       "source": "UNHCR",
       "format": "News and Press Release",
       "themes": [
-        "Contributions",
-        "Gender",
-        "Protection and Human Rights"
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items"
       ],
       "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
+        "https://reliefweb.int/sites/default/files/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/83/30/8330b955-4767-457f-a153-6ced7f2c5fe2.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/brazil/unhcr-brazil-fact-sheet-november-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240293.png"
+    },
+    {
+      "id": "4240297",
+      "title": "El Niño crée de nouveaux foyers de faim tandis que les conflits continuent d’alimenter le risque de famine, alertent la FAO et le PAM",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "FAO, WFP",
+      "format": "News and Press Release",
+      "themes": [
+        "Climate Change and Environment",
+        "Food and Nutrition"
+      ],
+      "disasterTypes": [
+        "Drought"
+      ],
       "thumbnail": "",
       "thumbnailCandidates": [],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/nigeria/hcr-les-coupes-budgetaires-exposent-les-femmes-et-les-filles-refugiees-un-risque-accru-de-violences-basees-sur-le-genre"
+      "url": "https://reliefweb.int/report/world/el-nino-cree-de-nouveaux-foyers-de-faim-tandis-que-les-conflits-continuent-dalimenter-le-risque-de-famine-alertent-la-fao-et-le-pam"
     },
     {
       "id": "4240314",
@@ -29947,6 +29906,29 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240314.png"
     },
     {
+      "id": "4240292",
+      "title": "HCR : les coupes budgétaires exposent les femmes et les filles réfugiées à un risque accru de violences basées sur le genre",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Nigeria",
+      "primaryCountryIso3": "nga",
+      "primaryCountryLocation": {
+        "lat": 9.59,
+        "lon": 8.11
+      },
+      "source": "UNHCR",
+      "format": "News and Press Release",
+      "themes": [
+        "Contributions",
+        "Gender",
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/nigeria/hcr-les-coupes-budgetaires-exposent-les-femmes-et-les-filles-refugiees-un-risque-accru-de-violences-basees-sur-le-genre"
+    },
+    {
       "id": "4240298",
       "title": "Protection and Solutions cannot wait: UNHCR launches $7.1 billion Global Appeal for 2027",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
@@ -29967,6 +29949,98 @@
       "thumbnailCandidates": [],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/world/protection-and-solutions-cannot-wait-unhcr-launches-71-billion-global-appeal-2027"
+    },
+    {
+      "id": "4240301",
+      "title": "WFP Cameroon Country Brief, November 2026",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Cameroon",
+      "primaryCountryIso3": "cmr",
+      "primaryCountryLocation": {
+        "lat": 4.81,
+        "lon": 12.21
+      },
+      "source": "WFP",
+      "format": "Situation Report",
+      "themes": [
+        "Agriculture",
+        "Education",
+        "Food and Nutrition",
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
+        "https://reliefweb.int/sites/default/files/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/cameroon/wfp-cameroon-country-brief-november-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240301.png"
+    },
+    {
+      "id": "4240316",
+      "title": "World AIDS Day 2026 - Statement by Winnie Byanyima, Executive Director of UNAIDS",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "UNAIDS",
+      "format": "News and Press Release",
+      "themes": [
+        "HIV/Aids"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/world-aids-day-2026-statement-winnie-byanyima-executive-director-unaids"
+    },
+    {
+      "id": "4240321",
+      "title": "World AIDS Day: People still don’t have access to key HIV prevention medicine",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "MSF",
+      "format": "News and Press Release",
+      "themes": [
+        "HIV/Aids"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/world-aids-day-people-still-dont-have-access-key-hiv-prevention-medicine"
+    },
+    {
+      "id": "4240273",
+      "title": "Flash floods cut families off from healthcare in Mudug, Somalia",
+      "dateOriginal": "2026-11-27T00:00:00+00:00",
+      "primaryCountry": "Somalia",
+      "primaryCountryIso3": "som",
+      "primaryCountryLocation": {
+        "lat": 5.79,
+        "lon": 47.33
+      },
+      "source": "MSF",
+      "format": "News and Press Release",
+      "themes": [
+        "Health",
+        "Shelter and Non-Food Items",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [
+        "Flash Flood"
+      ],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/somalia/flash-floods-cut-families-healthcare-mudug-somalia",
+      "localThumbnail": "./assets/report-thumbs/rw-4240273.jpg"
     },
     {
       "id": "4240308",
@@ -30027,38 +30101,8 @@
       "localThumbnail": "./assets/report-thumbs/rw-4240312.png"
     },
     {
-      "id": "4240301",
-      "title": "WFP Cameroon Country Brief, November 2026",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Cameroon",
-      "primaryCountryIso3": "cmr",
-      "primaryCountryLocation": {
-        "lat": 4.81,
-        "lon": 12.21
-      },
-      "source": "WFP",
-      "format": "Situation Report",
-      "themes": [
-        "Agriculture",
-        "Education",
-        "Food and Nutrition",
-        "Logistics and Telecommunications"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
-        "https://reliefweb.int/sites/default/files/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/ae/9d/ae9da94c-edb4-4332-bd2d-8e158072ca97.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/cameroon/wfp-cameroon-country-brief-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4240301.png"
-    },
-    {
-      "id": "4240306",
-      "title": "RDC: Présence opérationnelle des partenaires de la riposte à Ebola au Sud-Ubangi",
+      "id": "4240313",
+      "title": "Ituri — Présence opérationnelle des partenaires de la riposte à Ebola Au 15 novembre 2026",
       "dateOriginal": "2026-11-27T00:00:00+00:00",
       "primaryCountry": "Democratic Republic of the Congo",
       "primaryCountryIso3": "cod",
@@ -30069,96 +30113,22 @@
       "source": "Health Cluster, WHO",
       "format": "Map",
       "themes": [
-        "Coordination"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-        "https://reliefweb.int/sites/default/files/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/8a/5f/8a5f6597-6ae0-4980-a532-85cee76ac073.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/map/democratic-republic-congo/rdc-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-sud-ubangi",
-      "localThumbnail": "./assets/report-thumbs/rw-4240306.png"
-    },
-    {
-      "id": "4240274",
-      "title": "Hunger Hotspots FAO-WFP early warnings on acute food insecurity December 2026 to May 2027 outlook",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "FAO, WFP",
-      "format": "News and Press Release",
-      "themes": [
-        "Agriculture",
-        "Food and Nutrition",
-        "Health",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [
-        "Drought",
-        "Flood",
-        "Land Slide"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-        "https://reliefweb.int/sites/default/files/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/d1/f9/d1f98aeb-66bf-4a8f-a684-07f3cef2db41.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027-outlook",
-      "localThumbnail": "./assets/report-thumbs/rw-4240274.png"
-    },
-    {
-      "id": "4240315",
-      "title": "El Niño suma nuevos puntos críticos del hambre mientras los conflictos siguen aumentando el riesgo de hambruna, advierten la FAO y WFP",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "Sudan",
-      "primaryCountryIso3": "sdn",
-      "primaryCountryLocation": {
-        "lat": 15,
-        "lon": 30
-      },
-      "source": "FAO, WFP",
-      "format": "News and Press Release",
-      "themes": [
-        "Agriculture",
-        "Food and Nutrition",
+        "Coordination",
         "Health"
       ],
       "disasterTypes": [
-        "Drought"
+        "Epidemic"
       ],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/sudan/el-nino-suma-nuevos-puntos-criticos-del-hambre-mientras-los-conflictos-siguen-aumentando-el-riesgo-de-hambruna-advierten-la-fao-y-wfp"
-    },
-    {
-      "id": "4240091",
-      "title": "One Girl Married Every Three Seconds as World Falls Behind on Promise to End Child Marriage",
-      "dateOriginal": "2026-11-27T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "Save the Children",
-      "format": "News and Press Release",
-      "themes": [
-        "Gender",
-        "Protection and Human Rights"
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/48/1348537c-d70e-425d-8525-8dae66aac010.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/48/1348537c-d70e-425d-8525-8dae66aac010.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/13/48/1348537c-d70e-425d-8525-8dae66aac010.png",
+        "https://reliefweb.int/sites/default/files/previews/13/48/1348537c-d70e-425d-8525-8dae66aac010.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/13/48/1348537c-d70e-425d-8525-8dae66aac010.png"
       ],
-      "disasterTypes": [],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/one-girl-married-every-three-seconds-world-falls-behind-promise-end-child-marriage",
-      "localThumbnail": "./assets/report-thumbs/rw-4240091.jpg",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/images/reports/a2/72/a2720d4e-2cc6-40e4-9eec-74e88e354105.jpg"
+      "url": "https://reliefweb.int/map/democratic-republic-congo/ituri-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-15-novembre-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4240313.png"
     }
   ],
   "disasters": [
@@ -31732,7 +31702,7 @@
   ],
   "provenance": {
     "provider": "ReliefWeb API V2",
-    "queryGeneratedAt": "2026-11-29T17:52:56.586Z",
+    "queryGeneratedAt": "2026-11-30T00:18:44.627Z",
     "dateBasis": "date.original",
     "status": "published",
     "countryCounting": "primary_country.iso3",
@@ -31743,7 +31713,7 @@
     "analyticalBoundary": "Reporting intensity and momentum are information-environment signals, not humanitarian severity measures.",
     "reportThumbnailSource": "ReliefWeb file.preview preferred; report image fallback; invalid previews suppressed in UI",
     "reportThumbnailStrategy": "ReliefWeb preview metadata cached into GitHub Pages assets; browser hotlinking is not required.",
-    "reportThumbnailCacheAt": "2026-11-29T17:52:58.754Z",
+    "reportThumbnailCacheAt": "2026-11-30T00:18:46.026Z",
     "countryEnrichment": "Daily/manual ReliefWeb analytical enrichment for top-volume plus ARAC priority countries",
     "countryProfileTargetCount": 40,
     "countryProfileTopVolume": 30,
