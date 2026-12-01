@@ -194,8 +194,11 @@ function briefTitle(type,scope){
 function ensureDrawer(){
   if($('#ai-drawer'))return;
   const el=document.createElement('aside');el.id='ai-drawer';el.className='ai-drawer';el.hidden=true;el.setAttribute('aria-label','AI Quick Analysis');
-  el.innerHTML=`<header class="ai-drawer-head"><div><span class="eyebrow">QUANTA ANALYTICA · AI QUICK ANALYSIS</span><h2 id="ai-drawer-title">Analytical Brief</h2></div><button id="ai-close" class="icon-button" type="button" aria-label="Close AI analysis">×</button></header><div id="ai-drawer-body" class="ai-drawer-body"></div><footer class="ai-drawer-actions"><button id="ai-save" class="button" type="button">Save brief</button><button id="ai-md" class="button ghost" type="button">Export MD</button><button id="ai-json" class="button ghost" type="button">Export JSON</button><button id="ai-copy" class="button ghost" type="button">Copy</button></footer>`;
+  el.innerHTML=`<header class="ai-drawer-head"><div><span class="eyebrow">QUANTA ANALYTICA · AI QUICK ANALYSIS</span><h2 id="ai-drawer-title">Analytical Brief</h2><label for="ai-model">Model </label><select id="ai-model"><option value="lightning">Nemotron 3.5 Lightning</option><option value="super">Nemotron 3.5 Super VL</option><option value="gemini">Google Gemini</option></select><button id="ai-regenerate" class="button ghost" type="button">Regenerate</button></div><button id="ai-close" class="icon-button" type="button" aria-label="Close AI analysis">×</button></header><div id="ai-drawer-body" class="ai-drawer-body"></div><footer class="ai-drawer-actions"><button id="ai-save" class="button" type="button">Save brief</button><button id="ai-md" class="button ghost" type="button">Export MD</button><button id="ai-json" class="button ghost" type="button">Export JSON</button><button id="ai-copy" class="button ghost" type="button">Copy</button></footer>`;
   document.body.append(el);
+  $('#ai-model').value=localStorage.getItem('ahsm-ai-model')||'lightning';
+  $('#ai-model').addEventListener('change',()=>localStorage.setItem('ahsm-ai-model',$('#ai-model').value));
+  $('#ai-regenerate').addEventListener('click',()=>{if(AI.lastRequest)generate(...AI.lastRequest);});
   $('#ai-close').addEventListener('click',closeDrawer);
   $('#ai-save').addEventListener('click',saveLast);
   $('#ai-md').addEventListener('click',()=>AI.lastBrief&&download(`${slug(AI.lastBrief.title)}.md`,AI.lastBrief.markdown,'text/markdown;charset=utf-8'));
@@ -216,18 +219,18 @@ function renderBrief(brief){
   const a=brief.analysis||{};
   const list=(title,items)=>`<section class="ai-section"><h3>${safe(title)}</h3><ul>${(items||[]).map(x=>`<li>${safe(x)}</li>`).join('')||'<li>None identified from the supplied evidence.</li>'}</ul></section>`;
   $('#ai-drawer-title').textContent=brief.title;
-  $('#ai-drawer-body').innerHTML=`<div class="ai-meta"><strong>Generated</strong><span>${safe(new Date(brief.generatedAt).toLocaleString())}</span><strong>Model</strong><span>${safe(brief.model)}</span><strong>Snapshot</strong><span>${safe(brief.snapshotGeneratedAt?new Date(brief.snapshotGeneratedAt).toLocaleString():'Current synchronized snapshot')}</span><strong>Confidence</strong><span><span class="ai-confidence">${safe(a.confidence?.level||'n/a')}</span></span></div><section class="ai-section"><h3>BLUF</h3><p>${safe(a.bluf)}</p></section>${list('Key Judgments',a.keyJudgments)}${list('Supporting Signals',a.supportingSignals)}${list('Implications',a.implications)}${list('Indicators to Watch',a.indicatorsToWatch)}${list('Information Gaps',a.informationGaps)}<section class="ai-section"><h3>Confidence</h3><p><strong>${safe(a.confidence?.level||'')}</strong>: ${safe(a.confidence?.rationale||'')}</p></section><section class="ai-section ai-boundary"><h3>Analytical Boundary</h3><p>${safe(a.analyticalBoundary||'')}</p></section><p class="ai-local-note">AI-generated analytical assistance. Validate material judgments against underlying ReliefWeb records before operational use.</p>`;
+  $('#ai-drawer-body').innerHTML=`<div class="ai-meta"><strong>Generated</strong><span>${safe(new Date(brief.generatedAt).toLocaleString())}</span><strong>Model</strong><span>${safe(brief.model)}${brief.fallback?' (fallback)':''}</span><strong>Snapshot</strong><span>${safe(brief.snapshotGeneratedAt?new Date(brief.snapshotGeneratedAt).toLocaleString():'Current synchronized snapshot')}</span><strong>Confidence</strong><span><span class="ai-confidence">${safe(a.confidence?.level||'n/a')}</span></span></div><section class="ai-section"><h3>BLUF</h3><p>${safe(a.bluf)}</p></section>${list('Key Judgments',a.keyJudgments)}${list('Supporting Signals',a.supportingSignals)}${list('Implications',a.implications)}${list('Indicators to Watch',a.indicatorsToWatch)}${list('Information Gaps',a.informationGaps)}<section class="ai-section"><h3>Confidence</h3><p><strong>${safe(a.confidence?.level||'')}</strong>: ${safe(a.confidence?.rationale||'')}</p></section><section class="ai-section ai-boundary"><h3>Analytical Boundary</h3><p>${safe(a.analyticalBoundary||'')}</p></section><p class="ai-local-note">AI-generated analytical assistance. Validate material judgments against underlying ReliefWeb records before operational use.</p>`;
   setActionState(true);
 }
 
 async function generate(type,scopeKey,payload,title,requestType=type){
   if(AI.busy)return;
-  AI.busy=true;setDrawerLoading(title);
+  AI.busy=true;AI.lastRequest=[type,scopeKey,payload,title,requestType];setDrawerLoading(title);
   try{
     const res=await fetch(AI_CONFIG.endpoint,{
       method:'POST',
       headers:{'Content-Type':'application/json','apikey':AI_CONFIG.publishableKey},
-      body:JSON.stringify({analysisType:requestType,scopeKey,title,snapshotGeneratedAt:AI.snapshot.generatedAt||null,payload})
+      body:JSON.stringify({analysisType:requestType,scopeKey,title,snapshotGeneratedAt:AI.snapshot.generatedAt||null,payload,modelPreference:$('#ai-model').value||'lightning'})
     });
     const data=await res.json().catch(()=>({error:`Request failed (${res.status})`}));
     if(!res.ok){
