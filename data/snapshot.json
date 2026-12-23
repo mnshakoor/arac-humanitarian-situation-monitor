@@ -1,7 +1,7 @@
 {
   "schema": "arac.ahsm.snapshot.v2",
-  "generatedAt": "2026-12-23T17:18:50.715Z",
-  "lastSyncAttemptAt": "2026-12-23T17:18:50.715Z",
+  "generatedAt": "2026-12-23T22:57:43.036Z",
+  "lastSyncAttemptAt": "2026-12-23T22:57:43.036Z",
   "enrichedAt": "2026-12-23T09:04:12.600Z",
   "status": "RELIEFWEB LIVE SNAPSHOT",
   "stale": false,
@@ -22,7 +22,7 @@
     }
   },
   "summary": {
-    "reports30d": 2352,
+    "reports30d": 2358,
     "countries": 134,
     "uniqueSources": 150,
     "activeDisasters": 82,
@@ -149,29 +149,29 @@
     },
     {
       "date": "2026-12-23T00:00:00+00:00",
-      "count": 34
+      "count": 40
     }
   ],
   "globalThemes": [
     {
       "name": "Protection and Human Rights",
-      "count": 1230
+      "count": 1231
     },
     {
       "name": "Health",
-      "count": 769
+      "count": 775
     },
     {
       "name": "Food and Nutrition",
-      "count": 559
+      "count": 560
     },
     {
       "name": "Water Sanitation Hygiene",
-      "count": 412
+      "count": 413
     },
     {
       "name": "Shelter and Non-Food Items",
-      "count": 374
+      "count": 375
     },
     {
       "name": "Coordination",
@@ -179,7 +179,7 @@
     },
     {
       "name": "Education",
-      "count": 288
+      "count": 289
     },
     {
       "name": "Agriculture",
@@ -195,7 +195,7 @@
     },
     {
       "name": "Logistics and Telecommunications",
-      "count": 121
+      "count": 122
     },
     {
       "name": "Contributions",
@@ -219,7 +219,7 @@
     },
     {
       "name": "Camp Coordination and Camp Management",
-      "count": 53
+      "count": 54
     },
     {
       "name": "Humanitarian Financing",
@@ -241,7 +241,7 @@
     },
     {
       "name": "OCHA",
-      "count": 251
+      "count": 252
     },
     {
       "name": "IOM",
@@ -252,11 +252,11 @@
       "count": 147
     },
     {
-      "name": "UNICEF",
-      "count": 116
+      "name": "WHO",
+      "count": 121
     },
     {
-      "name": "WHO",
+      "name": "UNICEF",
       "count": 116
     },
     {
@@ -843,7 +843,7 @@
     },
     {
       "name": "Situation Report",
-      "count": 500
+      "count": 505
     },
     {
       "name": "Infographic",
@@ -867,7 +867,7 @@
     },
     {
       "name": "Appeal",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Manual and Guideline",
@@ -6504,10 +6504,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 79,
-      "reports7d": 24,
+      "reports30d": 80,
+      "reports7d": 25,
       "previous7d": 19,
-      "change7d": 26.31578947368421,
+      "change7d": 31.57894736842105,
       "uniqueSources": 25,
       "themeBreadth": 16,
       "formatBreadth": 8,
@@ -6859,6 +6859,39 @@
       ],
       "recentReports": [
         {
+          "id": "4244265",
+          "title": "Haïti - Plan de réponse d'urgence - Carrefour (décembre 2026)",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Haiti",
+          "primaryCountryIso3": "hti",
+          "primaryCountryLocation": {
+            "lat": 19.18,
+            "lon": -72.43
+          },
+          "source": "OCHA",
+          "format": "Appeal",
+          "themes": [
+            "Camp Coordination and Camp Management",
+            "Education",
+            "Food and Nutrition",
+            "Health",
+            "Logistics and Telecommunications",
+            "Protection and Human Rights",
+            "Shelter and Non-Food Items",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+            "https://reliefweb.int/sites/default/files/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/haiti/haiti-plan-de-reponse-durgence-carrefour-decembre-2026"
+        },
+        {
           "id": "4244078",
           "title": "Cluster SLSC - Haiti: Rapport mensuel d'activités - Novembre 2026",
           "dateOriginal": "2026-12-22T00:00:00+00:00",
@@ -7138,33 +7171,6 @@
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/haiti/haiti-evaluation-multisectorielle-des-besoins-msna-resultats-cles-abris-et-biens-non-alimentaires-abna-novembre-2026",
           "localThumbnail": "./assets/report-thumbs/rw-4243590.png"
-        },
-        {
-          "id": "4243588",
-          "title": "Haïti : Evaluation Multisectorielle des Besoins (MSNA) - Résultats clés : Cash et Marchés, Novembre 2026",
-          "dateOriginal": "2026-12-18T00:00:00+00:00",
-          "primaryCountry": "Haiti",
-          "primaryCountryIso3": "hti",
-          "primaryCountryLocation": {
-            "lat": 19.18,
-            "lon": -72.43
-          },
-          "source": "REACH",
-          "format": "Assessment",
-          "themes": [
-            "Coordination"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/25/e1/25e186dc-4943-5dd8-8771-04d440d76b86.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/25/e1/25e186dc-4943-5dd8-8771-04d440d76b86.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/25/e1/25e186dc-4943-5dd8-8771-04d440d76b86.png",
-            "https://reliefweb.int/sites/default/files/previews/25/e1/25e186dc-4943-5dd8-8771-04d440d76b86.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/25/e1/25e186dc-4943-5dd8-8771-04d440d76b86.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/haiti/haiti-evaluation-multisectorielle-des-besoins-msna-resultats-cles-cash-et-marches-novembre-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243588.png"
         }
       ],
       "enrichmentStatus": "complete"
@@ -14567,6 +14573,649 @@
       "enrichmentStatus": "complete"
     },
     {
+      "name": "Bangladesh",
+      "shortname": "Bangladesh",
+      "iso3": "bgd",
+      "location": {
+        "lat": 23.84,
+        "lon": 90.27
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 29,
+      "reports7d": 18,
+      "previous7d": 2,
+      "change7d": 800,
+      "uniqueSources": 13,
+      "themeBreadth": 12,
+      "formatBreadth": 8,
+      "topThemes": [
+        {
+          "name": "Protection and Human Rights",
+          "count": 13
+        },
+        {
+          "name": "Health",
+          "count": 10
+        },
+        {
+          "name": "Food and Nutrition",
+          "count": 6
+        },
+        {
+          "name": "Water Sanitation Hygiene",
+          "count": 5
+        },
+        {
+          "name": "Camp Coordination and Camp Management",
+          "count": 4
+        },
+        {
+          "name": "Education",
+          "count": 3
+        },
+        {
+          "name": "Gender",
+          "count": 3
+        },
+        {
+          "name": "Climate Change and Environment",
+          "count": 2
+        },
+        {
+          "name": "Coordination",
+          "count": 2
+        },
+        {
+          "name": "Shelter and Non-Food Items",
+          "count": 2
+        },
+        {
+          "name": "Contributions",
+          "count": 1
+        },
+        {
+          "name": "Disaster Management",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "UNHCR",
+          "count": 8
+        },
+        {
+          "name": "Govt. Bangladesh",
+          "count": 5
+        },
+        {
+          "name": "WHO",
+          "count": 4
+        },
+        {
+          "name": "WFP",
+          "count": 2
+        },
+        {
+          "name": "Action Against Hunger",
+          "count": 1
+        },
+        {
+          "name": "CFE-DM",
+          "count": 1
+        },
+        {
+          "name": "IDS",
+          "count": 1
+        },
+        {
+          "name": "IFRC",
+          "count": 1
+        },
+        {
+          "name": "ISCG CXB",
+          "count": 1
+        },
+        {
+          "name": "Qatar Charity",
+          "count": 1
+        },
+        {
+          "name": "Save the Children",
+          "count": 1
+        },
+        {
+          "name": "UN RC Bangladesh",
+          "count": 1
+        },
+        {
+          "name": "UNICEF",
+          "count": 1
+        }
+      ],
+      "topFormats": [
+        {
+          "name": "Situation Report",
+          "count": 8
+        },
+        {
+          "name": "Analysis",
+          "count": 4
+        },
+        {
+          "name": "Other",
+          "count": 3
+        },
+        {
+          "name": "Infographic",
+          "count": 2
+        },
+        {
+          "name": "Map",
+          "count": 2
+        },
+        {
+          "name": "News and Press Release",
+          "count": 2
+        },
+        {
+          "name": "Appeal",
+          "count": 1
+        },
+        {
+          "name": "Manual and Guideline",
+          "count": 1
+        }
+      ],
+      "disasterTypes": [
+        {
+          "name": "Epidemic",
+          "count": 7
+        },
+        {
+          "name": "Flood",
+          "count": 3
+        },
+        {
+          "name": "Flash Flood",
+          "count": 2
+        },
+        {
+          "name": "Land Slide",
+          "count": 2
+        },
+        {
+          "name": "Tropical Cyclone",
+          "count": 2
+        },
+        {
+          "name": "Heat Wave",
+          "count": 1
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-24T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-11-25T00:00:00+00:00",
+          "count": 3
+        },
+        {
+          "date": "2026-11-26T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-27T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-11-28T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-01T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-02T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-07T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-08T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-09T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-12T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-13T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-14T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-15T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-16T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-17T00:00:00+00:00",
+          "count": 8
+        },
+        {
+          "date": "2026-12-18T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-19T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-21T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-12-22T00:00:00+00:00",
+          "count": 1
+        }
+      ],
+      "recentReports": [
+        {
+          "id": "4244223",
+          "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "World Bank",
+          "format": "News and Press Release",
+          "themes": [
+            "Contributions",
+            "Health"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity"
+        },
+        {
+          "id": "4244248",
+          "title": "Weekly Epidemiological Bulletin - #Week 50: 13-19 Dec 2026",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "WHO",
+          "format": "Situation Report",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+            "https://reliefweb.int/sites/default/files/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-50-13-19-dec-2026"
+        },
+        {
+          "id": "4244246",
+          "title": "Weekly Epidemiological Bulletin - #Week 48: 29 Nov- 5 Dec 2026",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "WHO",
+          "format": "Situation Report",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+            "https://reliefweb.int/sites/default/files/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-48-29-nov-5-dec-2026"
+        },
+        {
+          "id": "4244244",
+          "title": "Weekly Epidemiological Bulletin - #Week 46: 15-21 Nov 2026",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "WHO",
+          "format": "Situation Report",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+            "https://reliefweb.int/sites/default/files/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-46-15-21-nov-2026"
+        },
+        {
+          "id": "4244245",
+          "title": "Weekly Epidemiological Bulletin - #Week 47: 22-28 Nov 2026",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "WHO",
+          "format": "Situation Report",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+            "https://reliefweb.int/sites/default/files/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-47-22-28-nov-2026"
+        },
+        {
+          "id": "4244247",
+          "title": "Weekly Epidemiological Bulletin - #Week 49: 6-12 Dec 2026",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "WHO",
+          "format": "Situation Report",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+            "https://reliefweb.int/sites/default/files/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-49-6-12-dec-2026"
+        },
+        {
+          "id": "4244005",
+          "title": "Multi-hazard risk analysis (2014-2025) of climate-related disasters in Bangladesh (October 2026)",
+          "dateOriginal": "2026-12-22T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "UN RC Bangladesh",
+          "format": "Analysis",
+          "themes": [
+            "Climate Change and Environment"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
+            "https://reliefweb.int/sites/default/files/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/multi-hazard-risk-analysis-2014-2025-climate-related-disasters-bangladesh-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244005.png"
+        },
+        {
+          "id": "4243832",
+          "title": "WFP Bangladesh Country Brief, December 2026",
+          "dateOriginal": "2026-12-21T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "WFP",
+          "format": "Situation Report",
+          "themes": [
+            "Education",
+            "Food and Nutrition",
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
+            "https://reliefweb.int/sites/default/files/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/wfp-bangladesh-country-brief-december-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243832.png"
+        },
+        {
+          "id": "4243732",
+          "title": "UNHCR Bangladesh - Operational Update October 2026",
+          "dateOriginal": "2026-12-21T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "UNHCR",
+          "format": "Situation Report",
+          "themes": [
+            "Food and Nutrition",
+            "Health",
+            "Protection and Human Rights",
+            "Shelter and Non-Food Items",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
+            "https://reliefweb.int/sites/default/files/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-october-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243732.png"
+        },
+        {
+          "id": "4243697",
+          "title": "Integrated Nutrition Survey - Kurigram District, Bangladesh (May, 2026)",
+          "dateOriginal": "2026-12-20T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "Action Against Hunger, Govt. Bangladesh",
+          "format": "Analysis",
+          "themes": [
+            "Food and Nutrition",
+            "Health",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [
+            "Epidemic",
+            "Flash Flood",
+            "Flood",
+            "Land Slide"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
+            "https://reliefweb.int/sites/default/files/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243697.png"
+        },
+        {
+          "id": "4243378",
+          "title": "Bangladesh: Epidemiological Highlights - Epi Week 45; 8-14 Nov 2026",
+          "dateOriginal": "2026-12-17T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "WHO",
+          "format": "Situation Report",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
+            "https://reliefweb.int/sites/default/files/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/bangladesh-epidemiological-highlights-epi-week-45-8-14-nov-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243378.png"
+        },
+        {
+          "id": "4243254",
+          "title": "Joint Government of Bangladesh - UNHCR Population Dashboard Bhasan Char as of November 2026",
+          "dateOriginal": "2026-12-17T00:00:00+00:00",
+          "primaryCountry": "Bangladesh",
+          "primaryCountryIso3": "bgd",
+          "primaryCountryLocation": {
+            "lat": 23.84,
+            "lon": 90.27
+          },
+          "source": "Govt. Bangladesh, UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Camp Coordination and Camp Management",
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
+            "https://reliefweb.int/sites/default/files/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-unhcr-population-dashboard-bhasan-char-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243254.png"
+        }
+      ],
+      "enrichmentStatus": "complete"
+    },
+    {
       "name": "Central African Republic",
       "shortname": "Central African Republic",
       "iso3": "caf",
@@ -17591,647 +18240,6 @@
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/uganda/uganda-refugee-response-yumbe-sub-office-q3-2026-ucrrp-settlement-performance-snapshot",
           "localThumbnail": "./assets/report-thumbs/rw-4241365.png"
-        }
-      ],
-      "enrichmentStatus": "complete"
-    },
-    {
-      "name": "Bangladesh",
-      "shortname": "Bangladesh",
-      "iso3": "bgd",
-      "location": {
-        "lat": 23.84,
-        "lon": 90.27
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 24,
-      "reports7d": 13,
-      "previous7d": 2,
-      "change7d": 550,
-      "uniqueSources": 13,
-      "themeBreadth": 12,
-      "formatBreadth": 8,
-      "topThemes": [
-        {
-          "name": "Protection and Human Rights",
-          "count": 13
-        },
-        {
-          "name": "Health",
-          "count": 10
-        },
-        {
-          "name": "Food and Nutrition",
-          "count": 6
-        },
-        {
-          "name": "Water Sanitation Hygiene",
-          "count": 5
-        },
-        {
-          "name": "Camp Coordination and Camp Management",
-          "count": 4
-        },
-        {
-          "name": "Education",
-          "count": 3
-        },
-        {
-          "name": "Gender",
-          "count": 3
-        },
-        {
-          "name": "Climate Change and Environment",
-          "count": 2
-        },
-        {
-          "name": "Coordination",
-          "count": 2
-        },
-        {
-          "name": "Shelter and Non-Food Items",
-          "count": 2
-        },
-        {
-          "name": "Contributions",
-          "count": 1
-        },
-        {
-          "name": "Disaster Management",
-          "count": 1
-        }
-      ],
-      "topSources": [
-        {
-          "name": "UNHCR",
-          "count": 8
-        },
-        {
-          "name": "Govt. Bangladesh",
-          "count": 5
-        },
-        {
-          "name": "WHO",
-          "count": 4
-        },
-        {
-          "name": "WFP",
-          "count": 2
-        },
-        {
-          "name": "Action Against Hunger",
-          "count": 1
-        },
-        {
-          "name": "CFE-DM",
-          "count": 1
-        },
-        {
-          "name": "IDS",
-          "count": 1
-        },
-        {
-          "name": "IFRC",
-          "count": 1
-        },
-        {
-          "name": "ISCG CXB",
-          "count": 1
-        },
-        {
-          "name": "Qatar Charity",
-          "count": 1
-        },
-        {
-          "name": "Save the Children",
-          "count": 1
-        },
-        {
-          "name": "UN RC Bangladesh",
-          "count": 1
-        },
-        {
-          "name": "UNICEF",
-          "count": 1
-        }
-      ],
-      "topFormats": [
-        {
-          "name": "Situation Report",
-          "count": 8
-        },
-        {
-          "name": "Analysis",
-          "count": 4
-        },
-        {
-          "name": "Other",
-          "count": 3
-        },
-        {
-          "name": "Infographic",
-          "count": 2
-        },
-        {
-          "name": "Map",
-          "count": 2
-        },
-        {
-          "name": "News and Press Release",
-          "count": 2
-        },
-        {
-          "name": "Appeal",
-          "count": 1
-        },
-        {
-          "name": "Manual and Guideline",
-          "count": 1
-        }
-      ],
-      "disasterTypes": [
-        {
-          "name": "Epidemic",
-          "count": 7
-        },
-        {
-          "name": "Flood",
-          "count": 3
-        },
-        {
-          "name": "Flash Flood",
-          "count": 2
-        },
-        {
-          "name": "Land Slide",
-          "count": 2
-        },
-        {
-          "name": "Tropical Cyclone",
-          "count": 2
-        },
-        {
-          "name": "Heat Wave",
-          "count": 1
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-24T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-11-25T00:00:00+00:00",
-          "count": 3
-        },
-        {
-          "date": "2026-11-26T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-27T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-11-28T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-11-30T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-01T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-02T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-03T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-04T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-05T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-06T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-07T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-08T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-09T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-10T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-11T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-12T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-13T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-14T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-15T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-16T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-17T00:00:00+00:00",
-          "count": 8
-        },
-        {
-          "date": "2026-12-18T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-19T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-20T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-21T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-12-22T00:00:00+00:00",
-          "count": 1
-        }
-      ],
-      "recentReports": [
-        {
-          "id": "4244223",
-          "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
-          "dateOriginal": "2026-12-23T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "World Bank",
-          "format": "News and Press Release",
-          "themes": [
-            "Contributions",
-            "Health"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity"
-        },
-        {
-          "id": "4244005",
-          "title": "Multi-hazard risk analysis (2014-2025) of climate-related disasters in Bangladesh (October 2026)",
-          "dateOriginal": "2026-12-22T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "UN RC Bangladesh",
-          "format": "Analysis",
-          "themes": [
-            "Climate Change and Environment"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
-            "https://reliefweb.int/sites/default/files/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/0b/4c/0b4caaa6-642f-4f13-9c0b-c0b75262eddd.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/multi-hazard-risk-analysis-2014-2025-climate-related-disasters-bangladesh-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4244005.png"
-        },
-        {
-          "id": "4243832",
-          "title": "WFP Bangladesh Country Brief, December 2026",
-          "dateOriginal": "2026-12-21T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "WFP",
-          "format": "Situation Report",
-          "themes": [
-            "Education",
-            "Food and Nutrition",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
-            "https://reliefweb.int/sites/default/files/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ff/82/ff825f9e-0499-4a8d-96a3-870a599c4983.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/wfp-bangladesh-country-brief-december-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243832.png"
-        },
-        {
-          "id": "4243732",
-          "title": "UNHCR Bangladesh - Operational Update October 2026",
-          "dateOriginal": "2026-12-21T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "UNHCR",
-          "format": "Situation Report",
-          "themes": [
-            "Food and Nutrition",
-            "Health",
-            "Protection and Human Rights",
-            "Shelter and Non-Food Items",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
-            "https://reliefweb.int/sites/default/files/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/4d/92/4d92b33d-ba6f-5812-a543-0841ed4a3675.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-october-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243732.png"
-        },
-        {
-          "id": "4243697",
-          "title": "Integrated Nutrition Survey - Kurigram District, Bangladesh (May, 2026)",
-          "dateOriginal": "2026-12-20T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "Action Against Hunger, Govt. Bangladesh",
-          "format": "Analysis",
-          "themes": [
-            "Food and Nutrition",
-            "Health",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [
-            "Epidemic",
-            "Flash Flood",
-            "Flood",
-            "Land Slide"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
-            "https://reliefweb.int/sites/default/files/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/bf/ae/bfae6feb-3e00-484d-8f50-3fc95b6bc165.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/integrated-nutrition-survey-kurigram-district-bangladesh-may-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243697.png"
-        },
-        {
-          "id": "4243378",
-          "title": "Bangladesh: Epidemiological Highlights - Epi Week 45; 8-14 Nov 2026",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "WHO",
-          "format": "Situation Report",
-          "themes": [
-            "Health"
-          ],
-          "disasterTypes": [
-            "Epidemic"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
-            "https://reliefweb.int/sites/default/files/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/17/ec/17eceafe-b81a-56f0-8b2c-cdb9dd916dc8.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/bangladesh-epidemiological-highlights-epi-week-45-8-14-nov-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243378.png"
-        },
-        {
-          "id": "4243254",
-          "title": "Joint Government of Bangladesh - UNHCR Population Dashboard Bhasan Char as of November 2026",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "Govt. Bangladesh, UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Camp Coordination and Camp Management",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
-            "https://reliefweb.int/sites/default/files/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/63/07/6307781f-255d-5a5d-902f-283129c75daa.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-unhcr-population-dashboard-bhasan-char-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243254.png"
-        },
-        {
-          "id": "4243258",
-          "title": "Joint Government of Bangladesh - Age Gender breakdown Bhasan Char as of November 2026",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "UNHCR",
-          "format": "Other",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/8f/898fb02e-5781-59bb-937c-fac4e53dcf96.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/8f/898fb02e-5781-59bb-937c-fac4e53dcf96.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/89/8f/898fb02e-5781-59bb-937c-fac4e53dcf96.png",
-            "https://reliefweb.int/sites/default/files/previews/89/8f/898fb02e-5781-59bb-937c-fac4e53dcf96.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/89/8f/898fb02e-5781-59bb-937c-fac4e53dcf96.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-age-gender-breakdown-bhasan-char-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243258.png"
-        },
-        {
-          "id": "4243259",
-          "title": "Joint Government of Bangladesh - SPN breakdown Bhasan Char as of November 2026",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "UNHCR",
-          "format": "Other",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/61/d5/61d54079-5cb8-5bcc-b2ab-67e947e73984.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/61/d5/61d54079-5cb8-5bcc-b2ab-67e947e73984.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/61/d5/61d54079-5cb8-5bcc-b2ab-67e947e73984.png",
-            "https://reliefweb.int/sites/default/files/previews/61/d5/61d54079-5cb8-5bcc-b2ab-67e947e73984.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/61/d5/61d54079-5cb8-5bcc-b2ab-67e947e73984.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-spn-breakdown-bhasan-char-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243259.png"
-        },
-        {
-          "id": "4243250",
-          "title": "Rohingya Refugee Response - Bangladesh: Refugee population in camps/settlements (as of 30 November 2026)",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "Govt. Bangladesh, UNHCR",
-          "format": "Map",
-          "themes": [
-            "Camp Coordination and Camp Management",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c5/09/c509bdf4-d317-5591-b378-68773bfec76b.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c5/09/c509bdf4-d317-5591-b378-68773bfec76b.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/c5/09/c509bdf4-d317-5591-b378-68773bfec76b.png",
-            "https://reliefweb.int/sites/default/files/previews/c5/09/c509bdf4-d317-5591-b378-68773bfec76b.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/c5/09/c509bdf4-d317-5591-b378-68773bfec76b.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/map/bangladesh/rohingya-refugee-response-bangladesh-refugee-population-campssettlements-30-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243250.png"
-        },
-        {
-          "id": "4243248",
-          "title": "Joint Government of Bangladesh - Population breakdown (Age and gender breakdown by camp) as of November 2026",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "Govt. Bangladesh, UNHCR",
-          "format": "Other",
-          "themes": [
-            "Camp Coordination and Camp Management",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/33/ac/33ac848f-271e-55f1-9ec2-57b761911b8e.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/33/ac/33ac848f-271e-55f1-9ec2-57b761911b8e.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/33/ac/33ac848f-271e-55f1-9ec2-57b761911b8e.png",
-            "https://reliefweb.int/sites/default/files/previews/33/ac/33ac848f-271e-55f1-9ec2-57b761911b8e.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/33/ac/33ac848f-271e-55f1-9ec2-57b761911b8e.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-population-breakdown-age-and-gender-breakdown-camp-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243248.png"
-        },
-        {
-          "id": "4243246",
-          "title": "Joint Government of Bangladesh - UNHCR Population Dashboard as of November 2026",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Bangladesh",
-          "primaryCountryIso3": "bgd",
-          "primaryCountryLocation": {
-            "lat": 23.84,
-            "lon": 90.27
-          },
-          "source": "Govt. Bangladesh, UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Camp Coordination and Camp Management",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/92/8f928a4a-041b-5647-8d7b-4f559621cb65.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/92/8f928a4a-041b-5647-8d7b-4f559621cb65.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/8f/92/8f928a4a-041b-5647-8d7b-4f559621cb65.png",
-            "https://reliefweb.int/sites/default/files/previews/8f/92/8f928a4a-041b-5647-8d7b-4f559621cb65.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/8f/92/8f928a4a-041b-5647-8d7b-4f559621cb65.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/joint-government-bangladesh-unhcr-population-dashboard-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243246.png"
         }
       ],
       "enrichmentStatus": "complete"
@@ -21501,7 +21509,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/bb/f9/bbf92f0e-9c1a-5c81-8dbc-275aa3f4d2fa.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/turkiye/turkiye-basic-needs-sector-dashboard-national-november-2026"
+          "url": "https://reliefweb.int/report/turkiye/turkiye-basic-needs-sector-dashboard-national-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243958.png"
         },
         {
           "id": "4243969",
@@ -21527,7 +21536,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/72/ca/72cac0ed-d8b3-5933-bac7-b7f1b7615b9c.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-national-november-2026"
+          "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-national-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243969.png"
         },
         {
           "id": "4243968",
@@ -21553,7 +21563,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/66/45/6645e1da-6c80-551c-bc31-73c2355a4898.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-marmara-november-2026"
+          "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-marmara-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243968.png"
         },
         {
           "id": "4243959",
@@ -21579,7 +21590,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/d8/74/d874cd05-6365-5033-b938-b2d553ae5a31.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/turkiye/turkiye-cp-sub-sector-dashboard-national-november-2026"
+          "url": "https://reliefweb.int/report/turkiye/turkiye-cp-sub-sector-dashboard-national-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243959.png"
         },
         {
           "id": "4243967",
@@ -21605,7 +21617,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/ee/cf/eecf4e24-e2dd-5d42-93b1-9fb76d83423f.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-izmir-november-2026"
+          "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-izmir-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243967.png"
         },
         {
           "id": "4243961",
@@ -21631,7 +21644,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/60/70/60702928-26e5-5a06-808e-44cb20308858.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/turkiye/turkiye-education-sector-dashboard-national-november-2026"
+          "url": "https://reliefweb.int/report/turkiye/turkiye-education-sector-dashboard-national-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243961.png"
         },
         {
           "id": "4243962",
@@ -31682,8 +31696,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244224.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e9/b9/e9b954c1-9f09-4bcc-a371-58923ba9cb82.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244224.png"
     },
     {
       "id": "4244211",
@@ -31711,8 +31724,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/afghanistan/afghanistan-winterization-response-dashboard-15-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244211.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2a/03/2a03ef6b-b299-4ea4-8560-b21610711f1d.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244211.png"
     },
     {
       "id": "4244212",
@@ -31740,8 +31752,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/afghanistan/afghanistan-esnfi-cluster-winterization-capacity-15-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244212.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0a/68/0a68dd7d-327c-474b-bc8c-d96a74b28e31.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244212.png"
     },
     {
       "id": "4244205",
@@ -31768,8 +31779,7 @@
       ],
       "thumbnailCopyright": "UNFPA",
       "url": "https://reliefweb.int/report/occupied-palestinian-territory/restored-health-clinic-brings-hope-women-and-newborns-gaza",
-      "localThumbnail": "./assets/report-thumbs/rw-4244205.jpg",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/images/reports/d1/2c/d12c16d0-c0fa-4f60-872f-fd315455df5d.jpg"
+      "localThumbnail": "./assets/report-thumbs/rw-4244205.jpg"
     },
     {
       "id": "4244229",
@@ -31799,8 +31809,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244229.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e5/34/e534a480-6e83-4482-853e-f93865e26864.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244229.png"
     },
     {
       "id": "4244194",
@@ -31827,8 +31836,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/syrian-arab-republic/returns-syria-regional-update-protecting-rights-along-return-journey-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244194.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/06/6306c5de-9216-5341-920f-4b11c2852fe5.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244194.png"
     },
     {
       "id": "4244220",
@@ -31878,8 +31886,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/egypt/wfp-egypt-country-brief-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244222.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bc/a1/bca1d5f4-6c84-4424-8b67-48a3d86e5414.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244222.png"
     },
     {
       "id": "4244204",
@@ -31907,8 +31914,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-access-snapshot-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244204.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/5d/7b/5d7b515e-7f07-43b9-b8da-c4a9dbdac36b.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244204.png"
     },
     {
       "id": "4244198",
@@ -31933,8 +31939,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-telecoms-palestine-user-satisfaction-survey-report-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244198.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/08/c9/08c902fc-3f5c-5f1d-901b-384c049e5e4c.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244198.png"
     },
     {
       "id": "4244221",
@@ -31961,8 +31966,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/yemen/yemen-joint-market-monitoring-initiative-jmmi-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244221.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/bf/f1bff7ee-1f39-51b7-97ce-02987284f653.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244221.png"
     },
     {
       "id": "4244249",
@@ -32033,8 +32037,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/burundi/burundi-evaluation-multisectorielle-des-besoins-dans-les-sites-de-gateri-et-mutambara-novembre-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244242.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/80/6c/806c0cfd-13c4-52de-b01f-346797441f77.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244242.png"
     },
     {
       "id": "4244250",
@@ -32062,8 +32065,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/moldova/ukraine-situation-moldova-protection-working-group-unhcr-protection-brief-9-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244250.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/32/5732e7b4-e20f-5eed-b4ba-89a883a84f99.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244250.png"
     },
     {
       "id": "4244254",
@@ -32098,8 +32100,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244254.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/62/aa/62aae47e-7322-493c-aab1-a86ee4afccda.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244254.png"
     },
     {
       "id": "4244197",
@@ -32127,8 +32128,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/colombia/colombia-agua-saneamiento-e-higiene-en-la-frontera-narino-ecuador-brechas-de-acceso-afectaciones-del-conflicto-armado-y-necesidades-humanitarias",
-      "localThumbnail": "./assets/report-thumbs/rw-4244197.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f6/fe/f6fe6a08-72aa-5b88-b5ac-75fd769e7d1b.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244197.png"
     },
     {
       "id": "4244241",
@@ -32155,8 +32155,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/burundi/burundi-suivi-des-urgences-13-19-decembre-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244241.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f6/48/f64861ac-02bc-5c82-93eb-12c5ba3664a9.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244241.png"
     },
     {
       "id": "4244207",
@@ -32184,8 +32183,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/south-sudan/joint-education-needs-assessment-jena-november-2026-south-sudan",
-      "localThumbnail": "./assets/report-thumbs/rw-4244207.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/63/24/63244d38-c8a0-54ff-aef5-312b030bcd64.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244207.png"
     },
     {
       "id": "4244264",
@@ -32218,8 +32216,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244264.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/12/4b/124b66be-018e-400c-a127-0f9fc52d3ecf.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244264.png"
     },
     {
       "id": "4244206",
@@ -32247,8 +32244,192 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/south-sudan/joint-education-needs-assessment-south-sudan-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244206.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f9/fa/f9fac2bf-fc29-5d68-bcb2-926abb104c34.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244206.png"
+    },
+    {
+      "id": "4244265",
+      "title": "Haïti - Plan de réponse d'urgence - Carrefour (décembre 2026)",
+      "dateOriginal": "2026-12-23T00:00:00+00:00",
+      "primaryCountry": "Haiti",
+      "primaryCountryIso3": "hti",
+      "primaryCountryLocation": {
+        "lat": 19.18,
+        "lon": -72.43
+      },
+      "source": "OCHA",
+      "format": "Appeal",
+      "themes": [
+        "Camp Coordination and Camp Management",
+        "Education",
+        "Food and Nutrition",
+        "Health",
+        "Logistics and Telecommunications",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+        "https://reliefweb.int/sites/default/files/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/haiti/haiti-plan-de-reponse-durgence-carrefour-decembre-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244265.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/17/19/17199c0b-05d6-40af-809b-1dd74d959dbb.png"
+    },
+    {
+      "id": "4244248",
+      "title": "Weekly Epidemiological Bulletin - #Week 50: 13-19 Dec 2026",
+      "dateOriginal": "2026-12-23T00:00:00+00:00",
+      "primaryCountry": "Bangladesh",
+      "primaryCountryIso3": "bgd",
+      "primaryCountryLocation": {
+        "lat": 23.84,
+        "lon": 90.27
+      },
+      "source": "WHO",
+      "format": "Situation Report",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [
+        "Epidemic"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+        "https://reliefweb.int/sites/default/files/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-50-13-19-dec-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244248.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c4/e1/c4e14b81-4149-5b84-9327-f05e9620597c.png"
+    },
+    {
+      "id": "4244246",
+      "title": "Weekly Epidemiological Bulletin - #Week 48: 29 Nov- 5 Dec 2026",
+      "dateOriginal": "2026-12-23T00:00:00+00:00",
+      "primaryCountry": "Bangladesh",
+      "primaryCountryIso3": "bgd",
+      "primaryCountryLocation": {
+        "lat": 23.84,
+        "lon": 90.27
+      },
+      "source": "WHO",
+      "format": "Situation Report",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [
+        "Epidemic"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+        "https://reliefweb.int/sites/default/files/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-48-29-nov-5-dec-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244246.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/11/50/11501c08-6587-556a-85c8-bf104cae69e3.png"
+    },
+    {
+      "id": "4244244",
+      "title": "Weekly Epidemiological Bulletin - #Week 46: 15-21 Nov 2026",
+      "dateOriginal": "2026-12-23T00:00:00+00:00",
+      "primaryCountry": "Bangladesh",
+      "primaryCountryIso3": "bgd",
+      "primaryCountryLocation": {
+        "lat": 23.84,
+        "lon": 90.27
+      },
+      "source": "WHO",
+      "format": "Situation Report",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [
+        "Epidemic"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+        "https://reliefweb.int/sites/default/files/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-46-15-21-nov-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244244.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/76/94/769404d1-5e0a-51e9-9286-74723932b566.png"
+    },
+    {
+      "id": "4244245",
+      "title": "Weekly Epidemiological Bulletin - #Week 47: 22-28 Nov 2026",
+      "dateOriginal": "2026-12-23T00:00:00+00:00",
+      "primaryCountry": "Bangladesh",
+      "primaryCountryIso3": "bgd",
+      "primaryCountryLocation": {
+        "lat": 23.84,
+        "lon": 90.27
+      },
+      "source": "WHO",
+      "format": "Situation Report",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [
+        "Epidemic"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+        "https://reliefweb.int/sites/default/files/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-47-22-28-nov-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244245.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/40/2d/402d5601-8e14-5fc6-a9aa-716bdb5164d4.png"
+    },
+    {
+      "id": "4244247",
+      "title": "Weekly Epidemiological Bulletin - #Week 49: 6-12 Dec 2026",
+      "dateOriginal": "2026-12-23T00:00:00+00:00",
+      "primaryCountry": "Bangladesh",
+      "primaryCountryIso3": "bgd",
+      "primaryCountryLocation": {
+        "lat": 23.84,
+        "lon": 90.27
+      },
+      "source": "WHO",
+      "format": "Situation Report",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [
+        "Epidemic"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+        "https://reliefweb.int/sites/default/files/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/bangladesh/weekly-epidemiological-bulletin-week-49-6-12-dec-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244247.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e6/73/e673e0ff-e74f-57aa-adfa-373f84112f3a.png"
     },
     {
       "id": "4243907",
@@ -32548,169 +32729,6 @@
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/turkiye/turkiye-economic-empowerment-sector-dashboard-national-november-2026",
       "localThumbnail": "./assets/report-thumbs/rw-4243960.png"
-    },
-    {
-      "id": "4243958",
-      "title": "Türkiye: Basic Needs Sector Dashboard - National - November 2026",
-      "dateOriginal": "2026-12-22T00:00:00+00:00",
-      "primaryCountry": "Türkiye",
-      "primaryCountryIso3": "tur",
-      "primaryCountryLocation": {
-        "lat": 39.06,
-        "lon": 35.18
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Food and Nutrition",
-        "Water Sanitation Hygiene"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/f9/bbf92f0e-9c1a-5c81-8dbc-275aa3f4d2fa.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/f9/bbf92f0e-9c1a-5c81-8dbc-275aa3f4d2fa.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/bb/f9/bbf92f0e-9c1a-5c81-8dbc-275aa3f4d2fa.png",
-        "https://reliefweb.int/sites/default/files/previews/bb/f9/bbf92f0e-9c1a-5c81-8dbc-275aa3f4d2fa.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/bb/f9/bbf92f0e-9c1a-5c81-8dbc-275aa3f4d2fa.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/turkiye/turkiye-basic-needs-sector-dashboard-national-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4243958.png"
-    },
-    {
-      "id": "4243969",
-      "title": "Türkiye: Protection Sector Dashboard - National - November 2026",
-      "dateOriginal": "2026-12-22T00:00:00+00:00",
-      "primaryCountry": "Türkiye",
-      "primaryCountryIso3": "tur",
-      "primaryCountryLocation": {
-        "lat": 39.06,
-        "lon": 35.18
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/72/ca/72cac0ed-d8b3-5933-bac7-b7f1b7615b9c.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/72/ca/72cac0ed-d8b3-5933-bac7-b7f1b7615b9c.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/72/ca/72cac0ed-d8b3-5933-bac7-b7f1b7615b9c.png",
-        "https://reliefweb.int/sites/default/files/previews/72/ca/72cac0ed-d8b3-5933-bac7-b7f1b7615b9c.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/72/ca/72cac0ed-d8b3-5933-bac7-b7f1b7615b9c.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-national-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4243969.png"
-    },
-    {
-      "id": "4243968",
-      "title": "Türkiye: Protection Sector Dashboard - Marmara - November 2026",
-      "dateOriginal": "2026-12-22T00:00:00+00:00",
-      "primaryCountry": "Türkiye",
-      "primaryCountryIso3": "tur",
-      "primaryCountryLocation": {
-        "lat": 39.06,
-        "lon": 35.18
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/66/45/6645e1da-6c80-551c-bc31-73c2355a4898.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/66/45/6645e1da-6c80-551c-bc31-73c2355a4898.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/66/45/6645e1da-6c80-551c-bc31-73c2355a4898.png",
-        "https://reliefweb.int/sites/default/files/previews/66/45/6645e1da-6c80-551c-bc31-73c2355a4898.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/66/45/6645e1da-6c80-551c-bc31-73c2355a4898.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-marmara-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4243968.png"
-    },
-    {
-      "id": "4243959",
-      "title": "Türkiye: CP Sub-Sector Dashboard - National - November 2026",
-      "dateOriginal": "2026-12-22T00:00:00+00:00",
-      "primaryCountry": "Türkiye",
-      "primaryCountryIso3": "tur",
-      "primaryCountryLocation": {
-        "lat": 39.06,
-        "lon": 35.18
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d8/74/d874cd05-6365-5033-b938-b2d553ae5a31.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d8/74/d874cd05-6365-5033-b938-b2d553ae5a31.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/d8/74/d874cd05-6365-5033-b938-b2d553ae5a31.png",
-        "https://reliefweb.int/sites/default/files/previews/d8/74/d874cd05-6365-5033-b938-b2d553ae5a31.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/d8/74/d874cd05-6365-5033-b938-b2d553ae5a31.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/turkiye/turkiye-cp-sub-sector-dashboard-national-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4243959.png"
-    },
-    {
-      "id": "4243967",
-      "title": "Türkiye: Protection Sector Dashboard - Izmir - November 2026",
-      "dateOriginal": "2026-12-22T00:00:00+00:00",
-      "primaryCountry": "Türkiye",
-      "primaryCountryIso3": "tur",
-      "primaryCountryLocation": {
-        "lat": 39.06,
-        "lon": 35.18
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ee/cf/eecf4e24-e2dd-5d42-93b1-9fb76d83423f.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ee/cf/eecf4e24-e2dd-5d42-93b1-9fb76d83423f.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/ee/cf/eecf4e24-e2dd-5d42-93b1-9fb76d83423f.png",
-        "https://reliefweb.int/sites/default/files/previews/ee/cf/eecf4e24-e2dd-5d42-93b1-9fb76d83423f.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/ee/cf/eecf4e24-e2dd-5d42-93b1-9fb76d83423f.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/turkiye/turkiye-protection-sector-dashboard-izmir-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4243967.png"
-    },
-    {
-      "id": "4243961",
-      "title": "Türkiye: Education Sector Dashboard - National - November 2026",
-      "dateOriginal": "2026-12-22T00:00:00+00:00",
-      "primaryCountry": "Türkiye",
-      "primaryCountryIso3": "tur",
-      "primaryCountryLocation": {
-        "lat": 39.06,
-        "lon": 35.18
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Education"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/60/70/60702928-26e5-5a06-808e-44cb20308858.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/60/70/60702928-26e5-5a06-808e-44cb20308858.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/60/70/60702928-26e5-5a06-808e-44cb20308858.png",
-        "https://reliefweb.int/sites/default/files/previews/60/70/60702928-26e5-5a06-808e-44cb20308858.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/60/70/60702928-26e5-5a06-808e-44cb20308858.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/turkiye/turkiye-education-sector-dashboard-national-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4243961.png"
     }
   ],
   "disasters": [
@@ -34208,7 +34226,7 @@
   ],
   "provenance": {
     "provider": "ReliefWeb API V2",
-    "queryGeneratedAt": "2026-12-23T17:18:50.715Z",
+    "queryGeneratedAt": "2026-12-23T22:57:43.036Z",
     "dateBasis": "date.original",
     "status": "published",
     "countryCounting": "primary_country.iso3",
@@ -34219,7 +34237,7 @@
     "analyticalBoundary": "Reporting intensity and momentum are information-environment signals, not humanitarian severity measures.",
     "reportThumbnailSource": "ReliefWeb file.preview preferred; report image fallback; invalid previews suppressed in UI",
     "reportThumbnailStrategy": "ReliefWeb preview metadata cached into GitHub Pages assets; browser hotlinking is not required.",
-    "reportThumbnailCacheAt": "2026-12-23T17:18:52.011Z",
+    "reportThumbnailCacheAt": "2026-12-23T22:57:44.557Z",
     "countryEnrichment": "Daily/manual ReliefWeb analytical enrichment for top-volume plus ARAC priority countries",
     "countryProfileTargetCount": 40,
     "countryProfileTopVolume": 30,
