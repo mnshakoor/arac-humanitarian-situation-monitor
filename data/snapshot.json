@@ -1,7 +1,7 @@
 {
   "schema": "arac.ahsm.snapshot.v2",
-  "generatedAt": "2026-12-29T18:02:55.870Z",
-  "lastSyncAttemptAt": "2026-12-29T18:02:55.870Z",
+  "generatedAt": "2026-12-29T23:40:11.579Z",
+  "lastSyncAttemptAt": "2026-12-29T23:40:11.579Z",
   "enrichedAt": "2026-12-28T10:20:15.462Z",
   "status": "RELIEFWEB LIVE SNAPSHOT",
   "stale": false,
@@ -22,7 +22,7 @@
     }
   },
   "summary": {
-    "reports30d": 2244,
+    "reports30d": 2246,
     "countries": 125,
     "uniqueSources": 150,
     "activeDisasters": 84,
@@ -149,17 +149,17 @@
     },
     {
       "date": "2026-12-29T00:00:00+00:00",
-      "count": 29
+      "count": 31
     }
   ],
   "globalThemes": [
     {
       "name": "Protection and Human Rights",
-      "count": 1176
+      "count": 1178
     },
     {
       "name": "Health",
-      "count": 765
+      "count": 766
     },
     {
       "name": "Food and Nutrition",
@@ -167,7 +167,7 @@
     },
     {
       "name": "Water Sanitation Hygiene",
-      "count": 424
+      "count": 425
     },
     {
       "name": "Shelter and Non-Food Items",
@@ -245,7 +245,7 @@
     },
     {
       "name": "IOM",
-      "count": 208
+      "count": 209
     },
     {
       "name": "WFP",
@@ -839,11 +839,11 @@
   "globalFormats": [
     {
       "name": "News and Press Release",
-      "count": 653
+      "count": 654
     },
     {
       "name": "Situation Report",
-      "count": 487
+      "count": 488
     },
     {
       "name": "Infographic",
@@ -1514,9 +1514,7 @@
           "thumbnail": "",
           "thumbnailCandidates": [],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
-          "localThumbnail": "./assets/report-thumbs/rw-4244589.jpg",
-          "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/images/reports/d9/a3/d9a36a91-fc99-4d0c-ac81-e54247a02bb3.jpg"
+          "url": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region"
         },
         {
           "id": "4244587",
@@ -1703,10 +1701,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 184,
-      "reports7d": 37,
+      "reports30d": 185,
+      "reports7d": 38,
       "previous7d": 58,
-      "change7d": -36.206896551724135,
+      "change7d": -34.48275862068966,
       "uniqueSources": 42,
       "themeBreadth": 17,
       "formatBreadth": 9,
@@ -2261,6 +2259,36 @@
           "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response"
         },
         {
+          "id": "4244702",
+          "title": "Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 32 (14 - 20 December 2026)",
+          "dateOriginal": "2026-12-29T00:00:00+00:00",
+          "primaryCountry": "Democratic Republic of the Congo",
+          "primaryCountryIso3": "cod",
+          "primaryCountryLocation": {
+            "lat": -4.03833,
+            "lon": 21.7587
+          },
+          "source": "IOM",
+          "format": "Situation Report",
+          "themes": [
+            "Health",
+            "Protection and Human Rights",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
+            "https://reliefweb.int/sites/default/files/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026"
+        },
+        {
           "id": "4244668",
           "title": "How Rapid Response Teams are reinforcing Ebola response",
           "dateOriginal": "2026-12-28T00:00:00+00:00",
@@ -2433,36 +2461,6 @@
           "url": "https://reliefweb.int/report/democratic-republic-congo/compte-rendu-de-la-reunion-mensuelle-du-mois-de-decembre-2026",
           "localThumbnail": "./assets/report-thumbs/rw-4244581.png",
           "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/64/79/6479bae9-af5c-4606-872b-e4170ef598ee.png"
-        },
-        {
-          "id": "4244547",
-          "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 24 Dec 2026",
-          "dateOriginal": "2026-12-28T00:00:00+00:00",
-          "primaryCountry": "Democratic Republic of the Congo",
-          "primaryCountryIso3": "cod",
-          "primaryCountryLocation": {
-            "lat": -4.03833,
-            "lon": 21.7587
-          },
-          "source": "Africa CDC",
-          "format": "Infographic",
-          "themes": [
-            "Health"
-          ],
-          "disasterTypes": [
-            "Epidemic"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/24/67243b22-b6c0-47c1-92e2-2f6a50547e6d.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/24/67243b22-b6c0-47c1-92e2-2f6a50547e6d.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/67/24/67243b22-b6c0-47c1-92e2-2f6a50547e6d.png",
-            "https://reliefweb.int/sites/default/files/previews/67/24/67243b22-b6c0-47c1-92e2-2f6a50547e6d.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/67/24/67243b22-b6c0-47c1-92e2-2f6a50547e6d.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-24-dec-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4244547.png",
-          "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/24/67243b22-b6c0-47c1-92e2-2f6a50547e6d.png"
         }
       ],
       "enrichmentStatus": "complete"
@@ -3702,64 +3700,6 @@
       ],
       "recentReports": [
         {
-          "id": "4244643",
-          "title": "Asia and the Pacific Regional Humanitarian Overview 2026 (as of 29 December 2026)",
-          "dateOriginal": "2026-12-29T00:00:00+00:00",
-          "primaryCountry": "Afghanistan",
-          "primaryCountryIso3": "afg",
-          "primaryCountryLocation": {
-            "lat": 33.84,
-            "lon": 66.03
-          },
-          "source": "OCHA",
-          "format": "Infographic",
-          "themes": [
-            "Humanitarian Financing"
-          ],
-          "disasterTypes": [
-            "Drought",
-            "Flash Flood",
-            "Flood",
-            "Land Slide",
-            "Tropical Cyclone"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
-            "https://reliefweb.int/sites/default/files/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/afghanistan/asia-and-pacific-regional-humanitarian-overview-2026-29-december-2026"
-        },
-        {
-          "id": "4244642",
-          "title": "Afghanistan: Assisted Afghan Returnees from Pakistan, Iran and other countries (from 20 December to 26 December 2026)",
-          "dateOriginal": "2026-12-29T00:00:00+00:00",
-          "primaryCountry": "Afghanistan",
-          "primaryCountryIso3": "afg",
-          "primaryCountryLocation": {
-            "lat": 33.84,
-            "lon": 66.03
-          },
-          "source": "UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-            "https://reliefweb.int/sites/default/files/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-20-december-26-december-2026"
-        },
-        {
           "id": "4244680",
           "title": "Data for Afghanistan: Afghanistan Food Prices & Food Insecurity Report — December 2026",
           "dateOriginal": "2026-12-29T00:00:00+00:00",
@@ -3812,6 +3752,64 @@
           ],
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-needs-monitoring-provincial-urgency-index-november-2026"
+        },
+        {
+          "id": "4244642",
+          "title": "Afghanistan: Assisted Afghan Returnees from Pakistan, Iran and other countries (from 20 December to 26 December 2026)",
+          "dateOriginal": "2026-12-29T00:00:00+00:00",
+          "primaryCountry": "Afghanistan",
+          "primaryCountryIso3": "afg",
+          "primaryCountryLocation": {
+            "lat": 33.84,
+            "lon": 66.03
+          },
+          "source": "UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+            "https://reliefweb.int/sites/default/files/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-20-december-26-december-2026"
+        },
+        {
+          "id": "4244643",
+          "title": "Asia and the Pacific Regional Humanitarian Overview 2026 (as of 29 December 2026)",
+          "dateOriginal": "2026-12-29T00:00:00+00:00",
+          "primaryCountry": "Afghanistan",
+          "primaryCountryIso3": "afg",
+          "primaryCountryLocation": {
+            "lat": 33.84,
+            "lon": 66.03
+          },
+          "source": "OCHA",
+          "format": "Infographic",
+          "themes": [
+            "Humanitarian Financing"
+          ],
+          "disasterTypes": [
+            "Drought",
+            "Flash Flood",
+            "Flood",
+            "Land Slide",
+            "Tropical Cyclone"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
+            "https://reliefweb.int/sites/default/files/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/afghanistan/asia-and-pacific-regional-humanitarian-overview-2026-29-december-2026"
         },
         {
           "id": "4244577",
@@ -4524,7 +4522,7 @@
       "recentReports": [
         {
           "id": "4244679",
-          "title": "Palestine Flood 2026: DREF Operation - Appeal MDRPS016",
+          "title": "Palestine Flood 2026: DREF Operation (MDRPS016)",
           "dateOriginal": "2026-12-29T00:00:00+00:00",
           "primaryCountry": "occupied Palestinian territory",
           "primaryCountryIso3": "pse",
@@ -4549,7 +4547,7 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016"
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-mdrps016"
         },
         {
           "id": "4244602",
@@ -5340,6 +5338,32 @@
       ],
       "recentReports": [
         {
+          "id": "4244678",
+          "title": "WFP Sudan Market Monitor - December 2026",
+          "dateOriginal": "2026-12-29T00:00:00+00:00",
+          "primaryCountry": "Sudan",
+          "primaryCountryIso3": "sdn",
+          "primaryCountryLocation": {
+            "lat": 15,
+            "lon": 30
+          },
+          "source": "Logistics Cluster, WFP",
+          "format": "Other",
+          "themes": [
+            "Logistics and Telecommunications"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+            "https://reliefweb.int/sites/default/files/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/sudan/wfp-sudan-market-monitor-december-2026"
+        },
+        {
           "id": "4244646",
           "title": "WFP Sudan Country Brief - December 2026",
           "dateOriginal": "2026-12-29T00:00:00+00:00",
@@ -5423,32 +5447,6 @@
           ],
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/sudan/el-nino-related-drought-assessment-june-august-2026-sudan"
-        },
-        {
-          "id": "4244678",
-          "title": "WFP Sudan Market Monitor - December 2026",
-          "dateOriginal": "2026-12-29T00:00:00+00:00",
-          "primaryCountry": "Sudan",
-          "primaryCountryIso3": "sdn",
-          "primaryCountryLocation": {
-            "lat": 15,
-            "lon": 30
-          },
-          "source": "Logistics Cluster, WFP",
-          "format": "Other",
-          "themes": [
-            "Logistics and Telecommunications"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-            "https://reliefweb.int/sites/default/files/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/sudan/wfp-sudan-market-monitor-december-2026"
         },
         {
           "id": "4244604",
@@ -6737,7 +6735,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/36/da/36daa436-0742-4ca4-8f02-25829936c432.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti"
+          "url": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti",
+          "localThumbnail": "./assets/report-thumbs/rw-4244595.png"
         },
         {
           "id": "4244596",
@@ -15833,7 +15832,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/05/0a/050aa5b7-3d94-5c09-90d1-b8fd06d0c3d5.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/kenya/joint-weekly-moyale-emergency-response-update-10-19-26-december-2026"
+          "url": "https://reliefweb.int/report/kenya/joint-weekly-moyale-emergency-response-update-10-19-26-december-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244639.png"
         },
         {
           "id": "4244695",
@@ -15860,7 +15860,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/e4/90/e4904070-781b-5cc8-a523-bdabaf4ff8ec.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-education-rapid-assessment"
+          "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-education-rapid-assessment",
+          "localThumbnail": "./assets/report-thumbs/rw-4244695.png"
         },
         {
           "id": "4244146",
@@ -17019,7 +17020,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/3e/92/3e928504-bfda-50ab-a06d-84de3a335a20.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-november-2026"
+          "url": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244506.png"
         },
         {
           "id": "4244223",
@@ -25959,6 +25961,53 @@
       "enrichmentStatus": "pending-daily"
     },
     {
+      "name": "Cuba",
+      "shortname": "Cuba",
+      "iso3": "cub",
+      "location": {
+        "lat": 21.95,
+        "lon": -79.24
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 7,
+      "reports7d": 1,
+      "previous7d": 0,
+      "change7d": null,
+      "uniqueSources": 0,
+      "themeBreadth": 0,
+      "formatBreadth": 0,
+      "topThemes": [],
+      "topSources": [],
+      "topFormats": [],
+      "disasterTypes": [],
+      "timeline": [],
+      "recentReports": [
+        {
+          "id": "4244721",
+          "title": "Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)",
+          "dateOriginal": "2026-12-29T00:00:00+00:00",
+          "primaryCountry": "Cuba",
+          "primaryCountryIso3": "cub",
+          "primaryCountryLocation": {
+            "lat": 21.95,
+            "lon": -79.24
+          },
+          "source": "UN SG",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026"
+        }
+      ],
+      "enrichmentStatus": "pending-daily"
+    },
+    {
       "name": "Libya",
       "shortname": "Libya",
       "iso3": "lby",
@@ -26429,31 +26478,6 @@
       "reports7d": 1,
       "previous7d": 1,
       "change7d": 0,
-      "uniqueSources": 0,
-      "themeBreadth": 0,
-      "formatBreadth": 0,
-      "topThemes": [],
-      "topSources": [],
-      "topFormats": [],
-      "disasterTypes": [],
-      "timeline": [],
-      "recentReports": [],
-      "enrichmentStatus": "pending-daily"
-    },
-    {
-      "name": "Cuba",
-      "shortname": "Cuba",
-      "iso3": "cub",
-      "location": {
-        "lat": 21.95,
-        "lon": -79.24
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 6,
-      "reports7d": 0,
-      "previous7d": 0,
-      "change7d": null,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -30697,7 +30721,37 @@
       "topFormats": [],
       "disasterTypes": [],
       "timeline": [],
-      "recentReports": [],
+      "recentReports": [
+        {
+          "id": "4244593",
+          "title": "Choiseul Logistics and Access Assessment, Field assessment: 29 October – 5 November 2026 (Updated 16 November 2026)",
+          "dateOriginal": "2026-12-28T00:00:00+00:00",
+          "primaryCountry": "Solomon Islands",
+          "primaryCountryIso3": "slb",
+          "primaryCountryLocation": {
+            "lat": -8.92,
+            "lon": 159.63
+          },
+          "source": "HADR",
+          "format": "Situation Report",
+          "themes": [
+            "Disaster Management",
+            "Logistics and Telecommunications"
+          ],
+          "disasterTypes": [
+            "Drought"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+            "https://reliefweb.int/sites/default/files/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/solomon-islands/choiseul-logistics-and-access-assessment-field-assessment-29-october-5-november-2026-updated-16-november-2026"
+        }
+      ],
       "enrichmentStatus": "pending-daily"
     },
     {
@@ -30853,6 +30907,175 @@
   ],
   "reports": [
     {
+      "id": "4244685",
+      "title": "Joint Monitor of Food Security and Nutrition Risks in Cambodia in the context of El Niño and Compounding Shocks - November 2026 | Published 15 Dec 2026 - Issue 2",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Cambodia",
+      "primaryCountryIso3": "khm",
+      "primaryCountryLocation": {
+        "lat": 12.46,
+        "lon": 104.92
+      },
+      "source": "FAO, Govt. Cambodia, WFP",
+      "format": "Assessment",
+      "themes": [
+        "Agriculture",
+        "Food and Nutrition"
+      ],
+      "disasterTypes": [
+        "Drought",
+        "Flood"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
+        "https://reliefweb.int/sites/default/files/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2",
+      "localThumbnail": "./assets/report-thumbs/rw-4244685.png"
+    },
+    {
+      "id": "4244678",
+      "title": "WFP Sudan Market Monitor - December 2026",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Sudan",
+      "primaryCountryIso3": "sdn",
+      "primaryCountryLocation": {
+        "lat": 15,
+        "lon": 30
+      },
+      "source": "Logistics Cluster, WFP",
+      "format": "Other",
+      "themes": [
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+        "https://reliefweb.int/sites/default/files/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/sudan/wfp-sudan-market-monitor-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244678.png"
+    },
+    {
+      "id": "4244680",
+      "title": "Data for Afghanistan: Afghanistan Food Prices & Food Insecurity Report — December 2026",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Afghanistan",
+      "primaryCountryIso3": "afg",
+      "primaryCountryLocation": {
+        "lat": 33.84,
+        "lon": 66.03
+      },
+      "source": "Data for Afghanistan",
+      "format": "Other",
+      "themes": [
+        "Food and Nutrition"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
+        "https://reliefweb.int/sites/default/files/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-afghanistan-food-prices-food-insecurity-report-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244680.png"
+    },
+    {
+      "id": "4244671",
+      "title": "West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Democratic Republic of the Congo",
+      "primaryCountryIso3": "cod",
+      "primaryCountryLocation": {
+        "lat": -4.03833,
+        "lon": 21.7587
+      },
+      "source": "OCHA",
+      "format": "Infographic",
+      "themes": [
+        "Coordination",
+        "Humanitarian Financing"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
+        "https://reliefweb.int/sites/default/files/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244671.png"
+    },
+    {
+      "id": "4244681",
+      "title": "Data for Afghanistan: Needs & Monitoring — Provincial Urgency Index, November 2026",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Afghanistan",
+      "primaryCountryIso3": "afg",
+      "primaryCountryLocation": {
+        "lat": 33.84,
+        "lon": 66.03
+      },
+      "source": "Data for Afghanistan",
+      "format": "Other",
+      "themes": [
+        "Food and Nutrition",
+        "Health",
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
+        "https://reliefweb.int/sites/default/files/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-needs-monitoring-provincial-urgency-index-november-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244681.png"
+    },
+    {
+      "id": "4244642",
+      "title": "Afghanistan: Assisted Afghan Returnees from Pakistan, Iran and other countries (from 20 December to 26 December 2026)",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Afghanistan",
+      "primaryCountryIso3": "afg",
+      "primaryCountryLocation": {
+        "lat": 33.84,
+        "lon": 66.03
+      },
+      "source": "UNHCR",
+      "format": "Infographic",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+        "https://reliefweb.int/sites/default/files/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-20-december-26-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244642.png"
+    },
+    {
       "id": "4244643",
       "title": "Asia and the Pacific Regional Humanitarian Overview 2026 (as of 29 December 2026)",
       "dateOriginal": "2026-12-29T00:00:00+00:00",
@@ -30883,8 +31106,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/afghanistan/asia-and-pacific-regional-humanitarian-overview-2026-29-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244643.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/01/b4/01b44853-1505-4e91-991b-1583901443dd.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244643.png"
     },
     {
       "id": "4244646",
@@ -30913,65 +31135,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/sudan/wfp-sudan-country-brief-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244646.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d5/6f/d56f9f65-de2e-4b08-aadf-62789ea7f190.png"
-    },
-    {
-      "id": "4244642",
-      "title": "Afghanistan: Assisted Afghan Returnees from Pakistan, Iran and other countries (from 20 December to 26 December 2026)",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Afghanistan",
-      "primaryCountryIso3": "afg",
-      "primaryCountryLocation": {
-        "lat": 33.84,
-        "lon": 66.03
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-        "https://reliefweb.int/sites/default/files/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/afghanistan/afghanistan-assisted-afghan-returnees-pakistan-iran-and-other-countries-20-december-26-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244642.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/56/ee/56eeb23d-6977-513f-9092-37cc655ef1fc.png"
-    },
-    {
-      "id": "4244645",
-      "title": "WFP Sudan Monthly Snapshot - November 2026",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Sudan",
-      "primaryCountryIso3": "sdn",
-      "primaryCountryLocation": {
-        "lat": 15,
-        "lon": 30
-      },
-      "source": "WFP",
-      "format": "Infographic",
-      "themes": [
-        "Food and Nutrition",
-        "Logistics and Telecommunications"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
-        "https://reliefweb.int/sites/default/files/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/sudan/wfp-sudan-monthly-snapshot-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244645.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244646.png"
     },
     {
       "id": "4244651",
@@ -31006,8 +31170,85 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/viet-nam/unicef-viet-nam-el-nino-early-warning-situation-report-no-3-13-october-28-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244651.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/54/3b545e42-4cc4-49da-a8e0-7d68bd5efde6.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244651.png"
+    },
+    {
+      "id": "4244652",
+      "title": "Staff held at gunpoint, harassed and robbed: MSF suspends activities in Boma and Maruwa clinics",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "South Sudan",
+      "primaryCountryIso3": "ssd",
+      "primaryCountryLocation": {
+        "lat": 6.9,
+        "lon": 30.5
+      },
+      "source": "MSF",
+      "format": "News and Press Release",
+      "themes": [
+        "Health",
+        "Safety and Security"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/south-sudan/staff-held-gunpoint-harassed-and-robbed-msf-suspends-activities-boma-and-maruwa-clinics"
+    },
+    {
+      "id": "4244645",
+      "title": "WFP Sudan Monthly Snapshot - November 2026",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Sudan",
+      "primaryCountryIso3": "sdn",
+      "primaryCountryLocation": {
+        "lat": 15,
+        "lon": 30
+      },
+      "source": "WFP",
+      "format": "Infographic",
+      "themes": [
+        "Food and Nutrition",
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
+        "https://reliefweb.int/sites/default/files/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/d9/3c/d93cb027-7797-4a97-8e15-40b91113bbd2.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/sudan/wfp-sudan-monthly-snapshot-november-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244645.png"
+    },
+    {
+      "id": "4244669",
+      "title": "GIEWS Country Brief: Cabo Verde 29 - December - 2026",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Cabo Verde",
+      "primaryCountryIso3": "cpv",
+      "primaryCountryLocation": {
+        "lat": 15.98,
+        "lon": -23.97
+      },
+      "source": "FAO",
+      "format": "News and Press Release",
+      "themes": [
+        "Agriculture",
+        "Food and Nutrition"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
+        "https://reliefweb.int/sites/default/files/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/cabo-verde/giews-country-brief-cabo-verde-29-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244669.png"
     },
     {
       "id": "4244661",
@@ -31036,8 +31277,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/mali/wfp-mali-country-brief-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244661.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/5e/56/5e56168e-6033-49fe-b143-c48951b80c13.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244661.png"
     },
     {
       "id": "4244667",
@@ -31061,57 +31301,6 @@
       "thumbnailCandidates": [],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/nigeria/cholera-response-stronger-health-care-across-nigeria"
-    },
-    {
-      "id": "4244669",
-      "title": "GIEWS Country Brief: Cabo Verde 29 - December - 2026",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Cabo Verde",
-      "primaryCountryIso3": "cpv",
-      "primaryCountryLocation": {
-        "lat": 15.98,
-        "lon": -23.97
-      },
-      "source": "FAO",
-      "format": "News and Press Release",
-      "themes": [
-        "Agriculture",
-        "Food and Nutrition"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
-        "https://reliefweb.int/sites/default/files/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/cabo-verde/giews-country-brief-cabo-verde-29-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244669.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b8/0b/b80b81be-ffad-434f-a0b9-56d07978478e.png"
-    },
-    {
-      "id": "4244652",
-      "title": "Staff held at gunpoint, harassed and robbed: MSF suspends activities in Boma and Maruwa clinics",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "South Sudan",
-      "primaryCountryIso3": "ssd",
-      "primaryCountryLocation": {
-        "lat": 6.9,
-        "lon": 30.5
-      },
-      "source": "MSF",
-      "format": "News and Press Release",
-      "themes": [
-        "Health",
-        "Safety and Security"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/south-sudan/staff-held-gunpoint-harassed-and-robbed-msf-suspends-activities-boma-and-maruwa-clinics"
     },
     {
       "id": "4244670",
@@ -31163,8 +31352,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/myanmar/route-based-snapshot-data-trends-refugees-myanmar-end-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244648.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/33/d0/33d048d1-714e-5135-b66c-90cfd15d79c9.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244648.png"
     },
     {
       "id": "4244649",
@@ -31192,472 +31380,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/burundi/burundi-28-decembre-2026-afflux-de-personnes-en-provenance-de-lest-de-la-rd-congo",
-      "localThumbnail": "./assets/report-thumbs/rw-4244649.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/79/137955c9-92c1-51cc-bca1-d20402bfb985.png"
-    },
-    {
-      "id": "4244672",
-      "title": "Somalia | Baidoa and Southwest Market and Supply Chain Flash Update No.1 (14 December 2026)",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Somalia",
-      "primaryCountryIso3": "som",
-      "primaryCountryLocation": {
-        "lat": 5.79,
-        "lon": 47.33
-      },
-      "source": "WFP",
-      "format": "Situation Report",
-      "themes": [
-        "Agriculture",
-        "Food and Nutrition"
-      ],
-      "disasterTypes": [
-        "Drought"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
-        "https://reliefweb.int/sites/default/files/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/somalia/somalia-baidoa-and-southwest-market-and-supply-chain-flash-update-no1-14-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244672.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png"
-    },
-    {
-      "id": "4244674",
-      "title": "El Niño-related Drought Assessment June-August 2026 | Sudan",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Sudan",
-      "primaryCountryIso3": "sdn",
-      "primaryCountryLocation": {
-        "lat": 15,
-        "lon": 30
-      },
-      "source": "REACH",
-      "format": "Assessment",
-      "themes": [
-        "Food and Nutrition",
-        "Health",
-        "Water Sanitation Hygiene"
-      ],
-      "disasterTypes": [
-        "Drought"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
-        "https://reliefweb.int/sites/default/files/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/sudan/el-nino-related-drought-assessment-june-august-2026-sudan",
-      "localThumbnail": "./assets/report-thumbs/rw-4244674.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png"
-    },
-    {
-      "id": "4244679",
-      "title": "Palestine Flood 2026: DREF Operation - Appeal MDRPS016",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "occupied Palestinian territory",
-      "primaryCountryIso3": "pse",
-      "primaryCountryLocation": {
-        "lat": 31.9522,
-        "lon": 35.2332
-      },
-      "source": "IFRC",
-      "format": "Situation Report",
-      "themes": [
-        "Health",
-        "Shelter and Non-Food Items"
-      ],
-      "disasterTypes": [
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
-        "https://reliefweb.int/sites/default/files/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-appeal-mdrps016",
-      "localThumbnail": "./assets/report-thumbs/rw-4244679.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png"
-    },
-    {
-      "id": "4244678",
-      "title": "WFP Sudan Market Monitor - December 2026",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Sudan",
-      "primaryCountryIso3": "sdn",
-      "primaryCountryLocation": {
-        "lat": 15,
-        "lon": 30
-      },
-      "source": "Logistics Cluster, WFP",
-      "format": "Other",
-      "themes": [
-        "Logistics and Telecommunications"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-        "https://reliefweb.int/sites/default/files/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/sudan/wfp-sudan-market-monitor-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244678.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/53/a3/53a38e39-f0e2-4be4-8b7f-b6971e025594.png"
-    },
-    {
-      "id": "4244680",
-      "title": "Data for Afghanistan: Afghanistan Food Prices & Food Insecurity Report — December 2026",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Afghanistan",
-      "primaryCountryIso3": "afg",
-      "primaryCountryLocation": {
-        "lat": 33.84,
-        "lon": 66.03
-      },
-      "source": "Data for Afghanistan",
-      "format": "Other",
-      "themes": [
-        "Food and Nutrition"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
-        "https://reliefweb.int/sites/default/files/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-afghanistan-food-prices-food-insecurity-report-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244680.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/99/aa/99aaaea0-8ec9-4e90-8dd0-920b874c3b0b.png"
-    },
-    {
-      "id": "4244671",
-      "title": "West and Central Africa: 2026 Regional Funding Status - General Overview (as of 28 December 2026)",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Democratic Republic of the Congo",
-      "primaryCountryIso3": "cod",
-      "primaryCountryLocation": {
-        "lat": -4.03833,
-        "lon": 21.7587
-      },
-      "source": "OCHA",
-      "format": "Infographic",
-      "themes": [
-        "Coordination",
-        "Humanitarian Financing"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
-        "https://reliefweb.int/sites/default/files/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-regional-funding-status-general-overview-28-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244671.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e3/15/e31556f3-cc60-48fd-a7c8-5ac612c93a74.png"
-    },
-    {
-      "id": "4244681",
-      "title": "Data for Afghanistan: Needs & Monitoring — Provincial Urgency Index, November 2026",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Afghanistan",
-      "primaryCountryIso3": "afg",
-      "primaryCountryLocation": {
-        "lat": 33.84,
-        "lon": 66.03
-      },
-      "source": "Data for Afghanistan",
-      "format": "Other",
-      "themes": [
-        "Food and Nutrition",
-        "Health",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
-        "https://reliefweb.int/sites/default/files/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-needs-monitoring-provincial-urgency-index-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244681.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/58/2d/582deb18-9aaf-4894-ba69-d6678c4f7b47.png"
-    },
-    {
-      "id": "4244690",
-      "title": "République démocratique du Congo: Analyse globale de la vulnérabilité, de la sécurité alimentaire et nutritionnelle (AGVSAN/CFSVA) Décembre 2026",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Democratic Republic of the Congo",
-      "primaryCountryIso3": "cod",
-      "primaryCountryLocation": {
-        "lat": -4.03833,
-        "lon": 21.7587
-      },
-      "source": "Govt. DR Congo, WFP",
-      "format": "Assessment",
-      "themes": [
-        "Food and Nutrition",
-        "Health"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
-        "https://reliefweb.int/sites/default/files/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-analyse-globale-de-la-vulnerabilite-de-la-securite-alimentaire-et-nutritionnelle-agvsancfsva-decembre-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244690.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png"
-    },
-    {
-      "id": "4244685",
-      "title": "Joint Monitor of Food Security and Nutrition Risks in Cambodia in the context of El Niño and Compounding Shocks - November 2026 | Published 15 Dec 2026 - Issue 2",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Cambodia",
-      "primaryCountryIso3": "khm",
-      "primaryCountryLocation": {
-        "lat": 12.46,
-        "lon": 104.92
-      },
-      "source": "FAO, Govt. Cambodia, WFP",
-      "format": "Assessment",
-      "themes": [
-        "Agriculture",
-        "Food and Nutrition"
-      ],
-      "disasterTypes": [
-        "Drought",
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
-        "https://reliefweb.int/sites/default/files/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2",
-      "localThumbnail": "./assets/report-thumbs/rw-4244685.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3b/7e/3b7e6c90-681e-49e9-ad16-2bab4176ebc6.png"
-    },
-    {
-      "id": "4244692",
-      "title": "Democratic Republic of the Congo: Comprehensive Food Security, Nutrition and Vulnerability Analysis (CFSVA) December 2026",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Democratic Republic of the Congo",
-      "primaryCountryIso3": "cod",
-      "primaryCountryLocation": {
-        "lat": -4.03833,
-        "lon": 21.7587
-      },
-      "source": "Govt. DR Congo, WFP",
-      "format": "Assessment",
-      "themes": [
-        "Food and Nutrition",
-        "Health"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
-        "https://reliefweb.int/sites/default/files/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-comprehensive-food-security-nutrition-and-vulnerability-analysis-cfsva-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244692.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png"
-    },
-    {
-      "id": "4244693",
-      "title": "Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "WFP",
-      "format": "Analysis",
-      "themes": [
-        "Food and Nutrition"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
-        "https://reliefweb.int/sites/default/files/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
-      "localThumbnail": "./assets/report-thumbs/rw-4244693.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png"
-    },
-    {
-      "id": "4244698",
-      "title": "Les porteurs de messages au cœur de la riposte à Ebola",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Democratic Republic of the Congo",
-      "primaryCountryIso3": "cod",
-      "primaryCountryLocation": {
-        "lat": -4.03833,
-        "lon": 21.7587
-      },
-      "source": "Mercy Corps",
-      "format": "News and Press Release",
-      "themes": [
-        "Health",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [
-        "Epidemic"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
-        "https://reliefweb.int/sites/default/files/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/les-porteurs-de-messages-au-coeur-de-la-riposte-ebola",
-      "localThumbnail": "./assets/report-thumbs/rw-4244698.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png"
-    },
-    {
-      "id": "4244697",
-      "title": "Trusted messengers at the heart of the Ebola response",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Democratic Republic of the Congo",
-      "primaryCountryIso3": "cod",
-      "primaryCountryLocation": {
-        "lat": -4.03833,
-        "lon": 21.7587
-      },
-      "source": "Mercy Corps",
-      "format": "News and Press Release",
-      "themes": [
-        "Health",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [
-        "Epidemic"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
-        "https://reliefweb.int/sites/default/files/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
-      "localThumbnail": "./assets/report-thumbs/rw-4244697.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png"
-    },
-    {
-      "id": "4244688",
-      "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Ukraine",
-      "primaryCountryIso3": "ukr",
-      "primaryCountryLocation": {
-        "lat": 49.32,
-        "lon": 31.32
-      },
-      "source": "REACH",
-      "format": "Situation Report",
-      "themes": [
-        "Protection and Human Rights",
-        "Shelter and Non-Food Items"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
-        "https://reliefweb.int/sites/default/files/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/ukraine/household-winter-preparedness-khersonska-oblast-ukraine",
-      "localThumbnail": "./assets/report-thumbs/rw-4244688.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png"
-    },
-    {
-      "id": "4244689",
-      "title": "Yemen: Weekly Mobility and Needs Monitoring (20 – 26 December 2026)",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Yemen",
-      "primaryCountryIso3": "yem",
-      "primaryCountryLocation": {
-        "lat": 15.94,
-        "lon": 47.62
-      },
-      "source": "IOM",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
-        "https://reliefweb.int/sites/default/files/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/yemen/yemen-weekly-mobility-and-needs-monitoring-20-26-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244689.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png"
-    },
-    {
-      "id": "4244686",
-      "title": "Homeowners Associations/OSBB Prioritisation Scorecard for Winter Group Cash Transfers (GCT) [EN/UK]",
-      "dateOriginal": "2026-12-29T00:00:00+00:00",
-      "primaryCountry": "Ukraine",
-      "primaryCountryIso3": "ukr",
-      "primaryCountryLocation": {
-        "lat": 49.32,
-        "lon": 31.32
-      },
-      "source": "Ukraine CWG",
-      "format": "Manual and Guideline",
-      "themes": [
-        "Coordination"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/ukraine/homeowners-associationsosbb-prioritisation-scorecard-winter-group-cash-transfers-gct-enuk"
+      "localThumbnail": "./assets/report-thumbs/rw-4244649.png"
     },
     {
       "id": "4244630",
@@ -31690,177 +31413,367 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/united-republic-tanzania/tza-flood-12-2026-kagera-kyerwa-flood-response-2026-12-29",
-      "localThumbnail": "./assets/report-thumbs/rw-4244630.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a2/83/a28306d6-c287-4e15-8cb2-b0065f7392a8.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244630.png"
     },
     {
-      "id": "4244604",
-      "title": "MSF Sudan: Teams respond to Christmas Day drone strikes in Blue Nile State",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "id": "4244672",
+      "title": "Somalia | Baidoa and Southwest Market and Supply Chain Flash Update No.1 (14 December 2026)",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Somalia",
+      "primaryCountryIso3": "som",
+      "primaryCountryLocation": {
+        "lat": 5.79,
+        "lon": 47.33
+      },
+      "source": "WFP",
+      "format": "Situation Report",
+      "themes": [
+        "Agriculture",
+        "Food and Nutrition"
+      ],
+      "disasterTypes": [
+        "Drought"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
+        "https://reliefweb.int/sites/default/files/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/94/37/9437953c-1366-4c1c-b27d-d72edc0cd69c.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/somalia/somalia-baidoa-and-southwest-market-and-supply-chain-flash-update-no1-14-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244672.png"
+    },
+    {
+      "id": "4244674",
+      "title": "El Niño-related Drought Assessment June-August 2026 | Sudan",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
       "primaryCountry": "Sudan",
       "primaryCountryIso3": "sdn",
       "primaryCountryLocation": {
         "lat": 15,
         "lon": 30
       },
-      "source": "MSF",
-      "format": "News and Press Release",
+      "source": "REACH",
+      "format": "Assessment",
       "themes": [
-        "Health",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-respond-christmas-day-drone-strikes-blue-nile-state"
-    },
-    {
-      "id": "4244595",
-      "title": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Haiti",
-      "primaryCountryIso3": "hti",
-      "primaryCountryLocation": {
-        "lat": 19.18,
-        "lon": -72.43
-      },
-      "source": "OCHA",
-      "format": "News and Press Release",
-      "themes": [
-        "Contributions",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/36/da/36daa436-0742-4ca4-8f02-25829936c432.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/36/da/36daa436-0742-4ca4-8f02-25829936c432.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/36/da/36daa436-0742-4ca4-8f02-25829936c432.png",
-        "https://reliefweb.int/sites/default/files/previews/36/da/36daa436-0742-4ca4-8f02-25829936c432.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/36/da/36daa436-0742-4ca4-8f02-25829936c432.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti",
-      "localThumbnail": "./assets/report-thumbs/rw-4244595.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/36/da/36daa436-0742-4ca4-8f02-25829936c432.png"
-    },
-    {
-      "id": "4244639",
-      "title": "Joint Weekly Moyale Emergency Response Update #10, 19–26 December 2026",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Kenya",
-      "primaryCountryIso3": "ken",
-      "primaryCountryLocation": {
-        "lat": 0.53,
-        "lon": 37.86
-      },
-      "source": "UNHCR",
-      "format": "Situation Report",
-      "themes": [
-        "Education",
         "Food and Nutrition",
         "Health",
-        "Protection and Human Rights",
-        "Shelter and Non-Food Items",
         "Water Sanitation Hygiene"
       ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/05/0a/050aa5b7-3d94-5c09-90d1-b8fd06d0c3d5.png",
+      "disasterTypes": [
+        "Drought"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
       "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/05/0a/050aa5b7-3d94-5c09-90d1-b8fd06d0c3d5.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/05/0a/050aa5b7-3d94-5c09-90d1-b8fd06d0c3d5.png",
-        "https://reliefweb.int/sites/default/files/previews/05/0a/050aa5b7-3d94-5c09-90d1-b8fd06d0c3d5.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/05/0a/050aa5b7-3d94-5c09-90d1-b8fd06d0c3d5.png"
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
+        "https://reliefweb.int/sites/default/files/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/16/a8/16a8f7a2-36e0-5817-a23e-cf89748f68f8.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/kenya/joint-weekly-moyale-emergency-response-update-10-19-26-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244639.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/05/0a/050aa5b7-3d94-5c09-90d1-b8fd06d0c3d5.png"
+      "url": "https://reliefweb.int/report/sudan/el-nino-related-drought-assessment-june-august-2026-sudan",
+      "localThumbnail": "./assets/report-thumbs/rw-4244674.png"
     },
     {
-      "id": "4244668",
-      "title": "How Rapid Response Teams are reinforcing Ebola response",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "id": "4244693",
+      "title": "Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "WFP",
+      "format": "Analysis",
+      "themes": [
+        "Food and Nutrition"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
+        "https://reliefweb.int/sites/default/files/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/8f/76/8f76f7c1-165b-4143-bc96-25ebf2784ff0.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
+      "localThumbnail": "./assets/report-thumbs/rw-4244693.png"
+    },
+    {
+      "id": "4244690",
+      "title": "République démocratique du Congo: Analyse globale de la vulnérabilité, de la sécurité alimentaire et nutritionnelle (AGVSAN/CFSVA) Décembre 2026",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
       "primaryCountry": "Democratic Republic of the Congo",
       "primaryCountryIso3": "cod",
       "primaryCountryLocation": {
         "lat": -4.03833,
         "lon": 21.7587
       },
-      "source": "WHO",
+      "source": "Govt. DR Congo, WFP",
+      "format": "Assessment",
+      "themes": [
+        "Food and Nutrition",
+        "Health"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
+        "https://reliefweb.int/sites/default/files/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/8d/f6/8df60310-8224-4fc3-a8aa-c449461018b3.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-analyse-globale-de-la-vulnerabilite-de-la-securite-alimentaire-et-nutritionnelle-agvsancfsva-decembre-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244690.png"
+    },
+    {
+      "id": "4244692",
+      "title": "Democratic Republic of the Congo: Comprehensive Food Security, Nutrition and Vulnerability Analysis (CFSVA) December 2026",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Democratic Republic of the Congo",
+      "primaryCountryIso3": "cod",
+      "primaryCountryLocation": {
+        "lat": -4.03833,
+        "lon": 21.7587
+      },
+      "source": "Govt. DR Congo, WFP",
+      "format": "Assessment",
+      "themes": [
+        "Food and Nutrition",
+        "Health"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
+        "https://reliefweb.int/sites/default/files/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/30/ac/30ac326b-f638-4bef-b39f-0da124616c68.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-comprehensive-food-security-nutrition-and-vulnerability-analysis-cfsva-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244692.png"
+    },
+    {
+      "id": "4244688",
+      "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Ukraine",
+      "primaryCountryIso3": "ukr",
+      "primaryCountryLocation": {
+        "lat": 49.32,
+        "lon": 31.32
+      },
+      "source": "REACH",
+      "format": "Situation Report",
+      "themes": [
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
+        "https://reliefweb.int/sites/default/files/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/ukraine/household-winter-preparedness-khersonska-oblast-ukraine",
+      "localThumbnail": "./assets/report-thumbs/rw-4244688.png"
+    },
+    {
+      "id": "4244689",
+      "title": "Yemen: Weekly Mobility and Needs Monitoring (20 – 26 December 2026)",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Yemen",
+      "primaryCountryIso3": "yem",
+      "primaryCountryLocation": {
+        "lat": 15.94,
+        "lon": 47.62
+      },
+      "source": "IOM",
+      "format": "Infographic",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
+        "https://reliefweb.int/sites/default/files/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/f1/80/f1806812-9601-5a1b-b98d-1e7d7f187ad3.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/yemen/yemen-weekly-mobility-and-needs-monitoring-20-26-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244689.png"
+    },
+    {
+      "id": "4244686",
+      "title": "Homeowners Associations/OSBB Prioritisation Scorecard for Winter Group Cash Transfers (GCT) [EN/UK]",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Ukraine",
+      "primaryCountryIso3": "ukr",
+      "primaryCountryLocation": {
+        "lat": 49.32,
+        "lon": 31.32
+      },
+      "source": "Ukraine CWG",
+      "format": "Manual and Guideline",
+      "themes": [
+        "Coordination"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/ukraine/homeowners-associationsosbb-prioritisation-scorecard-winter-group-cash-transfers-gct-enuk"
+    },
+    {
+      "id": "4244698",
+      "title": "Les porteurs de messages au cœur de la riposte à Ebola",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Democratic Republic of the Congo",
+      "primaryCountryIso3": "cod",
+      "primaryCountryLocation": {
+        "lat": -4.03833,
+        "lon": 21.7587
+      },
+      "source": "Mercy Corps",
       "format": "News and Press Release",
       "themes": [
-        "Health"
+        "Health",
+        "Protection and Human Rights"
       ],
       "disasterTypes": [
         "Epidemic"
       ],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
+        "https://reliefweb.int/sites/default/files/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/c2/e9/c2e9ddf3-87be-4845-be37-3f198c569079.png"
+      ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/how-rapid-response-teams-are-reinforcing-ebola-response"
+      "url": "https://reliefweb.int/report/democratic-republic-congo/les-porteurs-de-messages-au-coeur-de-la-riposte-ebola",
+      "localThumbnail": "./assets/report-thumbs/rw-4244698.png"
     },
     {
-      "id": "4244695",
-      "title": "Moyale Emergency: Inter-Agency Education Rapid Assessment",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Kenya",
-      "primaryCountryIso3": "ken",
+      "id": "4244697",
+      "title": "Trusted messengers at the heart of the Ebola response",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Democratic Republic of the Congo",
+      "primaryCountryIso3": "cod",
       "primaryCountryLocation": {
-        "lat": 0.53,
-        "lon": 37.86
+        "lat": -4.03833,
+        "lon": 21.7587
       },
-      "source": "Govt. Kenya, UNHCR",
-      "format": "Assessment",
+      "source": "Mercy Corps",
+      "format": "News and Press Release",
       "themes": [
-        "Education",
+        "Health",
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [
+        "Epidemic"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
+        "https://reliefweb.int/sites/default/files/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/00/8f/008fb9fe-0360-4168-9869-7d346635d5ea.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
+      "localThumbnail": "./assets/report-thumbs/rw-4244697.png"
+    },
+    {
+      "id": "4244721",
+      "title": "Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Cuba",
+      "primaryCountryIso3": "cub",
+      "primaryCountryLocation": {
+        "lat": 21.95,
+        "lon": -79.24
+      },
+      "source": "UN SG",
+      "format": "News and Press Release",
+      "themes": [
         "Protection and Human Rights"
       ],
       "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/90/e4904070-781b-5cc8-a523-bdabaf4ff8ec.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/90/e4904070-781b-5cc8-a523-bdabaf4ff8ec.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/e4/90/e4904070-781b-5cc8-a523-bdabaf4ff8ec.png",
-        "https://reliefweb.int/sites/default/files/previews/e4/90/e4904070-781b-5cc8-a523-bdabaf4ff8ec.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/e4/90/e4904070-781b-5cc8-a523-bdabaf4ff8ec.png"
-      ],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/kenya/moyale-emergency-inter-agency-education-rapid-assessment",
-      "localThumbnail": "./assets/report-thumbs/rw-4244695.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/90/e4904070-781b-5cc8-a523-bdabaf4ff8ec.png"
+      "url": "https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026"
     },
     {
-      "id": "4244506",
-      "title": "UNHCR Bangladesh - Operational Update November 2026",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Bangladesh",
-      "primaryCountryIso3": "bgd",
+      "id": "4244702",
+      "title": "Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 32 (14 - 20 December 2026)",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "Democratic Republic of the Congo",
+      "primaryCountryIso3": "cod",
       "primaryCountryLocation": {
-        "lat": 23.84,
-        "lon": 90.27
+        "lat": -4.03833,
+        "lon": 21.7587
       },
-      "source": "UNHCR",
+      "source": "IOM",
       "format": "Situation Report",
       "themes": [
-        "Food and Nutrition",
         "Health",
         "Protection and Human Rights",
-        "Shelter and Non-Food Items",
         "Water Sanitation Hygiene"
       ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3e/92/3e928504-bfda-50ab-a06d-84de3a335a20.png",
+      "disasterTypes": [
+        "Epidemic"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
       "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/3e/92/3e928504-bfda-50ab-a06d-84de3a335a20.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/3e/92/3e928504-bfda-50ab-a06d-84de3a335a20.png",
-        "https://reliefweb.int/sites/default/files/previews/3e/92/3e928504-bfda-50ab-a06d-84de3a335a20.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/3e/92/3e928504-bfda-50ab-a06d-84de3a335a20.png"
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
+        "https://reliefweb.int/sites/default/files/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/bangladesh/unhcr-bangladesh-operational-update-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244506.png"
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244702.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/00/7a/007af1d9-f9d7-5f16-8930-60ef3100ad11.png"
+    },
+    {
+      "id": "4244679",
+      "title": "Palestine Flood 2026: DREF Operation (MDRPS016)",
+      "dateOriginal": "2026-12-29T00:00:00+00:00",
+      "primaryCountry": "occupied Palestinian territory",
+      "primaryCountryIso3": "pse",
+      "primaryCountryLocation": {
+        "lat": 31.9522,
+        "lon": 35.2332
+      },
+      "source": "IFRC",
+      "format": "Situation Report",
+      "themes": [
+        "Health",
+        "Shelter and Non-Food Items"
+      ],
+      "disasterTypes": [
+        "Flood"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
+        "https://reliefweb.int/sites/default/files/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/89/67/896727b1-eb2a-4981-98ca-6d8765bb28b4.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-flood-2026-dref-operation-mdrps016",
+      "localThumbnail": "./assets/report-thumbs/rw-4244679.png"
     },
     {
       "id": "4244546",
@@ -31888,91 +31801,6 @@
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/lebanon/lebanon-protection-monitoring-situation-syrian-refugees-lebanon-3rd-quarter-2026",
       "localThumbnail": "./assets/report-thumbs/rw-4244546.png"
-    },
-    {
-      "id": "4244541",
-      "title": "République centrafricaine: Note méthodologique: Analyse des besoins humanitaires liés aux chocs (1er janvier - 30 novembre 2026)",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Central African Republic",
-      "primaryCountryIso3": "caf",
-      "primaryCountryLocation": {
-        "lat": 6.57,
-        "lon": 20.48
-      },
-      "source": "OCHA",
-      "format": "Assessment",
-      "themes": [
-        "Health",
-        "Protection and Human Rights",
-        "Shelter and Non-Food Items",
-        "Water Sanitation Hygiene"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
-        "https://reliefweb.int/sites/default/files/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-note-methodologique-analyse-des-besoins-humanitaires-lies-aux-chocs-1er-janvier-30-novembre-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244541.png"
-    },
-    {
-      "id": "4244542",
-      "title": "Analyse des alertes humanitaires en République centrafricaine (1er janvier - 30 novembre 2026)",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Central African Republic",
-      "primaryCountryIso3": "caf",
-      "primaryCountryLocation": {
-        "lat": 6.57,
-        "lon": 20.48
-      },
-      "source": "OCHA",
-      "format": "Analysis",
-      "themes": [
-        "Coordination",
-        "Education",
-        "Food and Nutrition",
-        "Gender",
-        "Health",
-        "Protection and Human Rights",
-        "Shelter and Non-Food Items",
-        "Water Sanitation Hygiene"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
-        "https://reliefweb.int/sites/default/files/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/central-african-republic/analyse-des-alertes-humanitaires-en-republique-centrafricaine-1er-janvier-30-novembre-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244542.png"
-    },
-    {
-      "id": "4244562",
-      "title": "WHO refocuses polio support as Nigeria faces funding constraints",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Nigeria",
-      "primaryCountryIso3": "nga",
-      "primaryCountryLocation": {
-        "lat": 9.59,
-        "lon": 8.11
-      },
-      "source": "WHO",
-      "format": "News and Press Release",
-      "themes": [
-        "Health"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "",
-      "thumbnailCandidates": [],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/nigeria/who-refocuses-polio-support-nigeria-faces-funding-constraints"
     },
     {
       "id": "4244552",
@@ -32026,8 +31854,37 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/italy/italy-weekly-sea-arrivals-update-28-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244555.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9b/ac/9bacd5da-3a84-571d-bd71-242cb274dedc.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244555.png"
+    },
+    {
+      "id": "4244541",
+      "title": "République centrafricaine: Note méthodologique: Analyse des besoins humanitaires liés aux chocs (1er janvier - 30 novembre 2026)",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "Central African Republic",
+      "primaryCountryIso3": "caf",
+      "primaryCountryLocation": {
+        "lat": 6.57,
+        "lon": 20.48
+      },
+      "source": "OCHA",
+      "format": "Assessment",
+      "themes": [
+        "Health",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
+        "https://reliefweb.int/sites/default/files/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/77/93/77938b15-03c6-43d0-93ae-c2b400e5858b.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-note-methodologique-analyse-des-besoins-humanitaires-lies-aux-chocs-1er-janvier-30-novembre-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244541.png"
     },
     {
       "id": "4244566",
@@ -32059,33 +31916,41 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/brazil/migration-displacement-and-planned-relocation-related-climate-change-brazil-enpt",
-      "localThumbnail": "./assets/report-thumbs/rw-4244566.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d9/9e/d99ece8a-bd13-495e-8543-a0b7aeefde1f.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244566.png"
     },
     {
-      "id": "4244565",
-      "title": "Regional Migration Governance in the Middle East and North Africa: Mapping report 2025",
+      "id": "4244542",
+      "title": "Analyse des alertes humanitaires en République centrafricaine (1er janvier - 30 novembre 2026)",
       "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "IOM",
-      "format": "Assessment",
+      "primaryCountry": "Central African Republic",
+      "primaryCountryIso3": "caf",
+      "primaryCountryLocation": {
+        "lat": 6.57,
+        "lon": 20.48
+      },
+      "source": "OCHA",
+      "format": "Analysis",
       "themes": [
-        "Protection and Human Rights"
+        "Coordination",
+        "Education",
+        "Food and Nutrition",
+        "Gender",
+        "Health",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items",
+        "Water Sanitation Hygiene"
       ],
       "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
       "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
-        "https://reliefweb.int/sites/default/files/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png"
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
+        "https://reliefweb.int/sites/default/files/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/7d/83/7d83d209-615d-4461-b5f7-737aa08c68ef.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
-      "localThumbnail": "./assets/report-thumbs/rw-4244565.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png"
+      "url": "https://reliefweb.int/report/central-african-republic/analyse-des-alertes-humanitaires-en-republique-centrafricaine-1er-janvier-30-novembre-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244542.png"
     },
     {
       "id": "4244561",
@@ -32112,89 +31977,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/chad/unhcr-core-situation-durgence-au-tchad-mise-jour-des-arrivees-du-soudan-27-dec-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244561.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f4/b2/f4b2d94b-6655-59c7-8055-1e7c6596bc5c.png"
-    },
-    {
-      "id": "4244577",
-      "title": "MMC 4Mi Snapshot – Afghans in Malaysia and Thailand: Migration drivers, protection risks and assistance needs (December 2026)",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Afghanistan",
-      "primaryCountryIso3": "afg",
-      "primaryCountryLocation": {
-        "lat": 33.84,
-        "lon": 66.03
-      },
-      "source": "MMC",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
-        "https://reliefweb.int/sites/default/files/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/afghanistan/mmc-4mi-snapshot-afghans-malaysia-and-thailand-migration-drivers-protection-risks-and-assistance-needs-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244577.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png"
-    },
-    {
-      "id": "4244578",
-      "title": "Smuggling risks and realities along the Eastern Route to Yemen (December 2026)",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "Yemen",
-      "primaryCountryIso3": "yem",
-      "primaryCountryLocation": {
-        "lat": 15.94,
-        "lon": 47.62
-      },
-      "source": "MMC",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
-        "https://reliefweb.int/sites/default/files/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/yemen/smuggling-risks-and-realities-along-eastern-route-yemen-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244578.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png"
-    },
-    {
-      "id": "4244556",
-      "title": "Routes Monitor Key Updates - December 2026",
-      "dateOriginal": "2026-12-28T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "UNHCR",
-      "format": "Situation Report",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
-        "https://reliefweb.int/sites/default/files/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/routes-monitor-key-updates-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244556.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244561.png"
     },
     {
       "id": "4244560",
@@ -32221,8 +32004,82 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/chad/unhcr-core-emergency-situation-chad-update-arrivals-sudan-27-dec-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244560.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b1/f7/b1f7d1da-8d67-5259-8c72-10b42654afa6.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244560.png"
+    },
+    {
+      "id": "4244562",
+      "title": "WHO refocuses polio support as Nigeria faces funding constraints",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "Nigeria",
+      "primaryCountryIso3": "nga",
+      "primaryCountryLocation": {
+        "lat": 9.59,
+        "lon": 8.11
+      },
+      "source": "WHO",
+      "format": "News and Press Release",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/nigeria/who-refocuses-polio-support-nigeria-faces-funding-constraints"
+    },
+    {
+      "id": "4244577",
+      "title": "MMC 4Mi Snapshot – Afghans in Malaysia and Thailand: Migration drivers, protection risks and assistance needs (December 2026)",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "Afghanistan",
+      "primaryCountryIso3": "afg",
+      "primaryCountryLocation": {
+        "lat": 33.84,
+        "lon": 66.03
+      },
+      "source": "MMC",
+      "format": "Infographic",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
+        "https://reliefweb.int/sites/default/files/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/9c/30/9c30f924-aec8-4453-a845-c112ce4a8ad5.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/afghanistan/mmc-4mi-snapshot-afghans-malaysia-and-thailand-migration-drivers-protection-risks-and-assistance-needs-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244577.png"
+    },
+    {
+      "id": "4244578",
+      "title": "Smuggling risks and realities along the Eastern Route to Yemen (December 2026)",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "Yemen",
+      "primaryCountryIso3": "yem",
+      "primaryCountryLocation": {
+        "lat": 15.94,
+        "lon": 47.62
+      },
+      "source": "MMC",
+      "format": "Infographic",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
+        "https://reliefweb.int/sites/default/files/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/28/9c/289cd59c-448c-4a08-a6c7-7ab551561b3a.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/yemen/smuggling-risks-and-realities-along-eastern-route-yemen-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244578.png"
     },
     {
       "id": "4244582",
@@ -32249,8 +32106,7 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-protection-risks-rohingya-southeast-asia-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244582.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1a/bb/1abbb46b-0e58-48cc-9fbe-b6c966c966d5.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244582.png"
     },
     {
       "id": "4244580",
@@ -32277,8 +32133,158 @@
       ],
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/thailand/mmc-4mi-infographic-access-assistance-rohingya-refugees-southeast-asia-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244580.png",
-      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b6/d4/b6d4a21d-26da-4578-b96a-4ad844d10990.png"
+      "localThumbnail": "./assets/report-thumbs/rw-4244580.png"
+    },
+    {
+      "id": "4244590",
+      "title": "ASEAN Weekly Disaster Update Week 52 | 21 – 27 Dec 2026",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "Indonesia",
+      "primaryCountryIso3": "idn",
+      "primaryCountryLocation": {
+        "lat": -2.28,
+        "lon": 117.37
+      },
+      "source": "AHA Centre",
+      "format": "Infographic",
+      "themes": [],
+      "disasterTypes": [
+        "Earthquake",
+        "Flood",
+        "Land Slide"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/20/bb20cec6-7437-4944-a35c-cda591a41570.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/20/bb20cec6-7437-4944-a35c-cda591a41570.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/bb/20/bb20cec6-7437-4944-a35c-cda591a41570.png",
+        "https://reliefweb.int/sites/default/files/previews/bb/20/bb20cec6-7437-4944-a35c-cda591a41570.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/bb/20/bb20cec6-7437-4944-a35c-cda591a41570.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-52-21-27-dec-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244590.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/20/bb20cec6-7437-4944-a35c-cda591a41570.png"
+    },
+    {
+      "id": "4244565",
+      "title": "Regional Migration Governance in the Middle East and North Africa: Mapping report 2025",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "IOM",
+      "format": "Assessment",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
+        "https://reliefweb.int/sites/default/files/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/7f/40/7f40ef90-b677-4d48-9bf0-bb7f383123ee.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
+      "localThumbnail": "./assets/report-thumbs/rw-4244565.png"
+    },
+    {
+      "id": "4244556",
+      "title": "Routes Monitor Key Updates - December 2026",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "UNHCR",
+      "format": "Situation Report",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
+        "https://reliefweb.int/sites/default/files/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/6d/47/6d47548a-3408-5984-b20f-dda444b44595.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/routes-monitor-key-updates-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244556.png"
+    },
+    {
+      "id": "4244589",
+      "title": "Lives on the line as health funding falls short across the Eastern Mediterranean Region",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "World",
+      "primaryCountryIso3": "wld",
+      "primaryCountryLocation": null,
+      "source": "WHO",
+      "format": "News and Press Release",
+      "themes": [
+        "Health",
+        "Humanitarian Financing"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
+      "localThumbnail": "./assets/report-thumbs/rw-4244589.jpg"
+    },
+    {
+      "id": "4244593",
+      "title": "Choiseul Logistics and Access Assessment, Field assessment: 29 October – 5 November 2026 (Updated 16 November 2026)",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "Solomon Islands",
+      "primaryCountryIso3": "slb",
+      "primaryCountryLocation": {
+        "lat": -8.92,
+        "lon": 159.63
+      },
+      "source": "HADR",
+      "format": "Situation Report",
+      "themes": [
+        "Disaster Management",
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [
+        "Drought"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+        "https://reliefweb.int/sites/default/files/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/solomon-islands/choiseul-logistics-and-access-assessment-field-assessment-29-october-5-november-2026-updated-16-november-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244593.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/59/4c/594c0132-917c-4d05-ba88-0b9bb25ab926.png"
+    },
+    {
+      "id": "4244594",
+      "title": "In the Yadé region, community violence reduction supports economic reintegration and local reconstruction",
+      "dateOriginal": "2026-12-28T00:00:00+00:00",
+      "primaryCountry": "Central African Republic",
+      "primaryCountryIso3": "caf",
+      "primaryCountryLocation": {
+        "lat": 6.57,
+        "lon": 20.48
+      },
+      "source": "MINUSCA",
+      "format": "News and Press Release",
+      "themes": [
+        "Peacekeeping and Peacebuilding",
+        "Recovery and Reconstruction"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/central-african-republic/yade-region-community-violence-reduction-supports-economic-reintegration-and-local-reconstruction"
     }
   ],
   "disasters": [
@@ -33812,7 +33818,7 @@
   ],
   "provenance": {
     "provider": "ReliefWeb API V2",
-    "queryGeneratedAt": "2026-12-29T18:02:55.870Z",
+    "queryGeneratedAt": "2026-12-29T23:40:11.579Z",
     "dateBasis": "date.original",
     "status": "published",
     "countryCounting": "primary_country.iso3",
@@ -33823,7 +33829,7 @@
     "analyticalBoundary": "Reporting intensity and momentum are information-environment signals, not humanitarian severity measures.",
     "reportThumbnailSource": "ReliefWeb file.preview preferred; report image fallback; invalid previews suppressed in UI",
     "reportThumbnailStrategy": "ReliefWeb preview metadata cached into GitHub Pages assets; browser hotlinking is not required.",
-    "reportThumbnailCacheAt": "2026-12-29T18:02:58.762Z",
+    "reportThumbnailCacheAt": "2026-12-29T23:40:14.847Z",
     "countryEnrichment": "Daily/manual ReliefWeb analytical enrichment for top-volume plus ARAC priority countries",
     "countryProfileTargetCount": 40,
     "countryProfileTopVolume": 30,
