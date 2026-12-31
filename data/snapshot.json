@@ -1,7 +1,7 @@
 {
   "schema": "arac.ahsm.snapshot.v2",
-  "generatedAt": "2026-12-31T10:58:11.011Z",
-  "lastSyncAttemptAt": "2026-12-31T10:58:11.011Z",
+  "generatedAt": "2026-12-31T18:47:01.964Z",
+  "lastSyncAttemptAt": "2026-12-31T18:47:01.964Z",
   "enrichedAt": "2026-12-31T09:50:03.308Z",
   "status": "RELIEFWEB LIVE SNAPSHOT",
   "stale": false,
@@ -22,7 +22,7 @@
     }
   },
   "summary": {
-    "reports30d": 2109,
+    "reports30d": 2121,
     "countries": 125,
     "uniqueSources": 150,
     "activeDisasters": 82,
@@ -121,7 +121,7 @@
     },
     {
       "date": "2026-12-24T00:00:00+00:00",
-      "count": 60
+      "count": 61
     },
     {
       "date": "2026-12-25T00:00:00+00:00",
@@ -149,41 +149,41 @@
     },
     {
       "date": "2026-12-31T00:00:00+00:00",
-      "count": 9
+      "count": 20
     }
   ],
   "globalThemes": [
     {
       "name": "Protection and Human Rights",
-      "count": 1127
+      "count": 1133
     },
     {
       "name": "Health",
-      "count": 745
+      "count": 750
     },
     {
       "name": "Food and Nutrition",
-      "count": 555
+      "count": 562
     },
     {
       "name": "Water Sanitation Hygiene",
-      "count": 426
+      "count": 430
     },
     {
       "name": "Shelter and Non-Food Items",
-      "count": 380
+      "count": 384
     },
     {
       "name": "Coordination",
-      "count": 279
+      "count": 284
     },
     {
       "name": "Education",
-      "count": 276
+      "count": 283
     },
     {
       "name": "Agriculture",
-      "count": 251
+      "count": 253
     },
     {
       "name": "Disaster Management",
@@ -191,7 +191,7 @@
     },
     {
       "name": "Logistics and Telecommunications",
-      "count": 107
+      "count": 111
     },
     {
       "name": "Gender",
@@ -202,12 +202,12 @@
       "count": 93
     },
     {
-      "name": "Contributions",
+      "name": "Camp Coordination and Camp Management",
       "count": 68
     },
     {
-      "name": "Camp Coordination and Camp Management",
-      "count": 67
+      "name": "Contributions",
+      "count": 68
     },
     {
       "name": "Climate Change and Environment",
@@ -215,7 +215,7 @@
     },
     {
       "name": "Peacekeeping and Peacebuilding",
-      "count": 63
+      "count": 64
     },
     {
       "name": "Safety and Security",
@@ -241,7 +241,7 @@
     },
     {
       "name": "OCHA",
-      "count": 247
+      "count": 251
     },
     {
       "name": "IOM",
@@ -249,18 +249,18 @@
     },
     {
       "name": "WFP",
-      "count": 133
+      "count": 135
     },
     {
       "name": "UNICEF",
-      "count": 109
-    },
-    {
-      "name": "IFRC",
-      "count": 96
+      "count": 110
     },
     {
       "name": "WHO",
+      "count": 97
+    },
+    {
+      "name": "IFRC",
       "count": 96
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "name": "ETC",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Govt. Fiji",
@@ -512,6 +512,10 @@
       "count": 5
     },
     {
+      "name": "IAEA",
+      "count": 5
+    },
+    {
       "name": "Insecurity Insight",
       "count": 5
     },
@@ -573,10 +577,6 @@
     },
     {
       "name": "Govt. Norway",
-      "count": 4
-    },
-    {
-      "name": "IAEA",
       "count": 4
     },
     {
@@ -839,15 +839,15 @@
   "globalFormats": [
     {
       "name": "News and Press Release",
-      "count": 613
+      "count": 616
     },
     {
       "name": "Situation Report",
-      "count": 471
+      "count": 478
     },
     {
       "name": "Infographic",
-      "count": 431
+      "count": 432
     },
     {
       "name": "Analysis",
@@ -855,7 +855,7 @@
     },
     {
       "name": "Assessment",
-      "count": 106
+      "count": 107
     },
     {
       "name": "Appeal",
@@ -1458,7 +1458,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/28/a3/28a3717e-4780-443e-8bcb-32a3dce1ca41.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026"
+          "url": "https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244806.png"
         },
         {
           "id": "4244805",
@@ -1486,7 +1487,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/83/a5/83a56c19-3623-445f-8ab5-c12bc89c8eb1.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/sahel-west-africa-and-cameroon-six-years-food-and-nutrition-insecurity-analysis-trends-during-lean-season-2021-2026"
+          "url": "https://reliefweb.int/report/world/sahel-west-africa-and-cameroon-six-years-food-and-nutrition-insecurity-analysis-trends-during-lean-season-2021-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244805.png"
         },
         {
           "id": "4244827",
@@ -1512,7 +1514,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/70/ec/70ecf419-bbd3-5c3e-8a34-0841a2b5d4ef.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027"
+          "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027",
+          "localThumbnail": "./assets/report-thumbs/rw-4244827.png"
         },
         {
           "id": "4244830",
@@ -2968,7 +2971,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/e8/28/e828f96e-4442-4571-89f7-c34d418dca1d.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/yemen/statement-secretary-general-continued-arbitrary-detention-un-and-humanitarian-personnel-houthis-yemen-enar"
+          "url": "https://reliefweb.int/report/yemen/statement-secretary-general-continued-arbitrary-detention-un-and-humanitarian-personnel-houthis-yemen-enar",
+          "localThumbnail": "./assets/report-thumbs/rw-4244812.png"
         },
         {
           "id": "4244839",
@@ -4799,10 +4803,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 90,
-      "reports7d": 4,
+      "reports30d": 93,
+      "reports7d": 7,
       "previous7d": 15,
-      "change7d": -73.33333333333333,
+      "change7d": -53.333333333333336,
       "uniqueSources": 55,
       "themeBreadth": 18,
       "formatBreadth": 9,
@@ -5274,6 +5278,32 @@
       ],
       "recentReports": [
         {
+          "id": "4244875",
+          "title": "LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "occupied Palestinian territory",
+          "primaryCountryIso3": "pse",
+          "primaryCountryLocation": {
+            "lat": 31.9522,
+            "lon": 35.2332
+          },
+          "source": "ETC",
+          "format": "News and Press Release",
+          "themes": [
+            "Logistics and Telecommunications"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
+            "https://reliefweb.int/sites/default/files/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc"
+        },
+        {
           "id": "4244871",
           "title": "LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
           "dateOriginal": "2026-12-31T00:00:00+00:00",
@@ -5300,8 +5330,73 @@
           "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc"
         },
         {
-          "id": "4244875",
-          "title": "LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
+          "id": "4244883",
+          "title": "oPt: Humanitarian Situation Report | 31 December 2026",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "occupied Palestinian territory",
+          "primaryCountryIso3": "pse",
+          "primaryCountryLocation": {
+            "lat": 31.9522,
+            "lon": 35.2332
+          },
+          "source": "OCHA",
+          "format": "Situation Report",
+          "themes": [
+            "Agriculture",
+            "Education",
+            "Food and Nutrition",
+            "Health",
+            "Protection and Human Rights",
+            "Shelter and Non-Food Items",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [
+            "Flood"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+            "https://reliefweb.int/sites/default/files/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026"
+        },
+        {
+          "id": "4244884",
+          "title": "Reported impact snapshot | Gaza Strip (30 December 2026)",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "occupied Palestinian territory",
+          "primaryCountryIso3": "pse",
+          "primaryCountryLocation": {
+            "lat": 31.9522,
+            "lon": 35.2332
+          },
+          "source": "OCHA",
+          "format": "Infographic",
+          "themes": [
+            "Education",
+            "Food and Nutrition",
+            "Health",
+            "Protection and Human Rights",
+            "Shelter and Non-Food Items",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+            "https://reliefweb.int/sites/default/files/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026"
+        },
+        {
+          "id": "4244872",
+          "title": "LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
           "dateOriginal": "2026-12-31T00:00:00+00:00",
           "primaryCountry": "occupied Palestinian territory",
           "primaryCountryIso3": "pse",
@@ -5310,20 +5405,20 @@
             "lon": 35.2332
           },
           "source": "ETC",
-          "format": "News and Press Release",
+          "format": "Situation Report",
           "themes": [
             "Logistics and Telecommunications"
           ],
           "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
           "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
-            "https://reliefweb.int/sites/default/files/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png"
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
+            "https://reliefweb.int/sites/default/files/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc"
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc"
         },
         {
           "id": "4244679",
@@ -5538,88 +5633,6 @@
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-humanitarian-needs-and-response-plan-2027-issued-december-2026",
           "localThumbnail": "./assets/report-thumbs/rw-4244039.png"
-        },
-        {
-          "id": "4244105",
-          "title": "Gaza ends 2026 with a deadly winter and no respite from crisis",
-          "dateOriginal": "2026-12-22T00:00:00+00:00",
-          "primaryCountry": "occupied Palestinian territory",
-          "primaryCountryIso3": "pse",
-          "primaryCountryLocation": {
-            "lat": 31.9522,
-            "lon": 35.2332
-          },
-          "source": "CARE",
-          "format": "News and Press Release",
-          "themes": [
-            "Health",
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [
-            "Flood"
-          ],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-ends-2026-deadly-winter-and-no-respite-crisis"
-        },
-        {
-          "id": "4244347",
-          "title": "Shelter Flood Impact Analysis in the Gaza Strip by Neighbourhood (Imagery Analysis: 11/12/2026 Published 22/12/2026 V1.)",
-          "dateOriginal": "2026-12-22T00:00:00+00:00",
-          "primaryCountry": "occupied Palestinian territory",
-          "primaryCountryIso3": "pse",
-          "primaryCountryLocation": {
-            "lat": 31.9522,
-            "lon": 35.2332
-          },
-          "source": "Int'l Charter, UNOSAT",
-          "format": "Map",
-          "themes": [
-            "Shelter and Non-Food Items"
-          ],
-          "disasterTypes": [
-            "Flood"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9a/ba/9aba8739-ec17-4ed7-b34c-01c1a032c00f.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/9a/ba/9aba8739-ec17-4ed7-b34c-01c1a032c00f.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/9a/ba/9aba8739-ec17-4ed7-b34c-01c1a032c00f.png",
-            "https://reliefweb.int/sites/default/files/previews/9a/ba/9aba8739-ec17-4ed7-b34c-01c1a032c00f.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/9a/ba/9aba8739-ec17-4ed7-b34c-01c1a032c00f.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-impact-analysis-gaza-strip-neighbourhood-imagery-analysis-11122026-published-22122026-v1",
-          "localThumbnail": "./assets/report-thumbs/rw-4244347.png"
-        },
-        {
-          "id": "4244344",
-          "title": "Shelter Flood Impact Analysis in the Gaza Strip (Imagery Analysis: 11/12/2026 Published 22/12/2026 V1.)",
-          "dateOriginal": "2026-12-22T00:00:00+00:00",
-          "primaryCountry": "occupied Palestinian territory",
-          "primaryCountryIso3": "pse",
-          "primaryCountryLocation": {
-            "lat": 31.9522,
-            "lon": 35.2332
-          },
-          "source": "Int'l Charter, UNOSAT",
-          "format": "Map",
-          "themes": [
-            "Shelter and Non-Food Items"
-          ],
-          "disasterTypes": [
-            "Flood"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f3/25/f325dbd7-97fa-42cd-af99-0c83af8e1044.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f3/25/f325dbd7-97fa-42cd-af99-0c83af8e1044.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/f3/25/f325dbd7-97fa-42cd-af99-0c83af8e1044.png",
-            "https://reliefweb.int/sites/default/files/previews/f3/25/f325dbd7-97fa-42cd-af99-0c83af8e1044.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/f3/25/f325dbd7-97fa-42cd-af99-0c83af8e1044.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-impact-analysis-gaza-strip-imagery-analysis-11122026-published-22122026-v1",
-          "localThumbnail": "./assets/report-thumbs/rw-4244344.png"
         }
       ],
       "enrichmentStatus": "complete"
@@ -5634,10 +5647,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 90,
-      "reports7d": 7,
+      "reports30d": 92,
+      "reports7d": 9,
       "previous7d": 20,
-      "change7d": -65,
+      "change7d": -55.00000000000001,
       "uniqueSources": 44,
       "themeBreadth": 18,
       "formatBreadth": 10,
@@ -6088,6 +6101,58 @@
           "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026"
         },
         {
+          "id": "4244885",
+          "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Ukraine",
+          "primaryCountryIso3": "ukr",
+          "primaryCountryLocation": {
+            "lat": 49.32,
+            "lon": 31.32
+          },
+          "source": "IAEA",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [
+            "Technological Disaster"
+          ],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine"
+        },
+        {
+          "id": "4244879",
+          "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Ukraine",
+          "primaryCountryIso3": "ukr",
+          "primaryCountryLocation": {
+            "lat": 49.32,
+            "lon": 31.32
+          },
+          "source": "FCA",
+          "format": "Assessment",
+          "themes": [
+            "Coordination",
+            "Education",
+            "Protection and Human Rights",
+            "Shelter and Non-Food Items"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+            "https://reliefweb.int/sites/default/files/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026"
+        },
+        {
           "id": "4244770",
           "title": "Newsletter GBV AoR Ukraine Achievements 2025",
           "dateOriginal": "2026-12-30T00:00:00+00:00",
@@ -6137,7 +6202,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/f8/d8/f8d8941a-18d2-561f-9e5a-691c84df3544.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/map/ukraine/ukraine-ltc-telecoms-area-services-dashboard-december-2026"
+          "url": "https://reliefweb.int/map/ukraine/ukraine-ltc-telecoms-area-services-dashboard-december-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244801.png"
         },
         {
           "id": "4244738",
@@ -6313,54 +6379,6 @@
           "thumbnailCandidates": [],
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/ukraine/update-381-iaea-director-general-statement-situation-ukraine"
-        },
-        {
-          "id": "4244335",
-          "title": "Ukraine: ICRC offices in Kyiv damaged by drone, one staff member injured [EN/RU]",
-          "dateOriginal": "2026-12-23T00:00:00+00:00",
-          "primaryCountry": "Ukraine",
-          "primaryCountryIso3": "ukr",
-          "primaryCountryLocation": {
-            "lat": 49.32,
-            "lon": 31.32
-          },
-          "source": "ICRC",
-          "format": "News and Press Release",
-          "themes": [
-            "Safety and Security"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/b0/bbb088c9-909a-4e73-8daf-c3ff36b289a3.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/bb/b0/bbb088c9-909a-4e73-8daf-c3ff36b289a3.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/bb/b0/bbb088c9-909a-4e73-8daf-c3ff36b289a3.png",
-            "https://reliefweb.int/sites/default/files/previews/bb/b0/bbb088c9-909a-4e73-8daf-c3ff36b289a3.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/bb/b0/bbb088c9-909a-4e73-8daf-c3ff36b289a3.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/ukraine/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured-enru",
-          "localThumbnail": "./assets/report-thumbs/rw-4244335.png"
-        },
-        {
-          "id": "4244336",
-          "title": "Ucrania: Un dron causa daños a las oficinas del CICR en Kiev y heridas a un miembro del personal",
-          "dateOriginal": "2026-12-23T00:00:00+00:00",
-          "primaryCountry": "Ukraine",
-          "primaryCountryIso3": "ukr",
-          "primaryCountryLocation": {
-            "lat": 49.32,
-            "lon": 31.32
-          },
-          "source": "ICRC",
-          "format": "News and Press Release",
-          "themes": [
-            "Safety and Security"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/ukraine/ucrania-un-dron-causa-danos-las-oficinas-del-cicr-en-kiev-y-heridas-un-miembro-del-personal"
         }
       ],
       "enrichmentStatus": "complete"
@@ -6375,10 +6393,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 86,
-      "reports7d": 4,
+      "reports30d": 87,
+      "reports7d": 5,
       "previous7d": 35,
-      "change7d": -88.57142857142857,
+      "change7d": -85.71428571428571,
       "uniqueSources": 23,
       "themeBreadth": 16,
       "formatBreadth": 8,
@@ -6726,6 +6744,39 @@
       ],
       "recentReports": [
         {
+          "id": "4244889",
+          "title": "Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Haiti",
+          "primaryCountryIso3": "hti",
+          "primaryCountryLocation": {
+            "lat": 19.18,
+            "lon": -72.43
+          },
+          "source": "OCHA",
+          "format": "Situation Report",
+          "themes": [
+            "Camp Coordination and Camp Management",
+            "Education",
+            "Food and Nutrition",
+            "Health",
+            "Logistics and Telecommunications",
+            "Protection and Human Rights",
+            "Shelter and Non-Food Items",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+            "https://reliefweb.int/sites/default/files/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026"
+        },
+        {
           "id": "4244778",
           "title": "WFP Haiti Country Brief, December 2026",
           "dateOriginal": "2026-12-30T00:00:00+00:00",
@@ -7052,41 +7103,6 @@
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-1-au-19-decembre-2026",
           "localThumbnail": "./assets/report-thumbs/rw-4244421.png"
-        },
-        {
-          "id": "4244422",
-          "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 1 (as of 19 december 2026)",
-          "dateOriginal": "2026-12-24T00:00:00+00:00",
-          "primaryCountry": "Haiti",
-          "primaryCountryIso3": "hti",
-          "primaryCountryLocation": {
-            "lat": 19.18,
-            "lon": -72.43
-          },
-          "source": "OCHA",
-          "format": "Situation Report",
-          "themes": [
-            "Camp Coordination and Camp Management",
-            "Coordination",
-            "Education",
-            "Food and Nutrition",
-            "Health",
-            "Logistics and Telecommunications",
-            "Protection and Human Rights",
-            "Shelter and Non-Food Items",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a0/4a/a04aa852-976e-4470-9dc4-8c3752285b7f.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a0/4a/a04aa852-976e-4470-9dc4-8c3752285b7f.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/a0/4a/a04aa852-976e-4470-9dc4-8c3752285b7f.png",
-            "https://reliefweb.int/sites/default/files/previews/a0/4a/a04aa852-976e-4470-9dc4-8c3752285b7f.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/a0/4a/a04aa852-976e-4470-9dc4-8c3752285b7f.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4244422.png"
         }
       ],
       "enrichmentStatus": "complete"
@@ -8212,7 +8228,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/ea/07/ea07e0cc-ab54-5e74-8c37-663f74915485.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/syrian-arab-republic/unhcr-syria-operational-update-november-2026"
+          "url": "https://reliefweb.int/report/syrian-arab-republic/unhcr-syria-operational-update-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244764.png"
         },
         {
           "id": "4244712",
@@ -9268,10 +9285,10 @@
       },
       "overview": "",
       "countryUrl": "",
-      "reports30d": 43,
-      "reports7d": 1,
+      "reports30d": 44,
+      "reports7d": 2,
       "previous7d": 11,
-      "change7d": -90.9090909090909,
+      "change7d": -81.81818181818183,
       "uniqueSources": 24,
       "themeBreadth": 16,
       "formatBreadth": 8,
@@ -9591,6 +9608,27 @@
       ],
       "recentReports": [
         {
+          "id": "4244882",
+          "title": "Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Lebanon",
+          "primaryCountryIso3": "lbn",
+          "primaryCountryLocation": {
+            "lat": 33.92,
+            "lon": 35.89
+          },
+          "source": "UNSCOL",
+          "format": "News and Press Release",
+          "themes": [
+            "Peacekeeping and Peacebuilding"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate"
+        },
+        {
           "id": "4244546",
           "title": "Lebanon: Protection Monitoring - Situation of Syrian Refugees in Lebanon - 3rd Quarter 2026",
           "dateOriginal": "2026-12-28T00:00:00+00:00",
@@ -9892,33 +9930,6 @@
           "thumbnailCandidates": [],
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/lebanon/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement"
-        },
-        {
-          "id": "4243488",
-          "title": "Lebanon Humanitarian Fund (LHF) 2026 Fourth Reserve Allocation (U.S. Award – Tranche II)",
-          "dateOriginal": "2026-12-18T00:00:00+00:00",
-          "primaryCountry": "Lebanon",
-          "primaryCountryIso3": "lbn",
-          "primaryCountryLocation": {
-            "lat": 33.92,
-            "lon": 35.89
-          },
-          "source": "OCHA",
-          "format": "Infographic",
-          "themes": [
-            "Contributions"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/f6/e4f63ccb-5022-4754-9a5c-4554b1403d7f.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e4/f6/e4f63ccb-5022-4754-9a5c-4554b1403d7f.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/e4/f6/e4f63ccb-5022-4754-9a5c-4554b1403d7f.png",
-            "https://reliefweb.int/sites/default/files/previews/e4/f6/e4f63ccb-5022-4754-9a5c-4554b1403d7f.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/e4/f6/e4f63ccb-5022-4754-9a5c-4554b1403d7f.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/lebanon/lebanon-humanitarian-fund-lhf-2026-fourth-reserve-allocation-us-award-tranche-ii",
-          "localThumbnail": "./assets/report-thumbs/rw-4243488.png"
         }
       ],
       "enrichmentStatus": "complete"
@@ -12138,7 +12149,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/a3/0c/a30c2471-04d8-4908-967c-70bf8b3dbdd9.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-22-au-28-decembre-2026"
+          "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-22-au-28-decembre-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244815.png"
         },
         {
           "id": "4244814",
@@ -12170,7 +12182,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/d5/ff/d5ff4b85-67e1-41e1-afcd-138919d84ffe.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-22-28-december-2026"
+          "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-22-28-december-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244814.png"
         },
         {
           "id": "4244667",
@@ -15687,6 +15700,569 @@
       "enrichmentStatus": "complete"
     },
     {
+      "name": "Pakistan",
+      "shortname": "Pakistan",
+      "iso3": "pak",
+      "location": {
+        "lat": 29.97,
+        "lon": 69.39
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 24,
+      "reports7d": 3,
+      "previous7d": 5,
+      "change7d": -40,
+      "uniqueSources": 9,
+      "themeBreadth": 11,
+      "formatBreadth": 7,
+      "topThemes": [
+        {
+          "name": "Protection and Human Rights",
+          "count": 11
+        },
+        {
+          "name": "Food and Nutrition",
+          "count": 8
+        },
+        {
+          "name": "Agriculture",
+          "count": 7
+        },
+        {
+          "name": "Health",
+          "count": 4
+        },
+        {
+          "name": "Camp Coordination and Camp Management",
+          "count": 1
+        },
+        {
+          "name": "Climate Change and Environment",
+          "count": 1
+        },
+        {
+          "name": "Coordination",
+          "count": 1
+        },
+        {
+          "name": "Disaster Management",
+          "count": 1
+        },
+        {
+          "name": "Education",
+          "count": 1
+        },
+        {
+          "name": "Recovery and Reconstruction",
+          "count": 1
+        },
+        {
+          "name": "Shelter and Non-Food Items",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "UNHCR",
+          "count": 8
+        },
+        {
+          "name": "IOM",
+          "count": 6
+        },
+        {
+          "name": "FAO",
+          "count": 3
+        },
+        {
+          "name": "WFP",
+          "count": 3
+        },
+        {
+          "name": "WHO",
+          "count": 3
+        },
+        {
+          "name": "FEWS NET",
+          "count": 1
+        },
+        {
+          "name": "Govt. China",
+          "count": 1
+        },
+        {
+          "name": "IPC",
+          "count": 1
+        },
+        {
+          "name": "OCHA",
+          "count": 1
+        }
+      ],
+      "topFormats": [
+        {
+          "name": "Infographic",
+          "count": 6
+        },
+        {
+          "name": "News and Press Release",
+          "count": 6
+        },
+        {
+          "name": "Situation Report",
+          "count": 5
+        },
+        {
+          "name": "Analysis",
+          "count": 2
+        },
+        {
+          "name": "Appeal",
+          "count": 1
+        },
+        {
+          "name": "Assessment",
+          "count": 1
+        },
+        {
+          "name": "Other",
+          "count": 1
+        }
+      ],
+      "disasterTypes": [
+        {
+          "name": "Drought",
+          "count": 3
+        },
+        {
+          "name": "Flood",
+          "count": 1
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-05T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-07T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-08T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-09T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-12-10T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-12-12T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-13T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-14T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-12-15T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-12-16T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-17T00:00:00+00:00",
+          "count": 4
+        },
+        {
+          "date": "2026-12-18T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-12-19T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-21T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-22T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-23T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-24T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-25T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-26T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-28T00:00:00+00:00",
+          "count": 1
+        }
+      ],
+      "recentReports": [
+        {
+          "id": "4244873",
+          "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+            "https://reliefweb.int/sites/default/files/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026"
+        },
+        {
+          "id": "4244888",
+          "title": "Multi-Sector Rapid Needs Assessment (MSRNA): drought in Tharparkar and Umer Kot, Sindh",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "OCHA",
+          "format": "Situation Report",
+          "themes": [
+            "Agriculture",
+            "Coordination",
+            "Food and Nutrition"
+          ],
+          "disasterTypes": [
+            "Drought"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+            "https://reliefweb.int/sites/default/files/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/multi-sector-rapid-needs-assessment-msrna-drought-tharparkar-and-umer-kot-sindh"
+        },
+        {
+          "id": "4244552",
+          "title": "UNHCR-IOM Pakistan Flash update # 125 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 19 Dec 2026",
+          "dateOriginal": "2026-12-28T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "IOM, UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
+            "https://reliefweb.int/sites/default/files/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-125-arrest-and-detentionflow-monitoring-15-sep-2023-19-dec-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244552.png"
+        },
+        {
+          "id": "4244368",
+          "title": "WFP Pakistan Country Brief, December 2026",
+          "dateOriginal": "2026-12-24T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "WFP",
+          "format": "Situation Report",
+          "themes": [
+            "Agriculture",
+            "Climate Change and Environment",
+            "Education",
+            "Food and Nutrition"
+          ],
+          "disasterTypes": [
+            "Drought"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
+            "https://reliefweb.int/sites/default/files/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-country-brief-december-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244368.png"
+        },
+        {
+          "id": "4244558",
+          "title": "Partnering with Pakistan to save children facing severe acute malnutrition",
+          "dateOriginal": "2026-12-23T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "WHO",
+          "format": "News and Press Release",
+          "themes": [
+            "Food and Nutrition",
+            "Health"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/partnering-pakistan-save-children-facing-severe-acute-malnutrition"
+        },
+        {
+          "id": "4243743",
+          "title": "Pakistan | Joint IOM and UNHCR border monitoring report on inflows from the Islamic Republic of Iran #29 (1 Mar - 17 Dec 2026)",
+          "dateOriginal": "2026-12-21T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "IOM, UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
+            "https://reliefweb.int/sites/default/files/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/pakistan-joint-iom-and-unhcr-border-monitoring-report-inflows-islamic-republic-iran-29-1-mar-17-dec-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243743.png"
+        },
+        {
+          "id": "4243409",
+          "title": "UNHCR - Pakistan Overview of Refugee and Afghans of other status in Pakistan (as of 30 November 2026)",
+          "dateOriginal": "2026-12-18T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
+            "https://reliefweb.int/sites/default/files/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243409.png"
+        },
+        {
+          "id": "4243421",
+          "title": "UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026",
+          "dateOriginal": "2026-12-18T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "UNHCR",
+          "format": "Situation Report",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
+            "https://reliefweb.int/sites/default/files/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243421.png"
+        },
+        {
+          "id": "4243408",
+          "title": "UNHCR - Pakistan Voluntary Repatriation of Afghan Refugees (1 January to 30 November 2026)",
+          "dateOriginal": "2026-12-17T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "UNHCR",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
+            "https://reliefweb.int/sites/default/files/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/unhcr-pakistan-voluntary-repatriation-afghan-refugees-1-january-30-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243408.png"
+        },
+        {
+          "id": "4243247",
+          "title": "DTM Pakistan: Bi-Weekly Flow Monitoring of Afghan Nationals (16 – 30 November 2026)",
+          "dateOriginal": "2026-12-17T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "IOM",
+          "format": "Assessment",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
+            "https://reliefweb.int/sites/default/files/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/dtm-pakistan-bi-weekly-flow-monitoring-afghan-nationals-16-30-november-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243247.png"
+        },
+        {
+          "id": "4244199",
+          "title": "Preparing for future pandemics by addressing human, animal and environmental health in Pakistan",
+          "dateOriginal": "2026-12-17T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "WHO",
+          "format": "News and Press Release",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/preparing-future-pandemics-addressing-human-animal-and-environmental-health-pakistan"
+        },
+        {
+          "id": "4244200",
+          "title": "Pakistan: listening to communities affected by El Niño-driven drought to protect and save lives",
+          "dateOriginal": "2026-12-17T00:00:00+00:00",
+          "primaryCountry": "Pakistan",
+          "primaryCountryIso3": "pak",
+          "primaryCountryLocation": {
+            "lat": 29.97,
+            "lon": 69.39
+          },
+          "source": "WHO",
+          "format": "News and Press Release",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [
+            "Drought"
+          ],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/pakistan/pakistan-listening-communities-affected-el-nino-driven-drought-protect-and-save-lives"
+        }
+      ],
+      "enrichmentStatus": "complete"
+    },
+    {
       "name": "Bangladesh",
       "shortname": "Bangladesh",
       "iso3": "bgd",
@@ -15966,7 +16542,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/2f/02/2f020f0a-88f4-493e-bbad-c1fa6f8598f4.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar"
+          "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
+          "localThumbnail": "./assets/report-thumbs/rw-4244787.png"
         },
         {
           "id": "4244506",
@@ -18128,560 +18705,6 @@
       "enrichmentStatus": "complete"
     },
     {
-      "name": "Pakistan",
-      "shortname": "Pakistan",
-      "iso3": "pak",
-      "location": {
-        "lat": 29.97,
-        "lon": 69.39
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 23,
-      "reports7d": 2,
-      "previous7d": 5,
-      "change7d": -60,
-      "uniqueSources": 9,
-      "themeBreadth": 11,
-      "formatBreadth": 7,
-      "topThemes": [
-        {
-          "name": "Protection and Human Rights",
-          "count": 11
-        },
-        {
-          "name": "Food and Nutrition",
-          "count": 8
-        },
-        {
-          "name": "Agriculture",
-          "count": 7
-        },
-        {
-          "name": "Health",
-          "count": 4
-        },
-        {
-          "name": "Camp Coordination and Camp Management",
-          "count": 1
-        },
-        {
-          "name": "Climate Change and Environment",
-          "count": 1
-        },
-        {
-          "name": "Coordination",
-          "count": 1
-        },
-        {
-          "name": "Disaster Management",
-          "count": 1
-        },
-        {
-          "name": "Education",
-          "count": 1
-        },
-        {
-          "name": "Recovery and Reconstruction",
-          "count": 1
-        },
-        {
-          "name": "Shelter and Non-Food Items",
-          "count": 1
-        }
-      ],
-      "topSources": [
-        {
-          "name": "UNHCR",
-          "count": 8
-        },
-        {
-          "name": "IOM",
-          "count": 6
-        },
-        {
-          "name": "FAO",
-          "count": 3
-        },
-        {
-          "name": "WFP",
-          "count": 3
-        },
-        {
-          "name": "WHO",
-          "count": 3
-        },
-        {
-          "name": "FEWS NET",
-          "count": 1
-        },
-        {
-          "name": "Govt. China",
-          "count": 1
-        },
-        {
-          "name": "IPC",
-          "count": 1
-        },
-        {
-          "name": "OCHA",
-          "count": 1
-        }
-      ],
-      "topFormats": [
-        {
-          "name": "Infographic",
-          "count": 6
-        },
-        {
-          "name": "News and Press Release",
-          "count": 6
-        },
-        {
-          "name": "Situation Report",
-          "count": 5
-        },
-        {
-          "name": "Analysis",
-          "count": 2
-        },
-        {
-          "name": "Appeal",
-          "count": 1
-        },
-        {
-          "name": "Assessment",
-          "count": 1
-        },
-        {
-          "name": "Other",
-          "count": 1
-        }
-      ],
-      "disasterTypes": [
-        {
-          "name": "Drought",
-          "count": 3
-        },
-        {
-          "name": "Flood",
-          "count": 1
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-04T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-05T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-06T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-07T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-08T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-09T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-12-10T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-11T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-12-12T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-13T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-14T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-12-15T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-12-16T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-17T00:00:00+00:00",
-          "count": 4
-        },
-        {
-          "date": "2026-12-18T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-12-19T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-20T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-21T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-22T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-23T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-24T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-25T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-26T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-27T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-28T00:00:00+00:00",
-          "count": 1
-        }
-      ],
-      "recentReports": [
-        {
-          "id": "4244873",
-          "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
-          "dateOriginal": "2026-12-31T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-            "https://reliefweb.int/sites/default/files/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026"
-        },
-        {
-          "id": "4244552",
-          "title": "UNHCR-IOM Pakistan Flash update # 125 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 19 Dec 2026",
-          "dateOriginal": "2026-12-28T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "IOM, UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
-            "https://reliefweb.int/sites/default/files/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/52/14/5214250c-b88a-555a-bbb0-46e74901c73f.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-125-arrest-and-detentionflow-monitoring-15-sep-2023-19-dec-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4244552.png"
-        },
-        {
-          "id": "4244368",
-          "title": "WFP Pakistan Country Brief, December 2026",
-          "dateOriginal": "2026-12-24T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "WFP",
-          "format": "Situation Report",
-          "themes": [
-            "Agriculture",
-            "Climate Change and Environment",
-            "Education",
-            "Food and Nutrition"
-          ],
-          "disasterTypes": [
-            "Drought"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
-            "https://reliefweb.int/sites/default/files/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/57/9c/579cfc8c-4968-4302-bd25-a2ef1ef28522.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/wfp-pakistan-country-brief-december-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4244368.png"
-        },
-        {
-          "id": "4244558",
-          "title": "Partnering with Pakistan to save children facing severe acute malnutrition",
-          "dateOriginal": "2026-12-23T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "WHO",
-          "format": "News and Press Release",
-          "themes": [
-            "Food and Nutrition",
-            "Health"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/partnering-pakistan-save-children-facing-severe-acute-malnutrition"
-        },
-        {
-          "id": "4243743",
-          "title": "Pakistan | Joint IOM and UNHCR border monitoring report on inflows from the Islamic Republic of Iran #29 (1 Mar - 17 Dec 2026)",
-          "dateOriginal": "2026-12-21T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "IOM, UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
-            "https://reliefweb.int/sites/default/files/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/7c/f3/7cf3003f-7f1e-5f17-bce5-a75de03ee56b.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/pakistan-joint-iom-and-unhcr-border-monitoring-report-inflows-islamic-republic-iran-29-1-mar-17-dec-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243743.png"
-        },
-        {
-          "id": "4243409",
-          "title": "UNHCR - Pakistan Overview of Refugee and Afghans of other status in Pakistan (as of 30 November 2026)",
-          "dateOriginal": "2026-12-18T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
-            "https://reliefweb.int/sites/default/files/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/8d/3a/8d3aa0ca-28ff-5403-b7bf-952b58177e69.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243409.png"
-        },
-        {
-          "id": "4243421",
-          "title": "UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026",
-          "dateOriginal": "2026-12-18T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "UNHCR",
-          "format": "Situation Report",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
-            "https://reliefweb.int/sites/default/files/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243421.png"
-        },
-        {
-          "id": "4243408",
-          "title": "UNHCR - Pakistan Voluntary Repatriation of Afghan Refugees (1 January to 30 November 2026)",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "UNHCR",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
-            "https://reliefweb.int/sites/default/files/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ea/0b/ea0bee19-a0ec-5770-99e3-568416ab8287.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/unhcr-pakistan-voluntary-repatriation-afghan-refugees-1-january-30-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243408.png"
-        },
-        {
-          "id": "4243247",
-          "title": "DTM Pakistan: Bi-Weekly Flow Monitoring of Afghan Nationals (16 – 30 November 2026)",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "IOM",
-          "format": "Assessment",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
-            "https://reliefweb.int/sites/default/files/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/fc/66/fc66390a-356c-58fb-a845-131e0d55f4e3.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/dtm-pakistan-bi-weekly-flow-monitoring-afghan-nationals-16-30-november-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243247.png"
-        },
-        {
-          "id": "4244199",
-          "title": "Preparing for future pandemics by addressing human, animal and environmental health in Pakistan",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "WHO",
-          "format": "News and Press Release",
-          "themes": [
-            "Health"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/preparing-future-pandemics-addressing-human-animal-and-environmental-health-pakistan"
-        },
-        {
-          "id": "4244200",
-          "title": "Pakistan: listening to communities affected by El Niño-driven drought to protect and save lives",
-          "dateOriginal": "2026-12-17T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "WHO",
-          "format": "News and Press Release",
-          "themes": [
-            "Health"
-          ],
-          "disasterTypes": [
-            "Drought"
-          ],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/pakistan-listening-communities-affected-el-nino-driven-drought-protect-and-save-lives"
-        },
-        {
-          "id": "4243026",
-          "title": "Pakistan: FAO and China advance digital traceability to boost global market access for Chaunsa Mango",
-          "dateOriginal": "2026-12-16T00:00:00+00:00",
-          "primaryCountry": "Pakistan",
-          "primaryCountryIso3": "pak",
-          "primaryCountryLocation": {
-            "lat": 29.97,
-            "lon": 69.39
-          },
-          "source": "FAO, Govt. China",
-          "format": "News and Press Release",
-          "themes": [
-            "Agriculture"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "",
-          "thumbnailCandidates": [],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/pakistan/pakistan-fao-and-china-advance-digital-traceability-boost-global-market-access-chaunsa-mango"
-        }
-      ],
-      "enrichmentStatus": "complete"
-    },
-    {
       "name": "Paraguay",
       "shortname": "Paraguay",
       "iso3": "pry",
@@ -19667,7 +19690,8 @@
             "https://reliefweb.int/sites/default/files/styles/large/public/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.png"
           ],
           "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026"
+          "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4244781.png"
         },
         {
           "id": "4244050",
@@ -27346,6 +27370,355 @@
       "enrichmentStatus": "pending-daily"
     },
     {
+      "name": "Senegal",
+      "shortname": "Senegal",
+      "iso3": "sen",
+      "location": {
+        "lat": 15.22,
+        "lon": -14.82
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 6,
+      "reports7d": 2,
+      "previous7d": 1,
+      "change7d": 100,
+      "uniqueSources": 3,
+      "themeBreadth": 2,
+      "formatBreadth": 5,
+      "topThemes": [
+        {
+          "name": "Protection and Human Rights",
+          "count": 4
+        },
+        {
+          "name": "Agriculture",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "IOM",
+          "count": 3
+        },
+        {
+          "name": "UNHCR",
+          "count": 2
+        },
+        {
+          "name": "ACF",
+          "count": 1
+        }
+      ],
+      "topFormats": [
+        {
+          "name": "Analysis",
+          "count": 1
+        },
+        {
+          "name": "Infographic",
+          "count": 1
+        },
+        {
+          "name": "News and Press Release",
+          "count": 1
+        },
+        {
+          "name": "Other",
+          "count": 1
+        },
+        {
+          "name": "Situation Report",
+          "count": 1
+        }
+      ],
+      "disasterTypes": [],
+      "timeline": [
+        {
+          "date": "2026-12-02T00:00:00+00:00",
+          "count": 2
+        },
+        {
+          "date": "2026-12-03T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-07T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-08T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-09T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-12T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-13T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-14T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-15T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-16T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-17T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-18T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-19T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-21T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-22T00:00:00+00:00",
+          "count": 1
+        },
+        {
+          "date": "2026-12-23T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-26T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-28T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-29T00:00:00+00:00",
+          "count": 0
+        },
+        {
+          "date": "2026-12-30T00:00:00+00:00",
+          "count": 1
+        }
+      ],
+      "recentReports": [
+        {
+          "id": "4244877",
+          "title": "WFP Senegal Country Brief November 2026",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Senegal",
+          "primaryCountryIso3": "sen",
+          "primaryCountryLocation": {
+            "lat": 15.22,
+            "lon": -14.82
+          },
+          "source": "WFP",
+          "format": "Situation Report",
+          "themes": [
+            "Coordination",
+            "Education",
+            "Food and Nutrition",
+            "Logistics and Telecommunications"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+            "https://reliefweb.int/sites/default/files/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026"
+        },
+        {
+          "id": "4244758",
+          "title": "IOM-UNHCR - Western African Atlantic Route Factsheet - Jan-Jun 2026",
+          "dateOriginal": "2026-12-30T00:00:00+00:00",
+          "primaryCountry": "Senegal",
+          "primaryCountryIso3": "sen",
+          "primaryCountryLocation": {
+            "lat": 15.22,
+            "lon": -14.82
+          },
+          "source": "IOM, UNHCR",
+          "format": "News and Press Release",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
+            "https://reliefweb.int/sites/default/files/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/senegal/iom-unhcr-western-african-atlantic-route-factsheet-jan-jun-2026"
+        },
+        {
+          "id": "4243979",
+          "title": "Bulletin de Surveillance Pastorale sur le Sénégal N°49 (Octobre-Novembre 2026)",
+          "dateOriginal": "2026-12-22T00:00:00+00:00",
+          "primaryCountry": "Senegal",
+          "primaryCountryIso3": "sen",
+          "primaryCountryLocation": {
+            "lat": 15.22,
+            "lon": -14.82
+          },
+          "source": "ACF",
+          "format": "Situation Report",
+          "themes": [
+            "Agriculture"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
+            "https://reliefweb.int/sites/default/files/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/senegal/bulletin-de-surveillance-pastorale-sur-le-senegal-ndeg49-octobre-novembre-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4243979.png"
+        },
+        {
+          "id": "4242013",
+          "title": "Enquête socioéconomique auprès des ménages hôtes, réfugiés et demandeurs d’asile au Sénégal (Août 2026)",
+          "dateOriginal": "2026-12-08T00:00:00+00:00",
+          "primaryCountry": "Senegal",
+          "primaryCountryIso3": "sen",
+          "primaryCountryLocation": {
+            "lat": 15.22,
+            "lon": -14.82
+          },
+          "source": "UNHCR",
+          "format": "Analysis",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
+            "https://reliefweb.int/sites/default/files/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/senegal/enquete-socioeconomique-aupres-des-menages-hotes-refugies-et-demandeurs-dasile-au-senegal-aout-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4242013.png"
+        },
+        {
+          "id": "4241011",
+          "title": "Stories of Migration and Resilience: Western African Atlantic Route",
+          "dateOriginal": "2026-12-02T00:00:00+00:00",
+          "primaryCountry": "Senegal",
+          "primaryCountryIso3": "sen",
+          "primaryCountryLocation": {
+            "lat": 15.22,
+            "lon": -14.82
+          },
+          "source": "IOM",
+          "format": "Other",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
+            "https://reliefweb.int/sites/default/files/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/senegal/stories-migration-and-resilience-western-african-atlantic-route",
+          "localThumbnail": "./assets/report-thumbs/rw-4241011.png"
+        },
+        {
+          "id": "4240967",
+          "title": "Sénégal : Rapport trimestriel du suivi des flux (Période de collecte des données : 01 avril au 30 juin 2026)",
+          "dateOriginal": "2026-12-02T00:00:00+00:00",
+          "primaryCountry": "Senegal",
+          "primaryCountryIso3": "sen",
+          "primaryCountryLocation": {
+            "lat": 15.22,
+            "lon": -14.82
+          },
+          "source": "IOM",
+          "format": "Infographic",
+          "themes": [
+            "Protection and Human Rights"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
+            "https://reliefweb.int/sites/default/files/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/senegal/senegal-rapport-trimestriel-du-suivi-des-flux-periode-de-collecte-des-donnees-01-avril-au-30-juin-2026",
+          "localThumbnail": "./assets/report-thumbs/rw-4240967.png"
+        }
+      ],
+      "enrichmentStatus": "complete"
+    },
+    {
       "name": "Serbia",
       "shortname": "Serbia",
       "iso3": "srb",
@@ -27443,6 +27816,53 @@
       "disasterTypes": [],
       "timeline": [],
       "recentReports": [],
+      "enrichmentStatus": "pending-daily"
+    },
+    {
+      "name": "China",
+      "shortname": "China",
+      "iso3": "chn",
+      "location": {
+        "lat": 35.49,
+        "lon": 101.9
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 5,
+      "reports7d": 1,
+      "previous7d": 1,
+      "change7d": 0,
+      "uniqueSources": 0,
+      "themeBreadth": 0,
+      "formatBreadth": 0,
+      "topThemes": [],
+      "topSources": [],
+      "topFormats": [],
+      "disasterTypes": [],
+      "timeline": [],
+      "recentReports": [
+        {
+          "id": "4244881",
+          "title": "Middle East respiratory syndrome (MERS) - China",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "China",
+          "primaryCountryIso3": "chn",
+          "primaryCountryLocation": {
+            "lat": 35.49,
+            "lon": 101.9
+          },
+          "source": "WHO",
+          "format": "News and Press Release",
+          "themes": [
+            "Health"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "",
+          "thumbnailCandidates": [],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china"
+        }
+      ],
       "enrichmentStatus": "pending-daily"
     },
     {
@@ -27826,326 +28246,6 @@
       "enrichmentStatus": "pending-daily"
     },
     {
-      "name": "Senegal",
-      "shortname": "Senegal",
-      "iso3": "sen",
-      "location": {
-        "lat": 15.22,
-        "lon": -14.82
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 5,
-      "reports7d": 1,
-      "previous7d": 1,
-      "change7d": 0,
-      "uniqueSources": 3,
-      "themeBreadth": 2,
-      "formatBreadth": 5,
-      "topThemes": [
-        {
-          "name": "Protection and Human Rights",
-          "count": 4
-        },
-        {
-          "name": "Agriculture",
-          "count": 1
-        }
-      ],
-      "topSources": [
-        {
-          "name": "IOM",
-          "count": 3
-        },
-        {
-          "name": "UNHCR",
-          "count": 2
-        },
-        {
-          "name": "ACF",
-          "count": 1
-        }
-      ],
-      "topFormats": [
-        {
-          "name": "Analysis",
-          "count": 1
-        },
-        {
-          "name": "Infographic",
-          "count": 1
-        },
-        {
-          "name": "News and Press Release",
-          "count": 1
-        },
-        {
-          "name": "Other",
-          "count": 1
-        },
-        {
-          "name": "Situation Report",
-          "count": 1
-        }
-      ],
-      "disasterTypes": [],
-      "timeline": [
-        {
-          "date": "2026-12-02T00:00:00+00:00",
-          "count": 2
-        },
-        {
-          "date": "2026-12-03T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-04T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-05T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-06T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-07T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-08T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-09T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-10T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-11T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-12T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-13T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-14T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-15T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-16T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-17T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-18T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-19T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-20T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-21T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-22T00:00:00+00:00",
-          "count": 1
-        },
-        {
-          "date": "2026-12-23T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-24T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-25T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-26T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-27T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-28T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-29T00:00:00+00:00",
-          "count": 0
-        },
-        {
-          "date": "2026-12-30T00:00:00+00:00",
-          "count": 1
-        }
-      ],
-      "recentReports": [
-        {
-          "id": "4244758",
-          "title": "IOM-UNHCR - Western African Atlantic Route Factsheet - Jan-Jun 2026",
-          "dateOriginal": "2026-12-30T00:00:00+00:00",
-          "primaryCountry": "Senegal",
-          "primaryCountryIso3": "sen",
-          "primaryCountryLocation": {
-            "lat": 15.22,
-            "lon": -14.82
-          },
-          "source": "IOM, UNHCR",
-          "format": "News and Press Release",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
-            "https://reliefweb.int/sites/default/files/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/2b/f9/2bf9bc6a-d3be-51ba-a835-8fe56ecb9d8a.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/senegal/iom-unhcr-western-african-atlantic-route-factsheet-jan-jun-2026"
-        },
-        {
-          "id": "4243979",
-          "title": "Bulletin de Surveillance Pastorale sur le Sénégal N°49 (Octobre-Novembre 2026)",
-          "dateOriginal": "2026-12-22T00:00:00+00:00",
-          "primaryCountry": "Senegal",
-          "primaryCountryIso3": "sen",
-          "primaryCountryLocation": {
-            "lat": 15.22,
-            "lon": -14.82
-          },
-          "source": "ACF",
-          "format": "Situation Report",
-          "themes": [
-            "Agriculture"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
-            "https://reliefweb.int/sites/default/files/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/51/7a/517a73c4-61c2-4540-9b41-577f48de8b45.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/senegal/bulletin-de-surveillance-pastorale-sur-le-senegal-ndeg49-octobre-novembre-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4243979.png"
-        },
-        {
-          "id": "4242013",
-          "title": "Enquête socioéconomique auprès des ménages hôtes, réfugiés et demandeurs d’asile au Sénégal (Août 2026)",
-          "dateOriginal": "2026-12-08T00:00:00+00:00",
-          "primaryCountry": "Senegal",
-          "primaryCountryIso3": "sen",
-          "primaryCountryLocation": {
-            "lat": 15.22,
-            "lon": -14.82
-          },
-          "source": "UNHCR",
-          "format": "Analysis",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
-            "https://reliefweb.int/sites/default/files/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/55/45/5545e817-0893-5398-9dfc-6b01a62263e9.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/senegal/enquete-socioeconomique-aupres-des-menages-hotes-refugies-et-demandeurs-dasile-au-senegal-aout-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4242013.png"
-        },
-        {
-          "id": "4241011",
-          "title": "Stories of Migration and Resilience: Western African Atlantic Route",
-          "dateOriginal": "2026-12-02T00:00:00+00:00",
-          "primaryCountry": "Senegal",
-          "primaryCountryIso3": "sen",
-          "primaryCountryLocation": {
-            "lat": 15.22,
-            "lon": -14.82
-          },
-          "source": "IOM",
-          "format": "Other",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
-            "https://reliefweb.int/sites/default/files/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/41/b6/41b688cc-459d-4907-8239-d8a39aaf6819.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/senegal/stories-migration-and-resilience-western-african-atlantic-route",
-          "localThumbnail": "./assets/report-thumbs/rw-4241011.png"
-        },
-        {
-          "id": "4240967",
-          "title": "Sénégal : Rapport trimestriel du suivi des flux (Période de collecte des données : 01 avril au 30 juin 2026)",
-          "dateOriginal": "2026-12-02T00:00:00+00:00",
-          "primaryCountry": "Senegal",
-          "primaryCountryIso3": "sen",
-          "primaryCountryLocation": {
-            "lat": 15.22,
-            "lon": -14.82
-          },
-          "source": "IOM",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
-            "https://reliefweb.int/sites/default/files/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/ec/f6/ecf6427b-3c5d-57d5-9594-17c788db0357.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/senegal/senegal-rapport-trimestriel-du-suivi-des-flux-periode-de-collecte-des-donnees-01-avril-au-30-juin-2026",
-          "localThumbnail": "./assets/report-thumbs/rw-4240967.png"
-        }
-      ],
-      "enrichmentStatus": "complete"
-    },
-    {
       "name": "Bolivia (Plurinational State of)",
       "shortname": "Bolivia (Plurinational State of)",
       "iso3": "bol",
@@ -28159,31 +28259,6 @@
       "reports7d": 2,
       "previous7d": 0,
       "change7d": null,
-      "uniqueSources": 0,
-      "themeBreadth": 0,
-      "formatBreadth": 0,
-      "topThemes": [],
-      "topSources": [],
-      "topFormats": [],
-      "disasterTypes": [],
-      "timeline": [],
-      "recentReports": [],
-      "enrichmentStatus": "pending-daily"
-    },
-    {
-      "name": "China",
-      "shortname": "China",
-      "iso3": "chn",
-      "location": {
-        "lat": 35.49,
-        "lon": 101.9
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 4,
-      "reports7d": 0,
-      "previous7d": 1,
-      "change7d": -100,
       "uniqueSources": 0,
       "themeBreadth": 0,
       "formatBreadth": 0,
@@ -28993,6 +29068,62 @@
       "disasterTypes": [],
       "timeline": [],
       "recentReports": [],
+      "enrichmentStatus": "pending-daily"
+    },
+    {
+      "name": "Zambia",
+      "shortname": "Zambia",
+      "iso3": "zmb",
+      "location": {
+        "lat": -14,
+        "lon": 27.43
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 4,
+      "reports7d": 1,
+      "previous7d": 2,
+      "change7d": -50,
+      "uniqueSources": 0,
+      "themeBreadth": 0,
+      "formatBreadth": 0,
+      "topThemes": [],
+      "topSources": [],
+      "topFormats": [],
+      "disasterTypes": [],
+      "timeline": [],
+      "recentReports": [
+        {
+          "id": "4244855",
+          "title": "Zambia Cholera Readiness and Response 2026: DREF Operational Update 2 (MDRZM027)",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Zambia",
+          "primaryCountryIso3": "zmb",
+          "primaryCountryLocation": {
+            "lat": -14,
+            "lon": 27.43
+          },
+          "source": "IFRC",
+          "format": "Situation Report",
+          "themes": [
+            "Health",
+            "Protection and Human Rights",
+            "Water Sanitation Hygiene"
+          ],
+          "disasterTypes": [
+            "Epidemic"
+          ],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
+            "https://reliefweb.int/sites/default/files/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/zambia/zambia-cholera-readiness-and-response-2026-dref-operational-update-2-mdrzm027"
+        }
+      ],
       "enrichmentStatus": "pending-daily"
     },
     {
@@ -30075,62 +30206,6 @@
       "enrichmentStatus": "pending-daily"
     },
     {
-      "name": "Zambia",
-      "shortname": "Zambia",
-      "iso3": "zmb",
-      "location": {
-        "lat": -14,
-        "lon": 27.43
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 3,
-      "reports7d": 1,
-      "previous7d": 1,
-      "change7d": 0,
-      "uniqueSources": 0,
-      "themeBreadth": 0,
-      "formatBreadth": 0,
-      "topThemes": [],
-      "topSources": [],
-      "topFormats": [],
-      "disasterTypes": [],
-      "timeline": [],
-      "recentReports": [
-        {
-          "id": "4244855",
-          "title": "Zambia Cholera Readiness and Response 2026: DREF Operational Update 2 (MDRZM027)",
-          "dateOriginal": "2026-12-31T00:00:00+00:00",
-          "primaryCountry": "Zambia",
-          "primaryCountryIso3": "zmb",
-          "primaryCountryLocation": {
-            "lat": -14,
-            "lon": 27.43
-          },
-          "source": "IFRC",
-          "format": "Situation Report",
-          "themes": [
-            "Health",
-            "Protection and Human Rights",
-            "Water Sanitation Hygiene"
-          ],
-          "disasterTypes": [
-            "Epidemic"
-          ],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
-            "https://reliefweb.int/sites/default/files/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/zambia/zambia-cholera-readiness-and-response-2026-dref-operational-update-2-mdrzm027"
-        }
-      ],
-      "enrichmentStatus": "pending-daily"
-    },
-    {
       "name": "BGR",
       "shortname": "BGR",
       "iso3": "bgr",
@@ -30575,6 +30650,113 @@
           "thumbnailCandidates": [],
           "thumbnailCopyright": "",
           "url": "https://reliefweb.int/report/liberia/remarks-usg-dicarlo-security-council-leadership-and-partnership-make-peace-last-delivered"
+        }
+      ],
+      "enrichmentStatus": "complete"
+    },
+    {
+      "name": "Togo",
+      "shortname": "Togo",
+      "iso3": "tgo",
+      "location": {
+        "lat": 8.77,
+        "lon": 1.04
+      },
+      "overview": "",
+      "countryUrl": "",
+      "reports30d": 2,
+      "reports7d": 1,
+      "previous7d": 0,
+      "change7d": null,
+      "uniqueSources": 1,
+      "themeBreadth": 2,
+      "formatBreadth": 1,
+      "topThemes": [
+        {
+          "name": "Agriculture",
+          "count": 1
+        },
+        {
+          "name": "Food and Nutrition",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "FEWS NET",
+          "count": 1
+        }
+      ],
+      "topFormats": [
+        {
+          "name": "Analysis",
+          "count": 1
+        }
+      ],
+      "disasterTypes": [],
+      "timeline": [
+        {
+          "date": "2026-12-08T00:00:00+00:00",
+          "count": 1
+        }
+      ],
+      "recentReports": [
+        {
+          "id": "4244878",
+          "title": "WFP Togo Country Brief December 2026",
+          "dateOriginal": "2026-12-31T00:00:00+00:00",
+          "primaryCountry": "Togo",
+          "primaryCountryIso3": "tgo",
+          "primaryCountryLocation": {
+            "lat": 8.77,
+            "lon": 1.04
+          },
+          "source": "WFP",
+          "format": "Situation Report",
+          "themes": [
+            "Coordination",
+            "Education",
+            "Food and Nutrition",
+            "Logistics and Telecommunications"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+            "https://reliefweb.int/sites/default/files/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026"
+        },
+        {
+          "id": "4241830",
+          "title": "Togo - Mise à jour des messages clés : Persistance de Stress (Phase 2 de l’IPC) dans les zones affectées par l'insécurité dans les Savannes, malgré les récoltes en cours, novembre 2026 - mai 2027",
+          "dateOriginal": "2026-12-08T00:00:00+00:00",
+          "primaryCountry": "Togo",
+          "primaryCountryIso3": "tgo",
+          "primaryCountryLocation": {
+            "lat": 8.77,
+            "lon": 1.04
+          },
+          "source": "FEWS NET",
+          "format": "Analysis",
+          "themes": [
+            "Agriculture",
+            "Food and Nutrition"
+          ],
+          "disasterTypes": [],
+          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
+          "thumbnailCandidates": [
+            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
+            "https://reliefweb.int/sites/default/files/styles/small/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
+            "https://reliefweb.int/sites/default/files/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
+            "https://reliefweb.int/sites/default/files/styles/large/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png"
+          ],
+          "thumbnailCopyright": "",
+          "url": "https://reliefweb.int/report/togo/togo-mise-jour-des-messages-cles-persistance-de-stress-phase-2-de-lipc-dans-les-zones-affectees-par-linsecurite-dans-les-savannes-malgre-les-recoltes-en-cours-novembre-2026-mai-2027",
+          "localThumbnail": "./assets/report-thumbs/rw-4241830.png"
         }
       ],
       "enrichmentStatus": "complete"
@@ -31151,34 +31333,7 @@
       "topFormats": [],
       "disasterTypes": [],
       "timeline": [],
-      "recentReports": [
-        {
-          "id": "4244829",
-          "title": "Mexico: Protection Monitoring (July – September 2026)",
-          "dateOriginal": "2026-12-30T00:00:00+00:00",
-          "primaryCountry": "Mexico",
-          "primaryCountryIso3": "mex",
-          "primaryCountryLocation": {
-            "lat": 23.95,
-            "lon": -102.53
-          },
-          "source": "UNICEF, UNHCR, WFP",
-          "format": "Infographic",
-          "themes": [
-            "Protection and Human Rights"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-            "https://reliefweb.int/sites/default/files/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026"
-        }
-      ],
+      "recentReports": [],
       "enrichmentStatus": "pending-daily"
     },
     {
@@ -31371,84 +31526,6 @@
       "enrichmentStatus": "pending-daily"
     },
     {
-      "name": "Togo",
-      "shortname": "Togo",
-      "iso3": "tgo",
-      "location": {
-        "lat": 8.77,
-        "lon": 1.04
-      },
-      "overview": "",
-      "countryUrl": "",
-      "reports30d": 1,
-      "reports7d": 0,
-      "previous7d": 0,
-      "change7d": null,
-      "uniqueSources": 1,
-      "themeBreadth": 2,
-      "formatBreadth": 1,
-      "topThemes": [
-        {
-          "name": "Agriculture",
-          "count": 1
-        },
-        {
-          "name": "Food and Nutrition",
-          "count": 1
-        }
-      ],
-      "topSources": [
-        {
-          "name": "FEWS NET",
-          "count": 1
-        }
-      ],
-      "topFormats": [
-        {
-          "name": "Analysis",
-          "count": 1
-        }
-      ],
-      "disasterTypes": [],
-      "timeline": [
-        {
-          "date": "2026-12-08T00:00:00+00:00",
-          "count": 1
-        }
-      ],
-      "recentReports": [
-        {
-          "id": "4241830",
-          "title": "Togo - Mise à jour des messages clés : Persistance de Stress (Phase 2 de l’IPC) dans les zones affectées par l'insécurité dans les Savannes, malgré les récoltes en cours, novembre 2026 - mai 2027",
-          "dateOriginal": "2026-12-08T00:00:00+00:00",
-          "primaryCountry": "Togo",
-          "primaryCountryIso3": "tgo",
-          "primaryCountryLocation": {
-            "lat": 8.77,
-            "lon": 1.04
-          },
-          "source": "FEWS NET",
-          "format": "Analysis",
-          "themes": [
-            "Agriculture",
-            "Food and Nutrition"
-          ],
-          "disasterTypes": [],
-          "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
-          "thumbnailCandidates": [
-            "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
-            "https://reliefweb.int/sites/default/files/styles/small/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
-            "https://reliefweb.int/sites/default/files/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png",
-            "https://reliefweb.int/sites/default/files/styles/large/public/previews/b1/27/b127e6eb-1ce3-4194-9d25-607d0b42c10c.png"
-          ],
-          "thumbnailCopyright": "",
-          "url": "https://reliefweb.int/report/togo/togo-mise-jour-des-messages-cles-persistance-de-stress-phase-2-de-lipc-dans-les-zones-affectees-par-linsecurite-dans-les-savannes-malgre-les-recoltes-en-cours-novembre-2026-mai-2027",
-          "localThumbnail": "./assets/report-thumbs/rw-4241830.png"
-        }
-      ],
-      "enrichmentStatus": "complete"
-    },
-    {
       "name": "Timor-Leste",
       "shortname": "Timor-Leste",
       "iso3": "tls",
@@ -31578,7 +31655,9 @@
         "https://reliefweb.int/sites/default/files/styles/large/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/zambia/zambia-cholera-readiness-and-response-2026-dref-operational-update-2-mdrzm027"
+      "url": "https://reliefweb.int/report/zambia/zambia-cholera-readiness-and-response-2026-dref-operational-update-2-mdrzm027",
+      "localThumbnail": "./assets/report-thumbs/rw-4244855.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/67/51/675199fe-5339-4d88-8cde-6f8c99dc9886.png"
     },
     {
       "id": "4244851",
@@ -31705,6 +31784,34 @@
       "localThumbnail": "./assets/report-thumbs/rw-4244868.png"
     },
     {
+      "id": "4244873",
+      "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Pakistan",
+      "primaryCountryIso3": "pak",
+      "primaryCountryLocation": {
+        "lat": 29.97,
+        "lon": 69.39
+      },
+      "source": "UNHCR",
+      "format": "Infographic",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+        "https://reliefweb.int/sites/default/files/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244873.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png"
+    },
+    {
       "id": "4244874",
       "title": "UNHCR Ukraine Operational Update - 11 December 2026",
       "dateOriginal": "2026-12-31T00:00:00+00:00",
@@ -31729,59 +31836,9 @@
         "https://reliefweb.int/sites/default/files/styles/large/public/previews/24/dd/24ddf9a5-fe17-5bfb-aa67-3d03121f6231.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026"
-    },
-    {
-      "id": "4244873",
-      "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
-      "dateOriginal": "2026-12-31T00:00:00+00:00",
-      "primaryCountry": "Pakistan",
-      "primaryCountryIso3": "pak",
-      "primaryCountryLocation": {
-        "lat": 29.97,
-        "lon": 69.39
-      },
-      "source": "UNHCR",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-        "https://reliefweb.int/sites/default/files/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/92/8b/928b4ab9-bd09-589d-a7a4-747878c1a26e.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-126-arrest-and-detentionflow-monitoring-15-september-2023-26-december-2026"
-    },
-    {
-      "id": "4244871",
-      "title": "LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
-      "dateOriginal": "2026-12-31T00:00:00+00:00",
-      "primaryCountry": "occupied Palestinian territory",
-      "primaryCountryIso3": "pse",
-      "primaryCountryLocation": {
-        "lat": 31.9522,
-        "lon": 35.2332
-      },
-      "source": "ETC",
-      "format": "Map",
-      "themes": [
-        "Logistics and Telecommunications"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
-        "https://reliefweb.int/sites/default/files/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc"
+      "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244874.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/24/dd/24ddf9a5-fe17-5bfb-aa67-3d03121f6231.png"
     },
     {
       "id": "4244875",
@@ -31807,7 +31864,359 @@
         "https://reliefweb.int/sites/default/files/styles/large/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png"
       ],
       "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc"
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
+      "localThumbnail": "./assets/report-thumbs/rw-4244875.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/1e/07/1e078df5-0033-595d-a2b3-b80aa415a97f.png"
+    },
+    {
+      "id": "4244871",
+      "title": "LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "occupied Palestinian territory",
+      "primaryCountryIso3": "pse",
+      "primaryCountryLocation": {
+        "lat": 31.9522,
+        "lon": 35.2332
+      },
+      "source": "ETC",
+      "format": "Map",
+      "themes": [
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
+        "https://reliefweb.int/sites/default/files/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
+      "localThumbnail": "./assets/report-thumbs/rw-4244871.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a2/de/a2deac00-433b-52eb-b756-eb1f95372c49.png"
+    },
+    {
+      "id": "4244883",
+      "title": "oPt: Humanitarian Situation Report | 31 December 2026",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "occupied Palestinian territory",
+      "primaryCountryIso3": "pse",
+      "primaryCountryLocation": {
+        "lat": 31.9522,
+        "lon": 35.2332
+      },
+      "source": "OCHA",
+      "format": "Situation Report",
+      "themes": [
+        "Agriculture",
+        "Education",
+        "Food and Nutrition",
+        "Health",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [
+        "Flood"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+        "https://reliefweb.int/sites/default/files/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244883.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/81/ec/81ec6e55-a561-4b5e-b3f7-cfd56c6b4111.png"
+    },
+    {
+      "id": "4244882",
+      "title": "Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Lebanon",
+      "primaryCountryIso3": "lbn",
+      "primaryCountryLocation": {
+        "lat": 33.92,
+        "lon": 35.89
+      },
+      "source": "UNSCOL",
+      "format": "News and Press Release",
+      "themes": [
+        "Peacekeeping and Peacebuilding"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate"
+    },
+    {
+      "id": "4244884",
+      "title": "Reported impact snapshot | Gaza Strip (30 December 2026)",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "occupied Palestinian territory",
+      "primaryCountryIso3": "pse",
+      "primaryCountryLocation": {
+        "lat": 31.9522,
+        "lon": 35.2332
+      },
+      "source": "OCHA",
+      "format": "Infographic",
+      "themes": [
+        "Education",
+        "Food and Nutrition",
+        "Health",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+        "https://reliefweb.int/sites/default/files/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244884.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/0b/0c/0b0c21f4-22b6-4f9c-86af-2641b0b84a0a.png"
+    },
+    {
+      "id": "4244872",
+      "title": "LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "occupied Palestinian territory",
+      "primaryCountryIso3": "pse",
+      "primaryCountryLocation": {
+        "lat": 31.9522,
+        "lon": 35.2332
+      },
+      "source": "ETC",
+      "format": "Situation Report",
+      "themes": [
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
+        "https://reliefweb.int/sites/default/files/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+      "localThumbnail": "./assets/report-thumbs/rw-4244872.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/cd/d4/cdd4aecc-9d1e-5e32-bc88-e05fb82b34d7.png"
+    },
+    {
+      "id": "4244881",
+      "title": "Middle East respiratory syndrome (MERS) - China",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "China",
+      "primaryCountryIso3": "chn",
+      "primaryCountryLocation": {
+        "lat": 35.49,
+        "lon": 101.9
+      },
+      "source": "WHO",
+      "format": "News and Press Release",
+      "themes": [
+        "Health"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china"
+    },
+    {
+      "id": "4244885",
+      "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Ukraine",
+      "primaryCountryIso3": "ukr",
+      "primaryCountryLocation": {
+        "lat": 49.32,
+        "lon": 31.32
+      },
+      "source": "IAEA",
+      "format": "News and Press Release",
+      "themes": [
+        "Protection and Human Rights"
+      ],
+      "disasterTypes": [
+        "Technological Disaster"
+      ],
+      "thumbnail": "",
+      "thumbnailCandidates": [],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine"
+    },
+    {
+      "id": "4244889",
+      "title": "Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Haiti",
+      "primaryCountryIso3": "hti",
+      "primaryCountryLocation": {
+        "lat": 19.18,
+        "lon": -72.43
+      },
+      "source": "OCHA",
+      "format": "Situation Report",
+      "themes": [
+        "Camp Coordination and Camp Management",
+        "Education",
+        "Food and Nutrition",
+        "Health",
+        "Logistics and Telecommunications",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items",
+        "Water Sanitation Hygiene"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+        "https://reliefweb.int/sites/default/files/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244889.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/53/2753730f-f146-4e29-84ae-9b66294fe6d9.png"
+    },
+    {
+      "id": "4244888",
+      "title": "Multi-Sector Rapid Needs Assessment (MSRNA): drought in Tharparkar and Umer Kot, Sindh",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Pakistan",
+      "primaryCountryIso3": "pak",
+      "primaryCountryLocation": {
+        "lat": 29.97,
+        "lon": 69.39
+      },
+      "source": "OCHA",
+      "format": "Situation Report",
+      "themes": [
+        "Agriculture",
+        "Coordination",
+        "Food and Nutrition"
+      ],
+      "disasterTypes": [
+        "Drought"
+      ],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+        "https://reliefweb.int/sites/default/files/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/pakistan/multi-sector-rapid-needs-assessment-msrna-drought-tharparkar-and-umer-kot-sindh",
+      "localThumbnail": "./assets/report-thumbs/rw-4244888.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/13/38/13387f0d-1111-4a94-ba2d-c37309784cb4.png"
+    },
+    {
+      "id": "4244877",
+      "title": "WFP Senegal Country Brief November 2026",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Senegal",
+      "primaryCountryIso3": "sen",
+      "primaryCountryLocation": {
+        "lat": 15.22,
+        "lon": -14.82
+      },
+      "source": "WFP",
+      "format": "Situation Report",
+      "themes": [
+        "Coordination",
+        "Education",
+        "Food and Nutrition",
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+        "https://reliefweb.int/sites/default/files/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244877.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/12/40/12400bed-7408-4b28-9a88-1926a559f102.png"
+    },
+    {
+      "id": "4244878",
+      "title": "WFP Togo Country Brief December 2026",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Togo",
+      "primaryCountryIso3": "tgo",
+      "primaryCountryLocation": {
+        "lat": 8.77,
+        "lon": 1.04
+      },
+      "source": "WFP",
+      "format": "Situation Report",
+      "themes": [
+        "Coordination",
+        "Education",
+        "Food and Nutrition",
+        "Logistics and Telecommunications"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+        "https://reliefweb.int/sites/default/files/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/togo/wfp-togo-country-brief-december-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244878.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/7f/ed/7fed4bc2-a7cf-4889-b127-d21d301332b0.png"
+    },
+    {
+      "id": "4244879",
+      "title": "Ukraine Needs Assessment - Final Report (September-November 2026)",
+      "dateOriginal": "2026-12-31T00:00:00+00:00",
+      "primaryCountry": "Ukraine",
+      "primaryCountryIso3": "ukr",
+      "primaryCountryLocation": {
+        "lat": 49.32,
+        "lon": 31.32
+      },
+      "source": "FCA",
+      "format": "Assessment",
+      "themes": [
+        "Coordination",
+        "Education",
+        "Protection and Human Rights",
+        "Shelter and Non-Food Items"
+      ],
+      "disasterTypes": [],
+      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+      "thumbnailCandidates": [
+        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+        "https://reliefweb.int/sites/default/files/styles/small/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+        "https://reliefweb.int/sites/default/files/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png",
+        "https://reliefweb.int/sites/default/files/styles/large/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png"
+      ],
+      "thumbnailCopyright": "",
+      "url": "https://reliefweb.int/report/ukraine/ukraine-needs-assessment-final-report-september-november-2026",
+      "localThumbnail": "./assets/report-thumbs/rw-4244879.png",
+      "thumbnailSourceUrl": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/dd/2c/dd2ce79f-0927-4038-932c-37742a58be2a.png"
     },
     {
       "id": "4244728",
@@ -32647,331 +33056,6 @@
       "thumbnailCopyright": "",
       "url": "https://reliefweb.int/report/sudan/sudan-livelihoods-labour-and-market-integration-snapshot-north-and-south-kordofan-states-december-2026",
       "localThumbnail": "./assets/report-thumbs/rw-4244792.png"
-    },
-    {
-      "id": "4244806",
-      "title": "Évolution de l'insécurité alimentaire et nutritionnelle en période de soudure au Sahel, en Afrique de l'Ouest et au Cameroun (2021–2026)",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "Action Against Hunger",
-      "format": "Analysis",
-      "themes": [
-        "Agriculture",
-        "Food and Nutrition",
-        "Health"
-      ],
-      "disasterTypes": [
-        "Drought",
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/a3/28a3717e-4780-443e-8bcb-32a3dce1ca41.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/28/a3/28a3717e-4780-443e-8bcb-32a3dce1ca41.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/28/a3/28a3717e-4780-443e-8bcb-32a3dce1ca41.png",
-        "https://reliefweb.int/sites/default/files/previews/28/a3/28a3717e-4780-443e-8bcb-32a3dce1ca41.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/28/a3/28a3717e-4780-443e-8bcb-32a3dce1ca41.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244806.png"
-    },
-    {
-      "id": "4244764",
-      "title": "UNHCR Syria Operational Update - November 2026",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Syrian Arab Republic",
-      "primaryCountryIso3": "syr",
-      "primaryCountryLocation": {
-        "lat": 35.01,
-        "lon": 38.51
-      },
-      "source": "UNHCR",
-      "format": "Situation Report",
-      "themes": [
-        "Protection and Human Rights",
-        "Shelter and Non-Food Items"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/07/ea07e0cc-ab54-5e74-8c37-663f74915485.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/ea/07/ea07e0cc-ab54-5e74-8c37-663f74915485.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/ea/07/ea07e0cc-ab54-5e74-8c37-663f74915485.png",
-        "https://reliefweb.int/sites/default/files/previews/ea/07/ea07e0cc-ab54-5e74-8c37-663f74915485.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/ea/07/ea07e0cc-ab54-5e74-8c37-663f74915485.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/syrian-arab-republic/unhcr-syria-operational-update-november-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244764.png"
-    },
-    {
-      "id": "4244805",
-      "title": "Sahel, West Africa and Cameroon: Six years of Food and Nutrition insecurity - An analysis of trends during the Lean Season 2021–2026",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "Action Against Hunger",
-      "format": "Analysis",
-      "themes": [
-        "Agriculture",
-        "Food and Nutrition",
-        "Health"
-      ],
-      "disasterTypes": [
-        "Drought",
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/a5/83a56c19-3623-445f-8ab5-c12bc89c8eb1.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/83/a5/83a56c19-3623-445f-8ab5-c12bc89c8eb1.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/83/a5/83a56c19-3623-445f-8ab5-c12bc89c8eb1.png",
-        "https://reliefweb.int/sites/default/files/previews/83/a5/83a56c19-3623-445f-8ab5-c12bc89c8eb1.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/83/a5/83a56c19-3623-445f-8ab5-c12bc89c8eb1.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/sahel-west-africa-and-cameroon-six-years-food-and-nutrition-insecurity-analysis-trends-during-lean-season-2021-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244805.png"
-    },
-    {
-      "id": "4244787",
-      "title": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Bangladesh",
-      "primaryCountryIso3": "bgd",
-      "primaryCountryLocation": {
-        "lat": 23.84,
-        "lon": 90.27
-      },
-      "source": "Qatar Red Crescent",
-      "format": "News and Press Release",
-      "themes": [
-        "Food and Nutrition",
-        "Shelter and Non-Food Items"
-      ],
-      "disasterTypes": [
-        "Flash Flood",
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png",
-        "https://reliefweb.int/sites/default/files/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/27/2a/272ab2ff-7936-434f-99ea-354362defc2b.png",
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/2f/02/2f020f0a-88f4-493e-bbad-c1fa6f8598f4.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/2f/02/2f020f0a-88f4-493e-bbad-c1fa6f8598f4.png",
-        "https://reliefweb.int/sites/default/files/previews/2f/02/2f020f0a-88f4-493e-bbad-c1fa6f8598f4.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/2f/02/2f020f0a-88f4-493e-bbad-c1fa6f8598f4.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar",
-      "localThumbnail": "./assets/report-thumbs/rw-4244787.png"
-    },
-    {
-      "id": "4244781",
-      "title": "Cameroon Humanitarian Update - December 2026",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Cameroon",
-      "primaryCountryIso3": "cmr",
-      "primaryCountryLocation": {
-        "lat": 4.81,
-        "lon": 12.21
-      },
-      "source": "OCHA",
-      "format": "Situation Report",
-      "themes": [
-        "Coordination",
-        "Education",
-        "Food and Nutrition",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.png",
-        "https://reliefweb.int/sites/default/files/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/f8/95/f8952e6e-c486-4e00-8e60-68342f23ef63.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244781.png"
-    },
-    {
-      "id": "4244815",
-      "title": "Afrique de l’Ouest et centrale : Derniers événements en bref (du 22 au 28 décembre 2026)",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Nigeria",
-      "primaryCountryIso3": "nga",
-      "primaryCountryLocation": {
-        "lat": 9.59,
-        "lon": 8.11
-      },
-      "source": "OCHA",
-      "format": "Infographic",
-      "themes": [
-        "Food and Nutrition",
-        "Health",
-        "Mine Action",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [
-        "Epidemic",
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a3/0c/a30c2471-04d8-4908-967c-70bf8b3dbdd9.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/a3/0c/a30c2471-04d8-4908-967c-70bf8b3dbdd9.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/a3/0c/a30c2471-04d8-4908-967c-70bf8b3dbdd9.png",
-        "https://reliefweb.int/sites/default/files/previews/a3/0c/a30c2471-04d8-4908-967c-70bf8b3dbdd9.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/a3/0c/a30c2471-04d8-4908-967c-70bf8b3dbdd9.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-22-au-28-decembre-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244815.png"
-    },
-    {
-      "id": "4244814",
-      "title": "West and Central Africa: Latest Events at a glance (22–28 December 2026)",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Nigeria",
-      "primaryCountryIso3": "nga",
-      "primaryCountryLocation": {
-        "lat": 9.59,
-        "lon": 8.11
-      },
-      "source": "OCHA",
-      "format": "Infographic",
-      "themes": [
-        "Food and Nutrition",
-        "Health",
-        "Mine Action",
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [
-        "Epidemic",
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d5/ff/d5ff4b85-67e1-41e1-afcd-138919d84ffe.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d5/ff/d5ff4b85-67e1-41e1-afcd-138919d84ffe.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/d5/ff/d5ff4b85-67e1-41e1-afcd-138919d84ffe.png",
-        "https://reliefweb.int/sites/default/files/previews/d5/ff/d5ff4b85-67e1-41e1-afcd-138919d84ffe.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/d5/ff/d5ff4b85-67e1-41e1-afcd-138919d84ffe.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-22-28-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244814.png"
-    },
-    {
-      "id": "4244801",
-      "title": "Ukraine - LTC (Telecoms Area) Services Dashboard (December 2026)",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Ukraine",
-      "primaryCountryIso3": "ukr",
-      "primaryCountryLocation": {
-        "lat": 49.32,
-        "lon": 31.32
-      },
-      "source": "ETC, WFP",
-      "format": "Map",
-      "themes": [
-        "Logistics and Telecommunications"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f8/d8/f8d8941a-18d2-561f-9e5a-691c84df3544.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/f8/d8/f8d8941a-18d2-561f-9e5a-691c84df3544.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/f8/d8/f8d8941a-18d2-561f-9e5a-691c84df3544.png",
-        "https://reliefweb.int/sites/default/files/previews/f8/d8/f8d8941a-18d2-561f-9e5a-691c84df3544.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/f8/d8/f8d8941a-18d2-561f-9e5a-691c84df3544.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/map/ukraine/ukraine-ltc-telecoms-area-services-dashboard-december-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244801.png"
-    },
-    {
-      "id": "4244812",
-      "title": "Statement by the Secretary-General - on the continued arbitrary detention of UN and humanitarian personnel by the Houthis in Yemen [EN/AR]",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Yemen",
-      "primaryCountryIso3": "yem",
-      "primaryCountryLocation": {
-        "lat": 15.94,
-        "lon": 47.62
-      },
-      "source": "UN SG",
-      "format": "News and Press Release",
-      "themes": [
-        "Safety and Security"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e8/28/e828f96e-4442-4571-89f7-c34d418dca1d.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/e8/28/e828f96e-4442-4571-89f7-c34d418dca1d.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/e8/28/e828f96e-4442-4571-89f7-c34d418dca1d.png",
-        "https://reliefweb.int/sites/default/files/previews/e8/28/e828f96e-4442-4571-89f7-c34d418dca1d.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/e8/28/e828f96e-4442-4571-89f7-c34d418dca1d.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/yemen/statement-secretary-general-continued-arbitrary-detention-un-and-humanitarian-personnel-houthis-yemen-enar",
-      "localThumbnail": "./assets/report-thumbs/rw-4244812.png"
-    },
-    {
-      "id": "4244827",
-      "title": "Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "World",
-      "primaryCountryIso3": "wld",
-      "primaryCountryLocation": null,
-      "source": "FEWS NET",
-      "format": "Situation Report",
-      "themes": [
-        "Agriculture"
-      ],
-      "disasterTypes": [
-        "Drought",
-        "Flood"
-      ],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/70/ec/70ecf419-bbd3-5c3e-8a34-0841a2b5d4ef.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/70/ec/70ecf419-bbd3-5c3e-8a34-0841a2b5d4ef.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/70/ec/70ecf419-bbd3-5c3e-8a34-0841a2b5d4ef.png",
-        "https://reliefweb.int/sites/default/files/previews/70/ec/70ecf419-bbd3-5c3e-8a34-0841a2b5d4ef.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/70/ec/70ecf419-bbd3-5c3e-8a34-0841a2b5d4ef.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027",
-      "localThumbnail": "./assets/report-thumbs/rw-4244827.png"
-    },
-    {
-      "id": "4244829",
-      "title": "Mexico: Protection Monitoring (July – September 2026)",
-      "dateOriginal": "2026-12-30T00:00:00+00:00",
-      "primaryCountry": "Mexico",
-      "primaryCountryIso3": "mex",
-      "primaryCountryLocation": {
-        "lat": 23.95,
-        "lon": -102.53
-      },
-      "source": "UNICEF, UNHCR, WFP",
-      "format": "Infographic",
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "disasterTypes": [],
-      "thumbnail": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-      "thumbnailCandidates": [
-        "https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-        "https://reliefweb.int/sites/default/files/styles/small/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-        "https://reliefweb.int/sites/default/files/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png",
-        "https://reliefweb.int/sites/default/files/styles/large/public/previews/d7/ca/d7ca675f-b6ab-5e05-ad82-21a8fd1e0dbe.png"
-      ],
-      "thumbnailCopyright": "",
-      "url": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026",
-      "localThumbnail": "./assets/report-thumbs/rw-4244829.png"
     }
   ],
   "disasters": [
@@ -34465,7 +34549,7 @@
   ],
   "provenance": {
     "provider": "ReliefWeb API V2",
-    "queryGeneratedAt": "2026-12-31T10:58:11.011Z",
+    "queryGeneratedAt": "2026-12-31T18:47:01.964Z",
     "dateBasis": "date.original",
     "status": "published",
     "countryCounting": "primary_country.iso3",
@@ -34476,7 +34560,7 @@
     "analyticalBoundary": "Reporting intensity and momentum are information-environment signals, not humanitarian severity measures.",
     "reportThumbnailSource": "ReliefWeb file.preview preferred; report image fallback; invalid previews suppressed in UI",
     "reportThumbnailStrategy": "ReliefWeb preview metadata cached into GitHub Pages assets; browser hotlinking is not required.",
-    "reportThumbnailCacheAt": "2026-12-31T10:58:12.711Z",
+    "reportThumbnailCacheAt": "2026-12-31T18:47:04.113Z",
     "countryEnrichment": "Daily/manual ReliefWeb analytical enrichment for top-volume plus ARAC priority countries",
     "countryProfileTargetCount": 40,
     "countryProfileTopVolume": 30,
